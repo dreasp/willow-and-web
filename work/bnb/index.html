@@ -1,0 +1,1327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Balconcino | Boutique B&amp;B in the Heart of Verona</title>
+    <meta name="description"
+        content="Casa Balconcino is a small boutique B&amp;B in Verona's historic center, a few minutes' walk from the Arena, Piazza delle Erbe and Juliet's House.">
+    <!-- Concept site: kept out of search results so no one mistakes it for a real business -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:title" content="Casa Balconcino, Verona">
+    <meta property="og:description" content="A boutique B&amp;B in the heart of Verona.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --ivory: #FAF6EF;
+            --linen: #F1E8DA;
+            --terracotta: #C4683F;
+            --wine: #6E1F2E;
+            --olive: #6F7350;
+            --ink: #2B2221;
+            --muted: #74665F;
+            --gold: #B8935A;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-weight: 300;
+            background: var(--ivory);
+            color: var(--ink);
+            line-height: 1.75;
+            font-size: 17px;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-weight: 500;
+            line-height: 1.1;
+            color: var(--wine);
+        }
+
+        em {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-style: italic;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        svg {
+            display: block;
+            max-width: 100%;
+        }
+
+        .wrap {
+            width: min(1140px, 90%);
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.32em;
+            text-transform: uppercase;
+            color: var(--terracotta);
+            display: block;
+            margin-bottom: 16px;
+        }
+
+        .concept-bar {
+            background: var(--wine);
+            color: var(--linen);
+            text-align: center;
+            font-size: 14px;
+            padding: 8px 12px;
+            font-weight: 400;
+        }
+
+        .concept-bar a {
+            color: #F3C9A8;
+        }
+
+        /* Header */
+        header {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 26px 0;
+            gap: 20px;
+        }
+
+        .logo {
+            text-decoration: none;
+            text-align: center;
+            line-height: 1;
+            color: var(--ivory);
+        }
+
+        .logo .name {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 30px;
+            font-weight: 600;
+            display: block;
+        }
+
+        .logo .sub {
+            font-size: 11px;
+            letter-spacing: 0.4em;
+            text-transform: uppercase;
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav ul a {
+            text-decoration: none;
+            color: var(--ivory);
+            font-size: 15px;
+            font-weight: 400;
+            letter-spacing: 0.06em;
+        }
+
+        .nav ul a:hover {
+            color: #F3C9A8;
+        }
+
+        .lang {
+            display: flex;
+            border: 1px solid rgba(250, 246, 239, 0.6);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .lang button {
+            font: inherit;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            background: transparent;
+            color: var(--ivory);
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+
+        .lang button[aria-pressed="true"] {
+            background: var(--ivory);
+            color: var(--wine);
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            padding: 16px 32px;
+            cursor: pointer;
+            background: var(--terracotta);
+            color: #fff;
+            border: 1px solid var(--terracotta);
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--wine);
+            border-color: var(--wine);
+        }
+
+        .btn.ghost {
+            background: transparent;
+            border-color: var(--ivory);
+            color: var(--ivory);
+        }
+
+        .btn.ghost:hover {
+            background: var(--ivory);
+            color: var(--wine);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            min-height: 92vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(180deg, #E8B98F 0%, #D98E63 45%, #8E3B3A 100%);
+            overflow: hidden;
+            color: var(--ivory);
+        }
+
+        .hero-skyline {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: auto;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            padding: 150px 0 220px;
+            max-width: 640px;
+        }
+
+        .hero .eyebrow {
+            color: #FCE3CC;
+        }
+
+        .hero h1 {
+            color: var(--ivory);
+            font-size: clamp(52px, 7.5vw, 96px);
+            margin-bottom: 24px;
+        }
+
+        .hero h1 em {
+            color: #FCE3CC;
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 520px;
+            margin-bottom: 36px;
+            font-weight: 400;
+            color: #FFF3E6;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .sun {
+            position: absolute;
+            width: 240px;
+            height: 240px;
+            border-radius: 50%;
+            background: #F7D6A8;
+            right: 14%;
+            top: 22%;
+            opacity: 0.85;
+            filter: blur(1px);
+            animation: glow 6s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            50% {
+                transform: translateY(10px);
+                opacity: 0.7;
+            }
+        }
+
+        section {
+            padding: 110px 0;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .intro {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .intro h2 {
+            font-size: clamp(36px, 4.5vw, 54px);
+            margin-bottom: 22px;
+        }
+
+        .intro p {
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .flourish {
+            width: 70px;
+            height: 1px;
+            background: var(--gold);
+            margin: 30px auto 0;
+            position: relative;
+        }
+
+        .flourish::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            top: -4px;
+            width: 9px;
+            height: 9px;
+            border: 1px solid var(--gold);
+            transform: translateX(-50%) rotate(45deg);
+            background: var(--ivory);
+        }
+
+        /* Rooms */
+        .rooms {
+            background: var(--linen);
+        }
+
+        .section-title {
+            font-size: clamp(38px, 4.8vw, 58px);
+            margin-bottom: 54px;
+        }
+
+        .room-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .room {
+            background: var(--ivory);
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .room:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 24px 50px rgba(110, 31, 46, 0.12);
+        }
+
+        .room-art {
+            aspect-ratio: 4 / 3;
+            overflow: hidden;
+        }
+
+        .room-body {
+            padding: 28px 28px 32px;
+        }
+
+        .room h3 {
+            font-size: 32px;
+            margin-bottom: 4px;
+        }
+
+        .room .meta {
+            font-size: 13px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--olive);
+            font-weight: 500;
+        }
+
+        .room p {
+            color: var(--muted);
+            margin: 14px 0 20px;
+            font-size: 16px;
+        }
+
+        .room .price {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-top: 1px solid var(--linen);
+            padding-top: 16px;
+        }
+
+        .room .price strong {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 30px;
+            font-weight: 600;
+            color: var(--wine);
+        }
+
+        .room .price span {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        /* Experience */
+        .experience-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .experience h2 {
+            font-size: clamp(36px, 4.5vw, 54px);
+            margin-bottom: 22px;
+        }
+
+        .experience p {
+            color: var(--muted);
+            font-size: 17.5px;
+            margin-bottom: 16px;
+        }
+
+        .perks {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px 24px;
+            margin-top: 28px;
+        }
+
+        .perks li {
+            padding-left: 26px;
+            position: relative;
+            font-weight: 400;
+        }
+
+        .perks li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 11px;
+            width: 12px;
+            height: 1px;
+            background: var(--terracotta);
+        }
+
+        .breakfast-art {
+            background: var(--wine);
+            padding: 50px;
+        }
+
+        /* Walking */
+        .walk {
+            background: var(--wine);
+            color: var(--linen);
+        }
+
+        .walk h2 {
+            color: var(--ivory);
+        }
+
+        .walk .eyebrow {
+            color: #F3C9A8;
+        }
+
+        .walk-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+            background: rgba(250, 246, 239, 0.15);
+            margin-top: 50px;
+        }
+
+        .spot {
+            background: var(--wine);
+            padding: 34px 26px;
+            text-align: center;
+        }
+
+        .spot .min {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 64px;
+            line-height: 1;
+            color: #F3C9A8;
+        }
+
+        .spot .unit {
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            display: block;
+            margin: 8px 0 14px;
+        }
+
+        .spot h3 {
+            color: var(--ivory);
+            font-size: 26px;
+        }
+
+        /* Booking */
+        .book-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 70px;
+        }
+
+        .book-intro h2 {
+            font-size: clamp(36px, 4.5vw, 54px);
+            margin-bottom: 18px;
+        }
+
+        .book-intro p {
+            color: var(--muted);
+            margin-bottom: 14px;
+        }
+
+        .note {
+            border-left: 2px solid var(--gold);
+            padding-left: 18px;
+            margin-top: 26px;
+            font-style: italic;
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 22px;
+            color: var(--wine);
+        }
+
+        form {
+            background: var(--linen);
+            padding: 40px;
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        label {
+            display: block;
+            font-size: 12.5px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            font-weight: 500;
+            color: var(--olive);
+            margin-bottom: 8px;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #DCCFBD;
+            background: var(--ivory);
+            font: inherit;
+            font-weight: 400;
+            font-size: 16px;
+            color: var(--ink);
+            margin-bottom: 22px;
+            border-radius: 0;
+        }
+
+        input:focus,
+        select:focus {
+            outline: 1px solid var(--terracotta);
+            border-color: var(--terracotta);
+        }
+
+        .estimate {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-top: 1px solid #DCCFBD;
+            padding-top: 18px;
+            margin-bottom: 24px;
+        }
+
+        .estimate span {
+            color: var(--muted);
+        }
+
+        .estimate strong {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-size: 34px;
+            font-weight: 600;
+            color: var(--wine);
+        }
+
+        .form-msg {
+            display: none;
+            margin-top: 16px;
+            color: var(--wine);
+            font-weight: 400;
+        }
+
+        .form-error {
+            color: #A3302A;
+            font-size: 14px;
+            margin: -12px 0 18px;
+            display: none;
+        }
+
+        /* Reviews */
+        .reviews {
+            background: var(--linen);
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .review {
+            text-align: center;
+            padding: 10px 20px;
+        }
+
+        .review blockquote {
+            font-family: "Cormorant Garamond", Georgia, serif;
+            font-style: italic;
+            font-size: 24px;
+            line-height: 1.4;
+            color: var(--ink);
+            margin-bottom: 16px;
+        }
+
+        .review cite {
+            font-style: normal;
+            font-size: 13px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--olive);
+        }
+
+        footer {
+            background: var(--ink);
+            color: #CFC3B5;
+            padding: 60px 0 40px;
+        }
+
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        footer .logo {
+            color: var(--ivory);
+            text-align: left;
+        }
+
+        footer h4 {
+            font-size: 12.5px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: #F3C9A8;
+            font-weight: 500;
+            margin-bottom: 14px;
+        }
+
+        footer p {
+            font-size: 15.5px;
+        }
+
+        .socials {
+            display: flex;
+            gap: 10px;
+            list-style: none;
+            margin-top: 18px;
+        }
+
+        .socials a {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1px solid #5A4C48;
+            display: grid;
+            place-items: center;
+            color: var(--ivory);
+            transition: background 0.3s, border-color 0.3s;
+        }
+
+        .socials a:hover {
+            background: var(--terracotta);
+            border-color: var(--terracotta);
+        }
+
+        .socials svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .foot-bottom {
+            border-top: 1px solid #4A3E3B;
+            padding-top: 24px;
+            font-size: 14px;
+        }
+
+        .foot-bottom a {
+            color: #F3C9A8;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 960px) {
+            .room-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .experience-grid,
+            .book-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+
+            .walk-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav ul li.link {
+                display: none;
+            }
+
+            .sun {
+                width: 160px;
+                height: 160px;
+                right: 8%;
+                top: 18%;
+            }
+        }
+
+        @media (max-width: 620px) {
+
+            .room-grid,
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .row,
+            .perks {
+                grid-template-columns: 1fr;
+                gap: 0 18px;
+            }
+
+            .perks {
+                gap: 12px;
+            }
+
+            form {
+                padding: 28px 22px;
+            }
+
+            section {
+                padding: 80px 0;
+            }
+
+            .hero-content {
+                padding: 130px 0 170px;
+            }
+
+            .nav .btn {
+                display: none;
+            }
+
+            .breakfast-art {
+                padding: 30px;
+            }
+
+            .sun {
+                width: 120px;
+                height: 120px;
+                right: -20px;
+                top: auto;
+                bottom: 190px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="concept-bar">
+        <span data-en="Concept website designed by" data-it="Sito concept realizzato da">Concept website designed
+            by</span> <a href="/">Willow &amp; Web Studio</a>. <span data-en="Casa Balconcino is a fictional B&amp;B."
+            data-it="Casa Balconcino è un B&amp;B immaginario.">Casa Balconcino is a fictional B&amp;B.</span>
+    </div>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero" style="padding: 0;">
+            <header>
+                <nav class="wrap nav" aria-label="Main">
+                    <a href="#top" class="logo"><span class="name">Casa Balconcino</span><span
+                            class="sub">Verona</span></a>
+                    <ul>
+                        <li class="link"><a href="#rooms" data-en="Rooms" data-it="Camere">Rooms</a></li>
+                        <li class="link"><a href="#stay" data-en="Your stay" data-it="Il soggiorno">Your stay</a></li>
+                        <li class="link"><a href="#location" data-en="Location" data-it="Posizione">Location</a></li>
+                        <li>
+                            <div class="lang" role="group" aria-label="Language">
+                                <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                                <button type="button" data-lang="it" aria-pressed="false">IT</button>
+                            </div>
+                        </li>
+                        <li><a href="#book" class="btn ghost" data-en="Book now" data-it="Prenota">Book now</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <div class="sun" aria-hidden="true"></div>
+            <svg class="hero-skyline" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+                <!-- distant hills -->
+                <path d="M0 210 Q240 150 480 190 T960 170 T1440 190 V360 H0Z" fill="#B45A4A" opacity="0.55" />
+                <!-- bell tower -->
+                <rect x="1010" y="70" width="46" height="200" fill="#7D2E34" />
+                <path d="M1004 70 L1033 20 L1062 70Z" fill="#7D2E34" />
+                <rect x="1022" y="96" width="10" height="22" fill="#E8B98F" opacity="0.7" />
+                <rect x="1036" y="96" width="10" height="22" fill="#E8B98F" opacity="0.7" />
+                <!-- arena arches -->
+                <path d="M120 330 V230 Q120 200 380 196 Q640 200 640 230 V330Z" fill="#8A3637" />
+                <g fill="#D98E63" opacity="0.75">
+                    <path d="M150 300 v-40 a14 14 0 0 1 28 0 v40z" />
+                    <path d="M200 300 v-42 a14 14 0 0 1 28 0 v42z" />
+                    <path d="M250 300 v-44 a14 14 0 0 1 28 0 v44z" />
+                    <path d="M300 300 v-45 a14 14 0 0 1 28 0 v45z" />
+                    <path d="M350 300 v-45 a14 14 0 0 1 28 0 v45z" />
+                    <path d="M400 300 v-45 a14 14 0 0 1 28 0 v45z" />
+                    <path d="M450 300 v-44 a14 14 0 0 1 28 0 v44z" />
+                    <path d="M500 300 v-42 a14 14 0 0 1 28 0 v42z" />
+                    <path d="M550 300 v-40 a14 14 0 0 1 28 0 v40z" />
+                </g>
+                <!-- rooftops -->
+                <path
+                    d="M640 330 V250 L700 220 L760 250 V230 L820 205 L880 230 V245 L940 225 L1000 248 V270 L1060 270 L1060 240 L1120 215 L1180 240 V255 L1250 228 L1320 255 V235 L1380 215 L1440 238 V360 H640Z"
+                    fill="#6E1F2E" />
+                <g fill="#F3C9A8" opacity="0.8">
+                    <rect x="690" y="262" width="12" height="16" />
+                    <rect x="830" y="240" width="12" height="16" />
+                    <rect x="852" y="240" width="12" height="16" />
+                    <rect x="1130" y="248" width="12" height="16" />
+                    <rect x="1270" y="262" width="12" height="16" />
+                    <rect x="1390" y="250" width="12" height="16" />
+                </g>
+                <!-- river -->
+                <path d="M0 320 Q360 300 720 318 T1440 312 V360 H0Z" fill="#4A1620" />
+                <path d="M80 338 h120 M400 334 h90 M900 340 h140 M1200 336 h100" stroke="#C4683F" stroke-width="2"
+                    opacity="0.6" />
+            </svg>
+            <div class="wrap">
+                <div class="hero-content">
+                    <span class="eyebrow" data-en="Boutique B&amp;B · Historic center"
+                        data-it="B&amp;B boutique · Centro storico">Boutique B&amp;B · Historic center</span>
+                    <h1 data-en="Wake up in the <em>heart</em> of Verona."
+                        data-it="Svegliati nel <em>cuore</em> di Verona.">Wake up in the <em>heart</em> of Verona.</h1>
+                    <p data-en="Four rooms in a restored 18th-century palazzo, a short walk from the Arena, Piazza delle Erbe and the quiet lanes most visitors never find."
+                        data-it="Quattro camere in un palazzo del Settecento restaurato, a pochi passi dall'Arena, da Piazza delle Erbe e dai vicoli tranquilli che pochi turisti scoprono.">
+                        Four rooms in a restored 18th-century palazzo, a short walk from the Arena, Piazza delle Erbe
+                        and the quiet lanes most visitors never find.</p>
+                    <div class="hero-actions">
+                        <a href="#book" class="btn" data-en="Book your stay" data-it="Prenota il soggiorno">Book your
+                            stay</a>
+                        <a href="#rooms" class="btn ghost" data-en="See the rooms" data-it="Scopri le camere">See the
+                            rooms</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intro -->
+        <section>
+            <div class="wrap intro center reveal">
+                <span class="eyebrow" data-en="Benvenuti" data-it="Benvenuti">Benvenuti</span>
+                <h2 data-en="A small house with a big welcome" data-it="Una piccola casa, una grande accoglienza">A
+                    small house with a big welcome</h2>
+                <p data-en="Casa Balconcino is run by Giulia and her family, who have lived on this street for three generations. Expect handwritten restaurant tips, espresso the way Veronesi drink it, and a little balcony over the courtyard where the swallows nest every spring."
+                    data-it="Casa Balconcino è gestita da Giulia e dalla sua famiglia, che vive in questa via da tre generazioni. Ti aspettano consigli scritti a mano sui ristoranti, un espresso come lo bevono i veronesi e un piccolo balcone sul cortile dove ogni primavera nidificano le rondini.">
+                    Casa Balconcino is run by Giulia and her family, who have lived on this street for three
+                    generations. Expect handwritten restaurant tips, espresso the way Veronesi drink it, and a little
+                    balcony over the courtyard where the swallows nest every spring.</p>
+                <div class="flourish"></div>
+            </div>
+        </section>
+
+        <!-- Rooms -->
+        <section class="rooms" id="rooms">
+            <div class="wrap">
+                <div class="center reveal">
+                    <span class="eyebrow" data-en="The rooms" data-it="Le camere">The rooms</span>
+                    <h2 class="section-title" data-en="Each one a little different" data-it="Ognuna un po' diversa">Each
+                        one a little different</h2>
+                </div>
+                <div class="room-grid">
+                    <article class="room reveal">
+                        <div class="room-art">
+                            <svg viewBox="0 0 400 300" aria-hidden="true">
+                                <rect width="400" height="300" fill="#E9D7C2" />
+                                <rect x="150" y="40" width="100" height="130" fill="#BFD3D6" />
+                                <path d="M150 40 h100 v20 h-100z" fill="#C4683F" />
+                                <line x1="200" y1="60" x2="200" y2="170" stroke="#FAF6EF" stroke-width="4" />
+                                <path d="M120 170 h160 v10 h-160z" fill="#6E1F2E" />
+                                <g stroke="#6E1F2E" stroke-width="3">
+                                    <line x1="130" y1="180" x2="130" y2="205" />
+                                    <line x1="160" y1="180" x2="160" y2="205" />
+                                    <line x1="190" y1="180" x2="190" y2="205" />
+                                    <line x1="220" y1="180" x2="220" y2="205" />
+                                    <line x1="250" y1="180" x2="250" y2="205" />
+                                    <line x1="270" y1="180" x2="270" y2="205" />
+                                </g>
+                                <rect x="40" y="205" width="320" height="95" fill="#D7C3AA" />
+                                <rect x="70" y="215" width="200" height="60" rx="6" fill="#FAF6EF" />
+                                <rect x="70" y="205" width="200" height="16" rx="6" fill="#6F7350" />
+                                <circle cx="320" cy="200" r="18" fill="#6F7350" />
+                                <rect x="312" y="215" width="16" height="30" fill="#C4683F" />
+                            </svg>
+                        </div>
+                        <div class="room-body">
+                            <span class="meta" data-en="Double · Balcony" data-it="Matrimoniale · Balcone">Double ·
+                                Balcony</span>
+                            <h3>Il Balconcino</h3>
+                            <p data-en="Our signature room, with French doors opening onto a wrought-iron balcony over the courtyard."
+                                data-it="La nostra camera simbolo, con portafinestra su un balconcino in ferro battuto affacciato sul cortile.">
+                                Our signature room, with French doors opening onto a wrought-iron balcony over the
+                                courtyard.</p>
+                            <div class="price"><span data-en="From" data-it="Da">From</span><strong>€145</strong><span
+                                    data-en="per night" data-it="a notte">per night</span></div>
+                        </div>
+                    </article>
+                    <article class="room reveal">
+                        <div class="room-art">
+                            <svg viewBox="0 0 400 300" aria-hidden="true">
+                                <rect width="400" height="300" fill="#EADFD0" />
+                                <path d="M0 0 L60 0 L60 300 L0 300Z" fill="#DCCBB6" />
+                                <g stroke="#B8935A" stroke-width="5">
+                                    <line x1="0" y1="40" x2="400" y2="40" />
+                                </g>
+                                <g fill="#8A5A3C">
+                                    <rect x="80" y="40" width="14" height="10" />
+                                    <rect x="160" y="40" width="14" height="10" />
+                                    <rect x="240" y="40" width="14" height="10" />
+                                    <rect x="320" y="40" width="14" height="10" />
+                                </g>
+                                <rect x="90" y="120" width="240" height="110" fill="#FAF6EF" />
+                                <rect x="90" y="100" width="240" height="30" fill="#C4683F" />
+                                <rect x="70" y="70" width="20" height="170" fill="#8A5A3C" />
+                                <rect x="330" y="70" width="20" height="170" fill="#8A5A3C" />
+                                <rect x="40" y="240" width="320" height="60" fill="#B98F6F" />
+                                <circle cx="210" cy="78" r="14" fill="#F7D6A8" />
+                            </svg>
+                        </div>
+                        <div class="room-body">
+                            <span class="meta" data-en="Double · Wooden beams"
+                                data-it="Matrimoniale · Travi a vista">Double · Wooden beams</span>
+                            <h3>La Soffitta</h3>
+                            <p data-en="A cozy top-floor room under the original oak beams, with a view of the San Fermo bell tower."
+                                data-it="Una camera accogliente all'ultimo piano sotto le travi originali in rovere, con vista sul campanile di San Fermo.">
+                                A cozy top-floor room under the original oak beams, with a view of the San Fermo bell
+                                tower.</p>
+                            <div class="price"><span data-en="From" data-it="Da">From</span><strong>€125</strong><span
+                                    data-en="per night" data-it="a notte">per night</span></div>
+                        </div>
+                    </article>
+                    <article class="room reveal">
+                        <div class="room-art">
+                            <svg viewBox="0 0 400 300" aria-hidden="true">
+                                <rect width="400" height="300" fill="#E3E0CF" />
+                                <path d="M0 210 Q100 180 200 205 T400 195 V300 H0Z" fill="#6F7350" opacity="0.35" />
+                                <rect x="50" y="60" width="110" height="140" rx="55" fill="#BFD3D6" />
+                                <rect x="240" y="60" width="110" height="140" rx="55" fill="#BFD3D6" />
+                                <path d="M55 150 q50 -40 100 0" fill="#6F7350" opacity="0.6" />
+                                <path d="M245 150 q50 -40 100 0" fill="#6F7350" opacity="0.6" />
+                                <rect x="100" y="200" width="200" height="70" fill="#FAF6EF" />
+                                <rect x="100" y="190" width="200" height="18" fill="#6E1F2E" />
+                                <rect x="40" y="250" width="40" height="50" fill="#C4683F" />
+                                <rect x="320" y="250" width="40" height="50" fill="#C4683F" />
+                            </svg>
+                        </div>
+                        <div class="room-body">
+                            <span class="meta" data-en="Family suite · Sleeps 4"
+                                data-it="Suite famiglia · 4 ospiti">Family suite · Sleeps 4</span>
+                            <h3>La Corte</h3>
+                            <p data-en="Our largest room, with two arched windows over the garden and a separate sitting area with a sofa bed."
+                                data-it="La camera più ampia, con due finestre ad arco sul giardino e una zona salotto separata con divano letto.">
+                                Our largest room, with two arched windows over the garden and a separate sitting area
+                                with a sofa bed.</p>
+                            <div class="price"><span data-en="From" data-it="Da">From</span><strong>€190</strong><span
+                                    data-en="per night" data-it="a notte">per night</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Your stay -->
+        <section id="stay" class="experience">
+            <div class="wrap experience-grid">
+                <div class="reveal">
+                    <span class="eyebrow" data-en="Your stay" data-it="Il soggiorno">Your stay</span>
+                    <h2 data-en="Breakfast worth getting up for"
+                        data-it="Una colazione per cui vale la pena svegliarsi">Breakfast worth getting up for</h2>
+                    <p data-en="Every morning Giulia sets the long table in the courtyard with warm pandoro from the bakery on the corner, local cheeses, seasonal fruit, homemade jams and proper Italian coffee."
+                        data-it="Ogni mattina Giulia apparecchia il lungo tavolo in cortile con pandoro caldo del forno all'angolo, formaggi locali, frutta di stagione, marmellate fatte in casa e un vero caffè italiano.">
+                        Every morning Giulia sets the long table in the courtyard with warm pandoro from the bakery on
+                        the corner, local cheeses, seasonal fruit, homemade jams and proper Italian coffee.</p>
+                    <p data-en="In the evening, ask about a glass of Valpolicella from the family's friends in the hills."
+                        data-it="La sera, chiedi un calice di Valpolicella dei nostri amici in collina.">In the evening,
+                        ask about a glass of Valpolicella from the family's friends in the hills.</p>
+                    <ul class="perks">
+                        <li data-en="Breakfast included" data-it="Colazione inclusa">Breakfast included</li>
+                        <li data-en="Fast free Wi-Fi" data-it="Wi-Fi veloce gratuito">Fast free Wi-Fi</li>
+                        <li data-en="Air conditioning" data-it="Aria condizionata">Air conditioning</li>
+                        <li data-en="Opera ticket help" data-it="Aiuto per i biglietti dell'Opera">Opera ticket help
+                        </li>
+                        <li data-en="Luggage storage" data-it="Deposito bagagli">Luggage storage</li>
+                        <li data-en="Bikes to borrow" data-it="Biciclette a disposizione">Bikes to borrow</li>
+                    </ul>
+                </div>
+                <div class="breakfast-art reveal">
+                    <svg viewBox="0 0 400 360" role="img"
+                        aria-label="Illustration of an Italian breakfast table with coffee, pastries and fruit">
+                        <ellipse cx="200" cy="300" rx="190" ry="40" fill="#5A1825" />
+                        <rect x="20" y="180" width="360" height="120" rx="8" fill="#FAF6EF" />
+                        <path d="M20 200 h360" stroke="#C4683F" stroke-width="4" stroke-dasharray="14 10" />
+                        <!-- moka -->
+                        <path d="M70 100 l12 -30 h36 l12 30 l-10 40 h-40z" fill="#B8935A" />
+                        <rect x="66" y="140" width="68" height="40" fill="#8F7046" />
+                        <path d="M130 110 q22 6 14 30" stroke="#8F7046" stroke-width="6" fill="none" />
+                        <!-- cups -->
+                        <path d="M165 150 h44 v18 q0 12 -12 12 h-20 q-12 0 -12 -12z" fill="#FAF6EF" stroke="#2B2221"
+                            stroke-width="2" />
+                        <ellipse cx="187" cy="150" rx="22" ry="5" fill="#6B3E26" />
+                        <!-- pastries -->
+                        <path d="M230 170 q40 -50 90 0z" fill="#E2A65E" />
+                        <path d="M245 168 q25 -30 60 0" stroke="#B9783C" stroke-width="3" fill="none" />
+                        <circle cx="340" cy="160" r="18" fill="#C4683F" />
+                        <circle cx="356" cy="168" r="14" fill="#E69A5A" />
+                        <path d="M340 142 q4 -10 12 -10" stroke="#6F7350" stroke-width="3" fill="none" />
+                        <!-- jam -->
+                        <rect x="100" y="210" width="40" height="44" rx="6" fill="#6E1F2E" />
+                        <rect x="96" y="204" width="48" height="10" rx="3" fill="#B8935A" />
+                        <!-- flowers -->
+                        <rect x="250" y="210" width="26" height="44" rx="4" fill="#BFD3D6" />
+                        <g fill="#F3C9A8">
+                            <circle cx="255" cy="198" r="9" />
+                            <circle cx="272" cy="194" r="9" />
+                            <circle cx="263" cy="182" r="9" />
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location -->
+        <section class="walk" id="location">
+            <div class="wrap center">
+                <span class="eyebrow reveal" data-en="Location" data-it="Posizione">Location</span>
+                <h2 class="section-title reveal" style="margin-bottom: 0;" data-en="Everything is a short walk away"
+                    data-it="Tutto a pochi passi">Everything is a short walk away</h2>
+                <div class="walk-grid reveal">
+                    <div class="spot">
+                        <div class="min">4</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
+                        <h3>Arena di Verona</h3>
+                    </div>
+                    <div class="spot">
+                        <div class="min">5</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
+                        <h3>Piazza delle Erbe</h3>
+                    </div>
+                    <div class="spot">
+                        <div class="min">6</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
+                        <h3 data-en="Juliet's House" data-it="Casa di Giulietta">Juliet's House</h3>
+                    </div>
+                    <div class="spot">
+                        <div class="min">10</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
+                        <h3>Castelvecchio</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking -->
+        <section id="book">
+            <div class="wrap book-grid">
+                <div class="book-intro reveal">
+                    <span class="eyebrow" data-en="Book direct" data-it="Prenota direttamente">Book direct</span>
+                    <h2 data-en="Book your stay" data-it="Prenota il tuo soggiorno">Book your stay</h2>
+                    <p data-en="Choose your dates and room and your booking is confirmed instantly. Booking direct always gets you our best rate, plus a free welcome glass of wine."
+                        data-it="Scegli date e camera e la prenotazione è confermata subito. Prenotando direttamente hai sempre la tariffa migliore e un calice di benvenuto offerto.">
+                        Choose your dates and room and your booking is confirmed instantly. Booking direct always gets
+                        you our best rate, plus a free welcome glass of wine.</p>
+                    <p data-en="Free cancellation up to 7 days before arrival."
+                        data-it="Cancellazione gratuita fino a 7 giorni prima dell'arrivo.">Free cancellation up to 7
+                        days before arrival.</p>
+                    <p class="note" data-en="&ldquo;Ci vediamo a Verona.&rdquo; See you in Verona."
+                        data-it="&ldquo;Ci vediamo a Verona.&rdquo;">&ldquo;Ci vediamo a Verona.&rdquo; See you in
+                        Verona.</p>
+                </div>
+                <form class="reveal" id="book-form" novalidate>
+                    <div class="row">
+                        <div><label for="checkin" data-en="Check-in" data-it="Arrivo">Check-in</label><input type="date"
+                                id="checkin" required></div>
+                        <div><label for="checkout" data-en="Check-out" data-it="Partenza">Check-out</label><input
+                                type="date" id="checkout" required></div>
+                    </div>
+                    <p class="form-error" id="date-error" data-en="Check-out needs to be after check-in."
+                        data-it="La data di partenza deve essere successiva all'arrivo.">Check-out needs to be after
+                        check-in.</p>
+                    <div class="row">
+                        <div>
+                            <label for="room" data-en="Room" data-it="Camera">Room</label>
+                            <select id="room">
+                                <option value="145">Il Balconcino (€145)</option>
+                                <option value="125">La Soffitta (€125)</option>
+                                <option value="190">La Corte (€190)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="guests" data-en="Guests" data-it="Ospiti">Guests</label>
+                            <select id="guests">
+                                <option>1</option>
+                                <option selected>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div><label for="gname" data-en="Your name" data-it="Nome">Your name</label><input type="text"
+                                id="gname" autocomplete="name" required></div>
+                        <div><label for="gemail" data-en="Email" data-it="Email">Email</label><input type="email"
+                                id="gemail" autocomplete="email" required></div>
+                    </div>
+                    <div class="estimate"><span id="nights-label" data-en="Choose your dates"
+                            data-it="Scegli le date">Choose your dates</span><strong id="total">€0</strong></div>
+                    <p class="form-error" id="fields-error"
+                        data-en="Please choose your dates and add your name and email."
+                        data-it="Scegli le date e inserisci nome ed email.">Please choose your dates and add your name
+                        and email.</p>
+                    <button type="submit" class="btn" data-en="Book now" data-it="Prenota ora">Book now</button>
+                    <p class="form-msg" id="form-msg"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews">
+            <div class="wrap center">
+                <span class="eyebrow reveal" data-en="Guest words" data-it="Dicono di noi">Guest words</span>
+                <h2 class="section-title reveal" style="margin-bottom: 0;" data-en="Sample reviews"
+                    data-it="Recensioni di esempio">Sample reviews</h2>
+                <div class="review-grid">
+                    <div class="review reveal">
+                        <blockquote
+                            data-en="&ldquo;Giulia's restaurant list alone was worth the stay. We felt like we had family in Verona.&rdquo;"
+                            data-it="&ldquo;Solo la lista di ristoranti di Giulia valeva il soggiorno. Ci siamo sentiti come in famiglia.&rdquo;">
+                            &ldquo;Giulia's restaurant list alone was worth the stay. We felt like we had family in
+                            Verona.&rdquo;</blockquote><cite data-en="Sample review"
+                            data-it="Recensione di esempio">Sample review</cite>
+                    </div>
+                    <div class="review reveal">
+                        <blockquote
+                            data-en="&ldquo;Breakfast in the courtyard was the highlight of our whole Italy trip.&rdquo;"
+                            data-it="&ldquo;La colazione in cortile è stata il momento più bello del nostro viaggio in Italia.&rdquo;">
+                            &ldquo;Breakfast in the courtyard was the highlight of our whole Italy trip.&rdquo;
+                        </blockquote><cite data-en="Sample review" data-it="Recensione di esempio">Sample review</cite>
+                    </div>
+                    <div class="review reveal">
+                        <blockquote
+                            data-en="&ldquo;We walked out the door and were at the Arena for the opera in five minutes. Perfect.&rdquo;"
+                            data-it="&ldquo;Uscivamo di casa ed eravamo all'Arena per l'opera in cinque minuti. Perfetto.&rdquo;">
+                            &ldquo;We walked out the door and were at the Arena for the opera in five minutes.
+                            Perfect.&rdquo;</blockquote><cite data-en="Sample review"
+                            data-it="Recensione di esempio">Sample review</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="#top" class="logo"><span class="name">Casa Balconcino</span><span
+                            class="sub">Verona</span></a>
+                    <ul class="socials" aria-label="Casa Balconcino on social media">
+                        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                                </svg></a></li>
+                        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round">
+                                    <path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" />
+                                </svg></a></li>
+                        <li><a href="#" aria-label="Reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linejoin="round">
+                                    <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+                                </svg></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-en="Find us" data-it="Dove siamo">Find us</h4>
+                    <p data-en="Historic center<br>37121 Verona, Italy" data-it="Centro storico<br>37121 Verona">
+                        Historic center<br>37121 Verona, Italy</p>
+                </div>
+                <div>
+                    <h4 data-en="Contact" data-it="Contatti">Contact</h4>
+                    <p>hello@example.com<br><span data-en="Check-in 2pm to 8pm"
+                            data-it="Check-in dalle 14 alle 20">Check-in 2pm to 8pm</span></p>
+                </div>
+            </div>
+            <div class="foot-bottom">&copy; 2026 Casa Balconcino (<span data-en="fictional B&amp;B"
+                    data-it="B&amp;B immaginario">fictional B&amp;B</span>). <span data-en="Concept website by"
+                    data-it="Sito concept di">Concept website by</span> <a href="/">Willow &amp; Web Studio</a>.</div>
+        </div>
+    </footer>
+
+    <script>
+        // Language switch (English / Italian)
+        let lang = 'en';
+        function setLang(l) {
+            lang = l;
+            document.documentElement.lang = l;
+            document.querySelectorAll('[data-' + l + ']').forEach((el) => { el.innerHTML = el.dataset[l]; });
+            document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.lang === l ? 'true' : 'false'));
+            updateTotal();
+        }
+        document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+
+        // Booking estimate
+        const checkin = document.getElementById('checkin');
+        const checkout = document.getElementById('checkout');
+        const room = document.getElementById('room');
+        const label = document.getElementById('nights-label');
+        const total = document.getElementById('total');
+        const dateError = document.getElementById('date-error');
+        const today = new Date().toISOString().split('T')[0];
+        checkin.min = today; checkout.min = today;
+
+        function updateTotal() {
+            dateError.style.display = 'none';
+            if (!checkin.value || !checkout.value) {
+                label.textContent = lang === 'it' ? 'Scegli le date' : 'Choose your dates';
+                total.textContent = '€0';
+                return;
+            }
+            const nights = Math.round((new Date(checkout.value) - new Date(checkin.value)) / 86400000);
+            if (nights <= 0) {
+                dateError.style.display = 'block';
+                total.textContent = '€0';
+                return;
+            }
+            const word = lang === 'it' ? (nights === 1 ? 'notte' : 'notti') : (nights === 1 ? 'night' : 'nights');
+            label.textContent = nights + ' ' + word + (lang === 'it' ? ', colazione inclusa' : ', breakfast included');
+            total.textContent = '€' + (nights * Number(room.value));
+        }
+        [checkin, checkout, room].forEach((el) => el.addEventListener('change', updateTotal));
+        checkin.addEventListener('change', () => { checkout.min = checkin.value; });
+
+        // Instant booking confirmation (concept: nothing is actually booked)
+        document.getElementById('book-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const fieldsError = document.getElementById('fields-error');
+            const msg = document.getElementById('form-msg');
+            const name = document.getElementById('gname').value.trim();
+            const email = document.getElementById('gemail').value.trim();
+            const nights = Math.round((new Date(checkout.value) - new Date(checkin.value)) / 86400000);
+            msg.style.display = 'none';
+            if (!checkin.value || !checkout.value || !(nights > 0) || !name || !email.includes('@')) {
+                fieldsError.style.display = 'block';
+                return;
+            }
+            fieldsError.style.display = 'none';
+            const roomName = room.options[room.selectedIndex].text.split(' (')[0];
+            const fmt = (v) => new Date(v + 'T12:00').toLocaleDateString(lang === 'it' ? 'it-IT' : 'en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+            const price = '€' + (nights * Number(room.value));
+            msg.innerHTML = lang === 'it'
+                ? '<strong>Prenotazione confermata!</strong><br>' + roomName + ', dal ' + fmt(checkin.value) + ' al ' + fmt(checkout.value) + ' (' + price + '). Ti abbiamo inviato i dettagli all\'indirizzo ' + email + '.<br><em>Sito concept: nessuna prenotazione reale è stata effettuata.</em>'
+                : '<strong>Booking confirmed!</strong><br>' + roomName + ', ' + fmt(checkin.value) + ' to ' + fmt(checkout.value) + ' (' + price + '). Your confirmation is on its way to ' + email + '.<br><em>Concept site: no real booking was made.</em>';
+            msg.style.display = 'block';
+        });
+
+        // Fade in on scroll
+        const items = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+            }, { threshold: 0.1 });
+            items.forEach((el) => io.observe(el));
+        } else {
+            items.forEach((el) => el.classList.add('visible'));
+        }
+    </script>
+</body>
+
+</html>

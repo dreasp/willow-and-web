@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernway Counseling | Therapy for Anxiety, Burnout and Life Transitions</title>
+    <meta name="description"
+        content="Fernway Counseling offers warm, evidence-based therapy for adults dealing with anxiety, burnout, relationships and big life changes. In person in Portland and online across Oregon.">
+    <!-- Concept site: kept out of search results so no one mistakes it for a real practice -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:title" content="Fernway Counseling">
+    <meta property="og:description"
+        content="Warm, evidence-based therapy for adults. In person in Portland and online across Oregon.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F7F3EC;
+            --sand: #EDE5D8;
+            --sage: #7C8F78;
+            --sage-light: #DCE3D6;
+            --forest: #2E3A2F;
+            --clay: #B9785A;
+            --clay-dark: #9C5F43;
+            --text: #36403A;
+            --muted: #5E6A61;
+            --radius: 18px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+            background: var(--cream);
+            color: var(--text);
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: "Fraunces", Georgia, serif;
+            color: var(--forest);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        img,
+        svg {
+            display: block;
+            max-width: 100%;
+        }
+
+        .wrap {
+            width: min(1120px, 92%);
+            margin: 0 auto;
+        }
+
+        /* Concept banner */
+        .concept-bar {
+            background: var(--forest);
+            color: var(--cream);
+            text-align: center;
+            font-size: 14px;
+            padding: 8px 12px;
+        }
+
+        .concept-bar a {
+            color: #F2D3C2;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(247, 243, 236, 0.92);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--sand);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 16px 0;
+            gap: 16px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo span {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 22px;
+            color: var(--forest);
+            font-weight: 600;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--muted);
+        }
+
+        .nav-links a:hover {
+            color: var(--forest);
+        }
+
+        .nav-links a.btn {
+            color: #fff;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--clay-dark);
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 26px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.2s;
+        }
+
+        .btn:hover {
+            background: var(--forest);
+            transform: translateY(-2px);
+        }
+
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 15px;
+        }
+
+        .btn-ghost {
+            background: transparent;
+            color: var(--forest);
+            border: 1.5px solid var(--forest);
+        }
+
+        .btn-ghost:hover {
+            background: var(--forest);
+            color: #fff;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 80px 0 90px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 56px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            display: inline-block;
+            background: var(--sage-light);
+            color: var(--forest);
+            font-size: 14px;
+            font-weight: 600;
+            padding: 6px 14px;
+            border-radius: 999px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 5vw, 58px);
+            margin-bottom: 22px;
+        }
+
+        .hero h1 em {
+            font-style: italic;
+            color: var(--clay-dark);
+        }
+
+        .hero p.lead {
+            font-size: 19px;
+            color: var(--muted);
+            max-width: 520px;
+            margin-bottom: 34px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .hero-note {
+            margin-top: 22px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .hero-art {
+            position: relative;
+        }
+
+        .hero-art .card {
+            position: absolute;
+            bottom: 26px;
+            left: -24px;
+            background: #fff;
+            border-radius: 14px;
+            padding: 14px 18px;
+            box-shadow: 0 14px 40px rgba(46, 58, 47, 0.12);
+            font-size: 14px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #6FAF7A;
+            flex-shrink: 0;
+        }
+
+        /* Trust strip */
+        .trust {
+            background: var(--sand);
+            padding: 26px 0;
+        }
+
+        .trust ul {
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .trust li {
+            font-weight: 500;
+            color: var(--forest);
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        section {
+            padding: 96px 0;
+        }
+
+        .section-head {
+            max-width: 640px;
+            margin-bottom: 52px;
+        }
+
+        .section-head h2 {
+            font-size: clamp(30px, 3.6vw, 42px);
+            margin-bottom: 14px;
+        }
+
+        .section-head p {
+            color: var(--muted);
+            font-size: 18px;
+        }
+
+        .center {
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+
+        .service {
+            background: #fff;
+            border-radius: var(--radius);
+            padding: 30px 26px;
+            border: 1px solid var(--sand);
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+
+        .service:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(46, 58, 47, 0.1);
+        }
+
+        .icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: var(--sage-light);
+            display: grid;
+            place-items: center;
+            margin-bottom: 20px;
+        }
+
+        .service h3 {
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .service p {
+            font-size: 15.5px;
+            color: var(--muted);
+        }
+
+        /* About */
+        .about {
+            background: var(--forest);
+            color: #E9EDE6;
+        }
+
+        .about h2 {
+            color: #fff;
+            font-size: clamp(30px, 3.6vw, 42px);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.85fr 1.15fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .about p {
+            margin-bottom: 18px;
+            color: #D3DACF;
+        }
+
+        .creds {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 26px;
+        }
+
+        .creds span {
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 999px;
+            padding: 6px 14px;
+            font-size: 14px;
+        }
+
+        blockquote {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 24px;
+            line-height: 1.45;
+            color: #fff;
+            border-left: 3px solid var(--clay);
+            padding-left: 22px;
+            margin: 28px 0;
+        }
+
+        /* Steps */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            counter-reset: step;
+        }
+
+        .step {
+            position: relative;
+            padding-top: 64px;
+        }
+
+        .step::before {
+            counter-increment: step;
+            content: counter(step);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: var(--clay-dark);
+            color: #fff;
+            font-weight: 600;
+            display: grid;
+            place-items: center;
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 20px;
+        }
+
+        .step h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        .step p {
+            color: var(--muted);
+        }
+
+        /* Fees */
+        .fees {
+            background: var(--sage-light);
+        }
+
+        .fees-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .fee {
+            background: var(--cream);
+            border-radius: var(--radius);
+            padding: 32px 28px;
+        }
+
+        .fee .price {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 40px;
+            color: var(--forest);
+            margin: 8px 0 4px;
+        }
+
+        .fee .per {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        .fee ul {
+            list-style: none;
+            font-size: 15.5px;
+        }
+
+        .fee li {
+            padding: 6px 0;
+            border-top: 1px solid var(--sand);
+        }
+
+        .fee.featured {
+            background: var(--forest);
+            color: #E9EDE6;
+        }
+
+        .fee.featured h3,
+        .fee.featured .price {
+            color: #fff;
+        }
+
+        .fee.featured .per {
+            color: #C8D1C4;
+        }
+
+        .fee.featured li {
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        /* FAQ */
+        .faq {
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        details {
+            background: #fff;
+            border: 1px solid var(--sand);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 14px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--forest);
+            font-size: 17.5px;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 24px;
+            line-height: 1;
+            color: var(--clay-dark);
+            transition: transform 0.2s;
+        }
+
+        details[open] summary::after {
+            transform: rotate(45deg);
+        }
+
+        details p {
+            margin-top: 12px;
+            color: var(--muted);
+        }
+
+        /* Contact */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 56px;
+        }
+
+        .contact-info p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .contact-info strong {
+            color: var(--forest);
+        }
+
+        .crisis {
+            background: #FBEDE6;
+            border-left: 4px solid var(--clay);
+            padding: 16px 18px;
+            border-radius: 10px;
+            font-size: 15px;
+            margin-top: 26px;
+        }
+
+        form {
+            background: #fff;
+            padding: 36px;
+            border-radius: var(--radius);
+            border: 1px solid var(--sand);
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--forest);
+            margin-bottom: 6px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1.5px solid var(--sand);
+            border-radius: 10px;
+            font: inherit;
+            font-size: 16px;
+            background: var(--cream);
+            color: var(--text);
+            margin-bottom: 18px;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--sage);
+            background: #fff;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-msg {
+            display: none;
+            margin-top: 14px;
+            color: var(--forest);
+            font-weight: 500;
+        }
+
+        footer {
+            background: var(--forest);
+            color: #C8D1C4;
+            padding: 44px 0;
+            font-size: 14.5px;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        footer a {
+            color: #F2D3C2;
+        }
+
+        /* Gentle reveal on scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+        /* Mobile */
+        @media (max-width: 960px) {
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .fees-grid {
+                grid-template-columns: 1fr;
+                max-width: 460px;
+                margin: 0 auto;
+            }
+        }
+
+        @media (max-width: 820px) {
+            .nav-links li:not(:last-child) {
+                display: none;
+            }
+
+            .hero {
+                padding: 56px 0 64px;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .hero-art .card {
+                left: 12px;
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 72px 0;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            form {
+                padding: 26px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="concept-bar">
+        Concept website designed by <a href="/">Willow &amp; Web Studio</a>. Fernway Counseling is a fictional practice.
+    </div>
+
+    <header>
+        <nav class="wrap nav" aria-label="Main">
+            <a href="#top" class="logo" aria-label="Fernway Counseling home">
+                <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+                    <circle cx="17" cy="17" r="17" fill="#DCE3D6" />
+                    <path d="M17 27 C17 19 17 13 17 7" stroke="#2E3A2F" stroke-width="1.6" fill="none"
+                        stroke-linecap="round" />
+                    <path
+                        d="M17 12 C13 11 11 9 10 7 M17 12 C21 11 23 9 24 7 M17 17 C12.5 16 10 14 9 11.5 M17 17 C21.5 16 24 14 25 11.5 M17 22 C13 21 11 19.5 10 17 M17 22 C21 21 23 19.5 24 17"
+                        stroke="#7C8F78" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                </svg>
+                <span>Fernway</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="btn btn-small">Book a free call</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <span class="eyebrow">Now accepting new clients</span>
+                    <h1>A calmer place to <em>untangle</em> what feels heavy.</h1>
+                    <p class="lead">Warm, practical therapy for adults dealing with anxiety, burnout and big life
+                        changes. In person in Portland, or online from anywhere in Oregon.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn">Book a free 15-minute call</a>
+                        <a href="#services" class="btn btn-ghost">How I can help</a>
+                    </div>
+                    <p class="hero-note">No waitlist. Evening appointments available.</p>
+                </div>
+                <div class="hero-art">
+                    <svg viewBox="0 0 460 480" role="img" aria-label="Illustration of soft hills and a rising sun">
+                        <defs>
+                            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stop-color="#F2D9C8" />
+                                <stop offset="1" stop-color="#F7F3EC" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M60 40 Q230 -20 400 40 Q470 200 410 380 Q230 500 50 380 Q-10 200 60 40Z"
+                            fill="url(#sky)" />
+                        <circle cx="300" cy="190" r="58" fill="#E3A885" opacity="0.85" />
+                        <path d="M20 330 Q140 230 260 300 T450 280 L450 420 Q230 500 20 400Z" fill="#9BAE96" />
+                        <path d="M10 370 Q150 300 290 360 T460 350 L455 420 Q230 510 15 410Z" fill="#7C8F78" />
+                        <path d="M40 420 Q200 360 420 410 Q240 500 40 420Z" fill="#2E3A2F" opacity="0.85" />
+                        <g stroke="#2E3A2F" stroke-width="2.4" fill="none" stroke-linecap="round">
+                            <path d="M110 395 C110 360 112 330 115 300" />
+                            <path
+                                d="M113 330 C100 326 92 318 88 308 M113 330 C126 326 134 316 137 306 M112 355 C98 350 90 342 86 330 M112 355 C126 350 134 341 138 329 M111 378 C98 374 92 366 88 356 M111 378 C124 374 131 366 134 356" />
+                        </g>
+                    </svg>
+                    <div class="card"><span class="dot"></span><span><strong>Next opening:</strong> Thursday, 6:00
+                            pm</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust strip -->
+        <div class="trust">
+            <ul class="wrap">
+                <li>&#10003; Licensed Professional Counselor</li>
+                <li>&#10003; In person and online</li>
+                <li>&#10003; Sliding scale available</li>
+                <li>&#10003; Superbills for out-of-network insurance</li>
+            </ul>
+        </div>
+
+        <!-- Services -->
+        <section id="services">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <h2>What we can work on together</h2>
+                    <p>Every person is different, but these are the things clients most often bring to our first
+                        session.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service reveal">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                                stroke-width="1.8" stroke-linecap="round">
+                                <path d="M3 12c3-6 6 6 9 0s6 6 9 0" />
+                            </svg>
+                        </div>
+                        <h3>Anxiety</h3>
+                        <p>Racing thoughts, constant worry, trouble switching off. We'll find tools that actually fit
+                            your life.</p>
+                    </article>
+                    <article class="service reveal">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                                stroke-width="1.8" stroke-linecap="round">
+                                <rect x="4" y="8" width="14" height="10" rx="2" />
+                                <path d="M18 11h2v4h-2" />
+                                <path d="M7 12v2" />
+                            </svg>
+                        </div>
+                        <h3>Burnout</h3>
+                        <p>When work and responsibilities have drained the tank, we'll rebuild energy and set boundaries
+                            that hold.</p>
+                    </article>
+                    <article class="service reveal">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                                stroke-width="1.8" stroke-linecap="round">
+                                <circle cx="8" cy="9" r="3" />
+                                <circle cx="16" cy="9" r="3" />
+                                <path d="M3 19c1-3 3-4 5-4s4 1 5 4M11 19c1-3 3-4 5-4s4 1 5 4" />
+                            </svg>
+                        </div>
+                        <h3>Relationships</h3>
+                        <p>Communication, conflict, loneliness or people-pleasing. Understand your patterns and change
+                            them.</p>
+                    </article>
+                    <article class="service reveal">
+                        <div class="icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                                stroke-width="1.8" stroke-linecap="round">
+                                <path d="M4 20h16" />
+                                <path d="M7 20V10l5-5 5 5v10" />
+                                <path d="M12 20v-5" />
+                            </svg>
+                        </div>
+                        <h3>Life transitions</h3>
+                        <p>A move, a breakup, a new job, becoming a parent. Find your footing when everything is
+                            changing.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+            <div class="wrap about-grid">
+                <div class="reveal">
+                    <svg viewBox="0 0 400 440" role="img"
+                        aria-label="Illustrated portrait placeholder of the therapist">
+                        <rect x="0" y="0" width="400" height="440" rx="200" fill="#3B4A3C" />
+                        <circle cx="200" cy="170" r="70" fill="#E8C3A8" />
+                        <path d="M130 160 Q130 90 200 88 Q275 88 272 165 Q262 120 200 118 Q145 120 130 160Z"
+                            fill="#5A3E2E" />
+                        <path d="M80 440 Q90 300 200 290 Q310 300 320 440Z" fill="#B9785A" />
+                        <path d="M170 292 Q200 320 230 292" stroke="#9C5F43" stroke-width="4" fill="none" />
+                    </svg>
+                </div>
+                <div class="reveal">
+                    <h2>Hi, I'm Clara.</h2>
+                    <blockquote>"You don't have to have it all figured out before you reach out. That's what we're here
+                        to do."</blockquote>
+                    <p>I'm a licensed counselor with ten years of experience helping adults who look fine on the outside
+                        but feel stretched thin on the inside. Many of my clients are high achievers, caregivers and
+                        people in helping professions who are great at supporting everyone except themselves.</p>
+                    <p>My approach is warm, collaborative and practical. I draw on cognitive behavioral therapy (CBT),
+                        acceptance and commitment therapy (ACT) and mindfulness, and I'll always explain what we're
+                        doing and why.</p>
+                    <div class="creds">
+                        <span>MA, Clinical Mental Health Counseling</span>
+                        <span>LPC, Oregon</span>
+                        <span>CBT &amp; ACT trained</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section>
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <h2>Getting started is simple</h2>
+                    <p>No pressure and no commitment until you feel it's the right fit.</p>
+                </div>
+                <div class="steps">
+                    <div class="step reveal">
+                        <h3>Book a free call</h3>
+                        <p>A relaxed 15-minute chat to talk about what's going on and ask any questions you have.</p>
+                    </div>
+                    <div class="step reveal">
+                        <h3>Your first session</h3>
+                        <p>We'll get to know each other, explore what you want to change and shape a plan together.</p>
+                    </div>
+                    <div class="step reveal">
+                        <h3>Grow at your pace</h3>
+                        <p>Weekly or biweekly sessions, in person or online, adjusted as you start feeling better.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fees -->
+        <section class="fees" id="fees">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <h2>Fees and insurance</h2>
+                    <p>Clear pricing, with no surprises. A limited number of sliding scale spots are available.</p>
+                </div>
+                <div class="fees-grid">
+                    <div class="fee reveal">
+                        <h3>Consultation</h3>
+                        <div class="price">Free</div>
+                        <div class="per">15 minutes, by phone or video</div>
+                        <ul>
+                            <li>See if we're a good fit</li>
+                            <li>Ask about my approach</li>
+                            <li>No commitment</li>
+                        </ul>
+                    </div>
+                    <div class="fee featured reveal">
+                        <h3>Individual session</h3>
+                        <div class="price">$150</div>
+                        <div class="per">50 minutes</div>
+                        <ul>
+                            <li>In person in Portland or online</li>
+                            <li>Evening times available</li>
+                            <li>Superbills for out-of-network claims</li>
+                        </ul>
+                    </div>
+                    <div class="fee reveal">
+                        <h3>Sliding scale</h3>
+                        <div class="price">$90&ndash;130</div>
+                        <div class="per">50 minutes, limited spots</div>
+                        <ul>
+                            <li>Based on income</li>
+                            <li>Same care, same session length</li>
+                            <li>Just ask on your free call</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <div class="wrap">
+                <div class="section-head center reveal">
+                    <h2>Questions people often ask</h2>
+                </div>
+                <div class="faq reveal">
+                    <details>
+                        <summary>Do you take insurance?</summary>
+                        <p>I'm an out-of-network provider. I can give you a superbill each month, which many insurance
+                            plans will partly reimburse. It's worth calling your insurer to ask about out-of-network
+                            mental health benefits.</p>
+                    </details>
+                    <details>
+                        <summary>Is online therapy as effective as in person?</summary>
+                        <p>Research shows online therapy works just as well for most people and concerns. Many clients
+                            like skipping the commute and talking from somewhere they feel comfortable.</p>
+                    </details>
+                    <details>
+                        <summary>How long will I need therapy?</summary>
+                        <p>It depends on what you're working on. Some clients come for a few months to handle a specific
+                            challenge, while others stay longer for deeper work. We'll check in regularly on how it's
+                            going.</p>
+                    </details>
+                    <details>
+                        <summary>What if I don't know what to talk about?</summary>
+                        <p>That's completely normal. You don't need an agenda. Part of my job is helping you find the
+                            words, and we'll start wherever feels easiest.</p>
+                    </details>
+                    <details>
+                        <summary>Is everything I say confidential?</summary>
+                        <p>Yes, with a few legal exceptions that I'll explain in our first session, such as a risk of
+                            serious harm to yourself or someone else.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" style="background: var(--sand);">
+            <div class="wrap contact-grid">
+                <div class="contact-info reveal">
+                    <h2 style="font-size: clamp(30px, 3.6vw, 42px); margin-bottom: 18px;">Let's talk</h2>
+                    <p>Send a short message and I'll get back to you within one business day to set up your free
+                        consultation.</p>
+                    <p><strong>Phone:</strong> (503) 555-0142<br>
+                        <strong>Email:</strong> hello@example.com<br>
+                        <strong>Office:</strong> Southeast Portland, Oregon
+                    </p>
+                    <p><strong>Hours:</strong> Monday to Thursday, 9:00 am to 8:00 pm</p>
+                    <div class="crisis">
+                        <strong>In crisis?</strong> This form isn't monitored around the clock. If you need help right
+                        now, call or text 988 (Suicide &amp; Crisis Lifeline, US) or your local emergency number.
+                    </div>
+                </div>
+                <form class="reveal" id="contact-form">
+                    <div class="row">
+                        <div>
+                            <label for="name">Your name</label>
+                            <input id="name" name="name" type="text" autocomplete="name" required>
+                        </div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <label for="format">Preferred format</label>
+                    <select id="format" name="format">
+                        <option>No preference</option>
+                        <option>In person (Portland)</option>
+                        <option>Online</option>
+                    </select>
+                    <label for="message">What would you like help with? (optional)</label>
+                    <textarea id="message" name="message"></textarea>
+                    <button type="submit" class="btn">Request a free call</button>
+                    <p class="form-msg" id="form-msg" role="status">Thanks! This is a concept site, so no message was
+                        sent.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-grid">
+            <span>&copy; 2026 Fernway Counseling (fictional practice)</span>
+            <span>Concept website by <a href="/">Willow &amp; Web Studio</a></span>
+        </div>
+    </footer>
+
+    <script>
+        // Fade sections in as they scroll into view
+        const items = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((e) => {
+                    if (e.isIntersecting) {e.target.classList.add('visible'); io.unobserve(e.target);}
+                });
+            }, {threshold: 0.12});
+            items.forEach((el) => io.observe(el));
+        } else {
+            items.forEach((el) => el.classList.add('visible'));
+        }
+
+        // Demo form: show a message instead of sending
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('form-msg').style.display = 'block';
+            e.target.reset();
+        });
+    </script>
+</body>
+
+</html>
