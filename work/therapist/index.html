@@ -16,19 +16,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,600;0,800;1,700&family=Nunito+Sans:wght@400;600;700&display=swap"
         rel="stylesheet">
     <style>
         :root {
-            --cream: #F7F3EC;
-            --sand: #EDE5D8;
-            --sage: #7C8F78;
-            --sage-light: #DCE3D6;
-            --forest: #2E3A2F;
-            --clay: #B9785A;
-            --clay-dark: #9C5F43;
-            --text: #36403A;
-            --muted: #5E6A61;
+            --cream: #F4F6FA;
+            --sand: #E6EBF3;
+            --sage: #8EA3C4;
+            --sage-light: #DDE5F2;
+            --forest: #1E2B45;
+            --clay: #9B8AC4;
+            --clay-dark: #6F5FA8;
+            --text: #2A3244;
+            --muted: #5C667A;
             --radius: 18px;
         }
 
@@ -43,7 +43,7 @@
         }
 
         body {
-            font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-family: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
             background: var(--cream);
             color: var(--text);
             line-height: 1.7;
@@ -53,10 +53,11 @@
         h1,
         h2,
         h3 {
-            font-family: "Fraunces", Georgia, serif;
+            font-family: "Nunito", "Segoe UI", sans-serif;
             color: var(--forest);
-            font-weight: 600;
-            line-height: 1.2;
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -0.01em;
         }
 
         a {
@@ -84,7 +85,7 @@
         }
 
         .concept-bar a {
-            color: #F2D3C2;
+            color: #C9BEF0;
         }
 
         /* Header */
@@ -92,7 +93,7 @@
             position: sticky;
             top: 0;
             z-index: 10;
-            background: rgba(247, 243, 236, 0.92);
+            background: rgba(244, 246, 250, 0.92);
             backdrop-filter: blur(8px);
             border-bottom: 1px solid var(--sand);
         }
@@ -113,7 +114,7 @@
         }
 
         .logo span {
-            font-family: "Fraunces", Georgia, serif;
+            font-family: "Nunito", "Segoe UI", sans-serif;
             font-size: 22px;
             color: var(--forest);
             font-weight: 600;
@@ -241,7 +242,7 @@
             background: #fff;
             border-radius: 14px;
             padding: 14px 18px;
-            box-shadow: 0 14px 40px rgba(46, 58, 47, 0.12);
+            box-shadow: 0 14px 40px rgba(30, 43, 69, 0.12);
             font-size: 14px;
             display: flex;
             gap: 12px;
@@ -321,7 +322,7 @@
 
         .service:hover {
             transform: translateY(-6px);
-            box-shadow: 0 18px 40px rgba(46, 58, 47, 0.1);
+            box-shadow: 0 18px 40px rgba(30, 43, 69, 0.1);
         }
 
         .icon {
@@ -347,7 +348,7 @@
         /* About */
         .about {
             background: var(--forest);
-            color: #E9EDE6;
+            color: #E6EBF5;
         }
 
         .about h2 {
@@ -364,7 +365,7 @@
 
         .about p {
             margin-bottom: 18px;
-            color: #D3DACF;
+            color: #CBD3E3;
         }
 
         .creds {
@@ -382,7 +383,7 @@
         }
 
         blockquote {
-            font-family: "Fraunces", Georgia, serif;
+            font-family: "Nunito", "Segoe UI", sans-serif;
             font-size: 24px;
             line-height: 1.45;
             color: #fff;
@@ -418,7 +419,7 @@
             font-weight: 600;
             display: grid;
             place-items: center;
-            font-family: "Fraunces", Georgia, serif;
+            font-family: "Nunito", "Segoe UI", sans-serif;
             font-size: 20px;
         }
 
@@ -449,7 +450,7 @@
         }
 
         .fee .price {
-            font-family: "Fraunces", Georgia, serif;
+            font-family: "Nunito", "Segoe UI", sans-serif;
             font-size: 40px;
             color: var(--forest);
             margin: 8px 0 4px;
@@ -473,7 +474,7 @@
 
         .fee.featured {
             background: var(--forest);
-            color: #E9EDE6;
+            color: #E6EBF5;
         }
 
         .fee.featured h3,
@@ -482,7 +483,7 @@
         }
 
         .fee.featured .per {
-            color: #C8D1C4;
+            color: #B9C3D8;
         }
 
         .fee.featured li {
@@ -552,7 +553,7 @@
         }
 
         .crisis {
-            background: #FBEDE6;
+            background: #EEEAF8;
             border-left: 4px solid var(--clay);
             padding: 16px 18px;
             border-radius: 10px;
@@ -617,7 +618,7 @@
 
         footer {
             background: var(--forest);
-            color: #C8D1C4;
+            color: #B9C3D8;
             padding: 44px 0;
             font-size: 14.5px;
         }
@@ -631,7 +632,7 @@
         }
 
         footer a {
-            color: #F2D3C2;
+            color: #C9BEF0;
         }
 
         /* Gentle reveal on scroll */
@@ -727,12 +728,12 @@
         <nav class="wrap nav" aria-label="Main">
             <a href="#top" class="logo" aria-label="Fernway Counseling home">
                 <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
-                    <circle cx="17" cy="17" r="17" fill="#DCE3D6" />
-                    <path d="M17 27 C17 19 17 13 17 7" stroke="#2E3A2F" stroke-width="1.6" fill="none"
+                    <circle cx="17" cy="17" r="17" fill="#DDE5F2" />
+                    <path d="M17 27 C17 19 17 13 17 7" stroke="#1E2B45" stroke-width="1.6" fill="none"
                         stroke-linecap="round" />
                     <path
                         d="M17 12 C13 11 11 9 10 7 M17 12 C21 11 23 9 24 7 M17 17 C12.5 16 10 14 9 11.5 M17 17 C21.5 16 24 14 25 11.5 M17 22 C13 21 11 19.5 10 17 M17 22 C21 21 23 19.5 24 17"
-                        stroke="#7C8F78" stroke-width="1.6" fill="none" stroke-linecap="round" />
+                        stroke="#8EA3C4" stroke-width="1.6" fill="none" stroke-linecap="round" />
                 </svg>
                 <span>Fernway</span>
             </a>
@@ -762,20 +763,20 @@
                     <p class="hero-note">No waitlist. Evening appointments available.</p>
                 </div>
                 <div class="hero-art">
-                    <svg viewBox="0 0 460 480" role="img" aria-label="Illustration of soft hills and a rising sun">
+                    <svg viewBox="0 0 460 480" role="img" aria-label="Illustration of soft hills under a pale moon">
                         <defs>
                             <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-                                <stop offset="0" stop-color="#F2D9C8" />
-                                <stop offset="1" stop-color="#F7F3EC" />
+                                <stop offset="0" stop-color="#E4DDF4" />
+                                <stop offset="1" stop-color="#F4F6FA" />
                             </linearGradient>
                         </defs>
                         <path d="M60 40 Q230 -20 400 40 Q470 200 410 380 Q230 500 50 380 Q-10 200 60 40Z"
                             fill="url(#sky)" />
-                        <circle cx="300" cy="190" r="58" fill="#E3A885" opacity="0.85" />
-                        <path d="M20 330 Q140 230 260 300 T450 280 L450 420 Q230 500 20 400Z" fill="#9BAE96" />
-                        <path d="M10 370 Q150 300 290 360 T460 350 L455 420 Q230 510 15 410Z" fill="#7C8F78" />
-                        <path d="M40 420 Q200 360 420 410 Q240 500 40 420Z" fill="#2E3A2F" opacity="0.85" />
-                        <g stroke="#2E3A2F" stroke-width="2.4" fill="none" stroke-linecap="round">
+                        <circle cx="300" cy="190" r="58" fill="#F3E3C3" opacity="0.85" />
+                        <path d="M20 330 Q140 230 260 300 T450 280 L450 420 Q230 500 20 400Z" fill="#A9BAD6" />
+                        <path d="M10 370 Q150 300 290 360 T460 350 L455 420 Q230 510 15 410Z" fill="#8EA3C4" />
+                        <path d="M40 420 Q200 360 420 410 Q240 500 40 420Z" fill="#1E2B45" opacity="0.85" />
+                        <g stroke="#1E2B45" stroke-width="2.4" fill="none" stroke-linecap="round">
                             <path d="M110 395 C110 360 112 330 115 300" />
                             <path
                                 d="M113 330 C100 326 92 318 88 308 M113 330 C126 326 134 316 137 306 M112 355 C98 350 90 342 86 330 M112 355 C126 350 134 341 138 329 M111 378 C98 374 92 366 88 356 M111 378 C124 374 131 366 134 356" />
@@ -808,7 +809,7 @@
                 <div class="services-grid">
                     <article class="service reveal">
                         <div class="icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E2B45"
                                 stroke-width="1.8" stroke-linecap="round">
                                 <path d="M3 12c3-6 6 6 9 0s6 6 9 0" />
                             </svg>
@@ -819,7 +820,7 @@
                     </article>
                     <article class="service reveal">
                         <div class="icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E2B45"
                                 stroke-width="1.8" stroke-linecap="round">
                                 <rect x="4" y="8" width="14" height="10" rx="2" />
                                 <path d="M18 11h2v4h-2" />
@@ -832,7 +833,7 @@
                     </article>
                     <article class="service reveal">
                         <div class="icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E2B45"
                                 stroke-width="1.8" stroke-linecap="round">
                                 <circle cx="8" cy="9" r="3" />
                                 <circle cx="16" cy="9" r="3" />
@@ -845,7 +846,7 @@
                     </article>
                     <article class="service reveal">
                         <div class="icon" aria-hidden="true">
-                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E3A2F"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1E2B45"
                                 stroke-width="1.8" stroke-linecap="round">
                                 <path d="M4 20h16" />
                                 <path d="M7 20V10l5-5 5 5v10" />
@@ -866,12 +867,12 @@
                 <div class="reveal">
                     <svg viewBox="0 0 400 440" role="img"
                         aria-label="Illustrated portrait placeholder of the therapist">
-                        <rect x="0" y="0" width="400" height="440" rx="200" fill="#3B4A3C" />
+                        <rect x="0" y="0" width="400" height="440" rx="200" fill="#2C3B5C" />
                         <circle cx="200" cy="170" r="70" fill="#E8C3A8" />
                         <path d="M130 160 Q130 90 200 88 Q275 88 272 165 Q262 120 200 118 Q145 120 130 160Z"
                             fill="#5A3E2E" />
-                        <path d="M80 440 Q90 300 200 290 Q310 300 320 440Z" fill="#B9785A" />
-                        <path d="M170 292 Q200 320 230 292" stroke="#9C5F43" stroke-width="4" fill="none" />
+                        <path d="M80 440 Q90 300 200 290 Q310 300 320 440Z" fill="#9B8AC4" />
+                        <path d="M170 292 Q200 320 230 292" stroke="#6F5FA8" stroke-width="4" fill="none" />
                     </svg>
                 </div>
                 <div class="reveal">
@@ -1054,9 +1055,9 @@
         if ('IntersectionObserver' in window) {
             const io = new IntersectionObserver((entries) => {
                 entries.forEach((e) => {
-                    if (e.isIntersecting) {e.target.classList.add('visible'); io.unobserve(e.target);}
+                    if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
                 });
-            }, {threshold: 0.12});
+            }, { threshold: 0.12 });
             items.forEach((el) => io.observe(el));
         } else {
             items.forEach((el) => el.classList.add('visible'));
