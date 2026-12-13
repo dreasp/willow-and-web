@@ -1349,6 +1349,15 @@
 
     <script>
 
+        // Open every link that leaves this page in a new tab
+        document.querySelectorAll('a[href]').forEach((a) => {
+            const href = a.getAttribute('href');
+            if (!href.startsWith('#') && !href.startsWith('mailto:')) {
+                a.target = '_blank';
+                a.rel = 'noopener';
+            }
+        });
+
         // Fade in on scroll
         const items = document.querySelectorAll('.reveal');
         if ('IntersectionObserver' in window) {
