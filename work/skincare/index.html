@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oriel Skin | Clean Skincare Rituals</title>
+    <meta name="description"
+        content="Oriel Skin makes gentle, plant-powered skincare for calm, glowing skin. Serums, creams and cleansers made in small batches.">
+    <!-- Concept site: kept out of search results so no one mistakes it for a real brand -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:title" content="Oriel Skin">
+    <meta property="og:description" content="Gentle, plant-powered skincare rituals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Figtree:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bone: #F7F1EA;
+            --sand: #EDE2D5;
+            --blush: #E8CFC1;
+            --clay: #B9785F;
+            --cocoa: #3A2A22;
+            --muted: #7A6A60;
+            --line: #E2D5C7;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+            background: var(--bone);
+            color: var(--cocoa);
+            font-size: 16px;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        .serif {
+            font-family: "Bodoni Moda", "Didot", Georgia, serif;
+            font-weight: 400;
+            line-height: 1.05;
+            letter-spacing: -0.01em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .wrap {
+            width: min(1240px, 92%);
+            margin: 0 auto;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--clay);
+            font-weight: 600;
+        }
+
+        /* Photo frames: soft color shows if a photo can't load */
+        .ph {
+            background: linear-gradient(135deg, var(--blush), var(--sand));
+            overflow: hidden;
+            position: relative;
+        }
+
+        .concept-bar {
+            background: var(--cocoa);
+            color: var(--bone);
+            text-align: center;
+            font-size: 13px;
+            padding: 8px 12px;
+        }
+
+        .concept-bar a {
+            color: var(--blush);
+            text-decoration: underline;
+        }
+
+        .announce {
+            background: var(--blush);
+            text-align: center;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            padding: 9px;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(247, 241, 234, 0.94);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .nav {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            padding: 18px 0;
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            font-size: 14px;
+            letter-spacing: 0.06em;
+        }
+
+        .nav ul a:hover {
+            color: var(--clay);
+        }
+
+        .logo {
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-size: 30px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .nav-right {
+            display: flex;
+            justify-content: flex-end;
+            gap: 22px;
+            align-items: center;
+            font-size: 14px;
+        }
+
+        .bag {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .bag-count {
+            background: var(--cocoa);
+            color: var(--bone);
+            border-radius: 999px;
+            min-width: 22px;
+            height: 22px;
+            display: grid;
+            place-items: center;
+            font-size: 12px;
+            padding: 0 6px;
+            transition: transform 0.25s;
+        }
+
+        .bag-count.bump {
+            transform: scale(1.35);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--cocoa);
+            color: var(--bone);
+            padding: 16px 34px;
+            border-radius: 999px;
+            font-size: 14px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border: 1px solid var(--cocoa);
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.25s, color 0.25s;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--cocoa);
+        }
+
+        .btn.ghost {
+            background: transparent;
+            color: var(--cocoa);
+        }
+
+        .btn.ghost:hover {
+            background: var(--cocoa);
+            color: var(--bone);
+        }
+
+        /* Hero */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 82vh;
+        }
+
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 70px 8% 70px 4%;
+        }
+
+        .hero h1 {
+            font-size: clamp(54px, 7vw, 104px);
+            margin: 22px 0 26px;
+        }
+
+        .hero h1 em {
+            color: var(--clay);
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: var(--muted);
+            max-width: 460px;
+            margin-bottom: 36px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .hero-meta {
+            display: flex;
+            gap: 34px;
+            margin-top: 54px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .hero-meta strong {
+            display: block;
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-size: 30px;
+            font-weight: 400;
+            color: var(--cocoa);
+        }
+
+        .hero-img {
+            min-height: 520px;
+        }
+
+        .hero-img .tag {
+            position: absolute;
+            left: 28px;
+            bottom: 28px;
+            background: rgba(247, 241, 234, 0.92);
+            padding: 14px 20px;
+            border-radius: 14px;
+            font-size: 13px;
+        }
+
+        .hero-img .tag strong {
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-size: 18px;
+            font-weight: 400;
+            display: block;
+        }
+
+        /* Ingredient ticker */
+        .ticker {
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            overflow: hidden;
+            background: var(--bone);
+        }
+
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tick 40s linear infinite;
+        }
+
+        .ticker span {
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-style: italic;
+            font-size: 26px;
+            padding: 20px 0;
+            white-space: nowrap;
+        }
+
+        .ticker span::after {
+            content: "\2022";
+            color: var(--clay);
+            margin: 0 34px;
+            font-style: normal;
+        }
+
+        @keyframes tick {
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        section {
+            padding: 110px 0;
+        }
+
+        .sec-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+
+        .sec-head h2 {
+            font-size: clamp(40px, 5vw, 66px);
+            margin-top: 12px;
+        }
+
+        .sec-head p {
+            max-width: 360px;
+            color: var(--muted);
+        }
+
+        /* Products */
+        .filters {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 34px;
+        }
+
+        .filter {
+            font: inherit;
+            font-size: 14px;
+            padding: 10px 20px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: transparent;
+            cursor: pointer;
+            color: var(--cocoa);
+        }
+
+        .filter.on {
+            background: var(--cocoa);
+            color: var(--bone);
+            border-color: var(--cocoa);
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 26px;
+        }
+
+        .product {
+            transition: opacity 0.3s;
+        }
+
+        .product.hide {
+            display: none;
+        }
+
+        .product .ph {
+            aspect-ratio: 4 / 5;
+            border-radius: 18px;
+            margin-bottom: 18px;
+        }
+
+        .product .ph img {
+            transition: transform 0.7s ease;
+        }
+
+        .product:hover .ph img {
+            transform: scale(1.06);
+        }
+
+        .badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: var(--bone);
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            padding: 5px 11px;
+            border-radius: 999px;
+            z-index: 2;
+        }
+
+        .add {
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            background: var(--cocoa);
+            color: var(--bone);
+            border: none;
+            border-radius: 999px;
+            padding: 13px;
+            font: inherit;
+            font-size: 13px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            cursor: pointer;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.3s, transform 0.3s;
+            z-index: 2;
+        }
+
+        .product:hover .add,
+        .add:focus {
+            opacity: 1;
+            transform: none;
+        }
+
+        .product h3 {
+            font-size: 22px;
+        }
+
+        .product .row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .product .price {
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .product .note {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .stars {
+            color: var(--clay);
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        /* Ritual */
+        .ritual {
+            background: var(--sand);
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .step .ph {
+            aspect-ratio: 1;
+            border-radius: 50% 50% 18px 18px;
+            margin-bottom: 22px;
+        }
+
+        .step .num {
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-style: italic;
+            color: var(--clay);
+            font-size: 22px;
+        }
+
+        .step h3 {
+            font-size: 30px;
+            margin: 4px 0 10px;
+        }
+
+        .step p {
+            color: var(--muted);
+        }
+
+        /* Spotlight */
+        .spot {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 0;
+            background: var(--cocoa);
+            color: var(--bone);
+            border-radius: 28px;
+            overflow: hidden;
+        }
+
+        .spot .ph {
+            min-height: 520px;
+        }
+
+        .spot-text {
+            padding: 70px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .spot-text .eyebrow {
+            color: var(--blush);
+        }
+
+        .spot-text h2 {
+            font-size: clamp(38px, 4.4vw, 58px);
+            margin: 14px 0 20px;
+        }
+
+        .spot-text p {
+            color: #D9CBBF;
+            margin-bottom: 26px;
+        }
+
+        .facts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-bottom: 34px;
+        }
+
+        .facts div {
+            border-top: 1px solid rgba(247, 241, 234, 0.25);
+            padding-top: 12px;
+            font-size: 14px;
+            color: #D9CBBF;
+        }
+
+        .facts strong {
+            display: block;
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-weight: 400;
+            font-size: 34px;
+            color: var(--bone);
+        }
+
+        .spot .btn {
+            background: var(--bone);
+            color: var(--cocoa);
+            border-color: var(--bone);
+            align-self: flex-start;
+        }
+
+        .spot .btn:hover {
+            background: transparent;
+            color: var(--bone);
+        }
+
+        /* Skin quiz */
+        .quiz {
+            text-align: center;
+        }
+
+        .quiz h2 {
+            font-size: clamp(40px, 5vw, 64px);
+            margin: 12px 0 14px;
+        }
+
+        .quiz>.wrap>p {
+            color: var(--muted);
+            max-width: 520px;
+            margin: 0 auto 36px;
+        }
+
+        .types {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 34px;
+        }
+
+        .type {
+            font: inherit;
+            font-size: 15px;
+            padding: 14px 26px;
+            border-radius: 999px;
+            border: 1px solid var(--cocoa);
+            background: transparent;
+            cursor: pointer;
+            color: var(--cocoa);
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .type.on,
+        .type:hover {
+            background: var(--cocoa);
+            color: var(--bone);
+        }
+
+        .result {
+            max-width: 620px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 22px;
+            padding: 30px 34px;
+            display: none;
+            text-align: left;
+            gap: 24px;
+            align-items: center;
+            box-shadow: 0 24px 60px rgba(58, 42, 34, 0.08);
+        }
+
+        .result.show {
+            display: flex;
+            animation: rise 0.4s ease;
+        }
+
+        @keyframes rise {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        .result .ph {
+            width: 120px;
+            height: 140px;
+            flex-shrink: 0;
+            border-radius: 14px;
+        }
+
+        .result h3 {
+            font-size: 28px;
+            margin: 4px 0 6px;
+        }
+
+        .result p {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 14px;
+        }
+
+        /* Reviews */
+        .reviews {
+            background: var(--blush);
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+        }
+
+        .review {
+            background: var(--bone);
+            border-radius: 22px;
+            padding: 34px;
+        }
+
+        .review blockquote {
+            font-family: "Bodoni Moda", Georgia, serif;
+            font-size: 22px;
+            line-height: 1.4;
+            margin: 14px 0 18px;
+        }
+
+        .review cite {
+            font-style: normal;
+            font-size: 12px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        /* Newsletter */
+        .news {
+            text-align: center;
+            padding: 120px 0;
+        }
+
+        .news h2 {
+            font-size: clamp(40px, 5vw, 64px);
+            margin: 12px 0 16px;
+        }
+
+        .news p {
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .news form {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .news input {
+            font: inherit;
+            padding: 16px 24px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: #fff;
+            min-width: 300px;
+            color: var(--cocoa);
+        }
+
+        .news-msg {
+            margin-top: 16px;
+            color: var(--clay);
+            display: none;
+        }
+
+        footer {
+            background: var(--cocoa);
+            color: #D9CBBF;
+            padding: 70px 0 40px;
+            font-size: 14px;
+        }
+
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        footer .logo {
+            color: var(--bone);
+            display: block;
+            margin-bottom: 14px;
+        }
+
+        footer h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--blush);
+            margin-bottom: 14px;
+            font-weight: 600;
+        }
+
+        footer li {
+            list-style: none;
+            margin-bottom: 8px;
+        }
+
+        footer a:hover {
+            color: var(--bone);
+        }
+
+        .socials {
+            display: flex;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .socials a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(247, 241, 234, 0.3);
+            display: grid;
+            place-items: center;
+            color: var(--bone);
+            transition: background 0.2s;
+        }
+
+        .socials a:hover {
+            background: var(--clay);
+            border-color: var(--clay);
+        }
+
+        .socials svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .foot-bottom {
+            border-top: 1px solid rgba(247, 241, 234, 0.15);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .foot-bottom a {
+            color: var(--blush);
+            text-decoration: underline;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 26px;
+            left: 50%;
+            transform: translate(-50%, 120px);
+            background: var(--cocoa);
+            color: var(--bone);
+            padding: 14px 26px;
+            border-radius: 999px;
+            font-size: 14px;
+            z-index: 50;
+            opacity: 0;
+            transition: transform 0.35s ease, opacity 0.35s ease;
+        }
+
+        .toast.show {
+            transform: translate(-50%, 0);
+            opacity: 1;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 1000px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero,
+            .spot {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-img {
+                min-height: 420px;
+                order: -1;
+            }
+
+            .hero-text {
+                padding: 50px 4%;
+            }
+
+            .spot .ph {
+                min-height: 340px;
+            }
+
+            .spot-text {
+                padding: 44px 32px;
+            }
+
+            .review-grid,
+            .steps {
+                grid-template-columns: 1fr;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .nav ul {
+                display: none;
+            }
+
+            .nav {
+                grid-template-columns: auto 1fr;
+            }
+
+            .add {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .logo {
+                font-size: 22px;
+            }
+
+            .products {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+
+            .product h3 {
+                font-size: 18px;
+            }
+
+            section {
+                padding: 80px 0;
+            }
+
+            .result {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .news input {
+                min-width: 0;
+                width: 100%;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-meta {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="concept-bar">Concept website designed by <a href="/">Willow &amp; Web Studio</a>. Oriel Skin is a
+        fictional brand.</div>
+    <div class="announce">Free shipping on orders over $60 &middot; Samples with every order</div>
+
+    <header>
+        <nav class="wrap nav" aria-label="Main">
+            <ul>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#ritual">Ritual</a></li>
+                <li><a href="#quiz">Skin quiz</a></li>
+            </ul>
+            <a href="#top" class="logo" aria-label="Oriel Skin home">Oriel</a>
+            <div class="nav-right">
+                <a href="#journal">Journal</a>
+                <span class="bag" role="status" aria-live="polite">Bag <span class="bag-count"
+                        id="bag-count">0</span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero" style="padding: 0;">
+            <div class="hero-text">
+                <span class="eyebrow">New &middot; The Calm Serum</span>
+                <h1>Skin, softly <em>rewritten.</em></h1>
+                <p>Plant-powered skincare made in small batches for calm, glowing skin. No harsh actives, no fuss, just
+                    rituals you'll actually look forward to.</p>
+                <div class="hero-actions">
+                    <a href="#shop" class="btn">Shop bestsellers</a>
+                    <a href="#quiz" class="btn ghost">Find your ritual</a>
+                </div>
+                <div class="hero-meta">
+                    <div><strong>98%</strong>felt calmer skin*</div>
+                    <div><strong>12</strong>botanical oils</div>
+                    <div><strong>0</strong>synthetic fragrance</div>
+                </div>
+            </div>
+            <div class="hero-img ph">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80"
+                    alt="Woman with glowing skin applying a serum" onerror="this.style.display='none'">
+                <div class="tag"><strong>The Calm Serum</strong>Bakuchiol &middot; Oat &middot; Squalane</div>
+            </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span>Rosehip oil</span><span>Colloidal
+                    oat</span><span>Bakuchiol</span><span>Squalane</span><span>Niacinamide</span><span>Calendula</span>
+                <span>Rosehip oil</span><span>Colloidal
+                    oat</span><span>Bakuchiol</span><span>Squalane</span><span>Niacinamide</span><span>Calendula</span>
+            </div>
+        </div>
+
+        <!-- Products -->
+        <section id="shop">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="eyebrow">Shop</span>
+                        <h2>The bestsellers</h2>
+                    </div>
+                    <p>Four quiet heroes that work together, or beautifully on their own.</p>
+                </div>
+                <div class="filters reveal" role="group" aria-label="Filter products">
+                    <button class="filter on" data-cat="all">All</button>
+                    <button class="filter" data-cat="serum">Serums</button>
+                    <button class="filter" data-cat="cream">Creams</button>
+                    <button class="filter" data-cat="cleanse">Cleansers</button>
+                </div>
+                <div class="products">
+                    <article class="product reveal" data-cat="serum">
+                        <div class="ph"><span class="badge">Bestseller</span><img
+                                src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80"
+                                alt="Glass serum bottle" onerror="this.style.display='none'"><button class="add"
+                                data-name="The Calm Serum">Add to bag</button></div>
+                        <div class="row">
+                            <h3>The Calm Serum</h3><span class="price">$48</span>
+                        </div>
+                        <p class="note">Bakuchiol + oat for redness</p><span
+                            class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </article>
+                    <article class="product reveal" data-cat="cream">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80"
+                                alt="Skincare products arranged on a tray" onerror="this.style.display='none'"><button
+                                class="add" data-name="Cloud Cream">Add to bag</button></div>
+                        <div class="row">
+                            <h3>Cloud Cream</h3><span class="price">$42</span>
+                        </div>
+                        <p class="note">Weightless daily moisture</p><span
+                            class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </article>
+                    <article class="product reveal" data-cat="serum">
+                        <div class="ph"><span class="badge">New</span><img
+                                src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80"
+                                alt="Dropper bottle of facial oil" onerror="this.style.display='none'"><button
+                                class="add" data-name="Rosehip Glow Oil">Add to bag</button></div>
+                        <div class="row">
+                            <h3>Rosehip Glow Oil</h3><span class="price">$38</span>
+                        </div>
+                        <p class="note">Overnight radiance</p><span
+                            class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                    </article>
+                    <article class="product reveal" data-cat="cleanse">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=700&q=80"
+                                alt="Cleanser bottles" onerror="this.style.display='none'"><button class="add"
+                                data-name="Milky Cleanser">Add to bag</button></div>
+                        <div class="row">
+                            <h3>Milky Cleanser</h3><span class="price">$28</span>
+                        </div>
+                        <p class="note">Gentle, no-strip cleanse</p><span
+                            class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ritual -->
+        <section class="ritual" id="ritual">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="eyebrow">The ritual</span>
+                        <h2>Three steps, ten minutes</h2>
+                    </div>
+                    <p>A simple routine your skin will thank you for, morning and night.</p>
+                </div>
+                <div class="steps">
+                    <div class="step reveal">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=700&q=80"
+                                alt="Washing face with water" onerror="this.style.display='none'"></div>
+                        <span class="num">01</span>
+                        <h3>Cleanse</h3>
+                        <p>Massage the Milky Cleanser into dry skin, then rinse with warm water.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=700&q=80"
+                                alt="Serum drops on fingertips" onerror="this.style.display='none'"></div>
+                        <span class="num">02</span>
+                        <h3>Treat</h3>
+                        <p>Press three drops of The Calm Serum into damp skin, where it absorbs best.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=700&q=80"
+                                alt="Open jar of face cream" onerror="this.style.display='none'"></div>
+                        <span class="num">03</span>
+                        <h3>Protect</h3>
+                        <p>Seal it all in with a pea-sized amount of Cloud Cream.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ingredient spotlight -->
+        <section>
+            <div class="wrap">
+                <div class="spot reveal">
+                    <div class="ph"><img
+                            src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1100&q=80"
+                            alt="Botanical skincare ingredients" onerror="this.style.display='none'"></div>
+                    <div class="spot-text">
+                        <span class="eyebrow">Ingredient spotlight</span>
+                        <h2>Bakuchiol, the gentle retinol alternative</h2>
+                        <p>A plant extract from the babchi seed that smooths and brightens like retinol, without the
+                            redness or peeling. Safe for sensitive skin and daytime use.</p>
+                        <div class="facts">
+                            <div><strong>1%</strong>bakuchiol in every drop</div>
+                            <div><strong>4 wk</strong>to visibly smoother skin*</div>
+                        </div>
+                        <a href="#shop" class="btn">Shop the serum</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skin quiz -->
+        <section class="quiz" id="quiz" style="padding-top: 20px;">
+            <div class="wrap">
+                <span class="eyebrow reveal">Skin quiz</span>
+                <h2 class="reveal">What does your skin need?</h2>
+                <p class="reveal">Pick your skin type and we'll match you with your hero product.</p>
+                <div class="types reveal" role="group" aria-label="Skin type">
+                    <button class="type" data-type="dry">Dry</button>
+                    <button class="type" data-type="oily">Oily</button>
+                    <button class="type" data-type="sensitive">Sensitive</button>
+                    <button class="type" data-type="dull">Dull</button>
+                </div>
+                <div class="result" id="result" aria-live="polite">
+                    <div class="ph"><img id="result-img" src="" alt="" onerror="this.style.display='none'"></div>
+                    <div>
+                        <span class="eyebrow">Your match</span>
+                        <h3 id="result-name"></h3>
+                        <p id="result-why"></p>
+                        <button class="btn" id="result-add">Add to bag</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews" id="journal">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="eyebrow">Sample reviews</span>
+                        <h2>Skin that feels like yours</h2>
+                    </div>
+                    <p>Reviews written for this concept site.</p>
+                </div>
+                <div class="review-grid">
+                    <div class="review reveal"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <blockquote>"My redness calmed down in two weeks. I've never stuck with a serum this long."
+                        </blockquote><cite>Sample review &middot; The Calm Serum</cite>
+                    </div>
+                    <div class="review reveal"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <blockquote>"The Cloud Cream is exactly what it says. Light, soft, and my makeup sits better."
+                        </blockquote><cite>Sample review &middot; Cloud Cream</cite>
+                    </div>
+                    <div class="review reveal"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <blockquote>"Finally a cleanser that doesn't leave my skin tight. The whole ritual feels like a
+                            treat."</blockquote><cite>Sample review &middot; Milky Cleanser</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="news">
+            <div class="wrap reveal">
+                <span class="eyebrow">Join the ritual</span>
+                <h2>10% off your first order</h2>
+                <p>Skin tips, new launches and early access. Never spam.</p>
+                <form id="news-form">
+                    <input type="email" placeholder="Your email address" aria-label="Email address" required>
+                    <button class="btn" type="submit">Subscribe</button>
+                </form>
+                <p class="news-msg" id="news-msg">Welcome! (Concept site, so no email was saved.)</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="#top" class="logo">Oriel</a>
+                    <p>Gentle, plant-powered skincare made in small batches.</p>
+                    <div class="socials" aria-label="Oriel Skin on social media">
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />
+                                <path d="M14 3c0 2.5 2 4.5 5 4.5" />
+                            </svg></a>
+                        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M11 8.5c3-1 5.5.8 4.8 3.6-.5 2-2.6 2.8-4 1.8M11.5 10l-2 9" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#shop">Serums</a></li>
+                        <li><a href="#shop">Creams</a></li>
+                        <li><a href="#shop">Cleansers</a></li>
+                        <li><a href="#shop">Gift sets</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="#ritual">The ritual</a></li>
+                        <li><a href="#quiz">Skin quiz</a></li>
+                        <li><a href="#journal">Journal</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">hello@example.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Oriel Skin (fictional brand). *Results shown are illustrative for this concept.</span>
+                <span>Concept website by <a href="/">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+        // Bag counter + toast
+        let count = 0;
+        const countEl = document.getElementById('bag-count');
+        const toast = document.getElementById('toast');
+        let toastTimer;
+        function addToBag(name) {
+            count++;
+            countEl.textContent = count;
+            countEl.classList.add('bump');
+            setTimeout(() => countEl.classList.remove('bump'), 250);
+            toast.textContent = name + ' added to your bag';
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+        }
+        document.querySelectorAll('.add').forEach((b) => b.addEventListener('click', () => addToBag(b.dataset.name)));
+
+        // Product filters
+        document.querySelectorAll('.filter').forEach((f) => {
+            f.addEventListener('click', () => {
+                document.querySelectorAll('.filter').forEach((x) => x.classList.remove('on'));
+                f.classList.add('on');
+                document.querySelectorAll('.product').forEach((p) => {
+                    p.classList.toggle('hide', f.dataset.cat !== 'all' && p.dataset.cat !== f.dataset.cat);
+                });
+            });
+        });
+
+        // Skin quiz
+        const matches = {
+            dry: { name: 'Cloud Cream', why: 'Squalane and shea lock in moisture all day without feeling heavy.', img: 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=400&q=80' },
+            oily: { name: 'Milky Cleanser', why: 'Clears excess oil while keeping your skin barrier happy and balanced.', img: 'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=400&q=80' },
+            sensitive: { name: 'The Calm Serum', why: 'Bakuchiol and colloidal oat soothe redness and smooth texture, gently.', img: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80' },
+            dull: { name: 'Rosehip Glow Oil', why: 'Rich in vitamin A and C to bring back your glow overnight.', img: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=400&q=80' }
+        };
+        const result = document.getElementById('result');
+        document.querySelectorAll('.type').forEach((t) => {
+            t.addEventListener('click', () => {
+                document.querySelectorAll('.type').forEach((x) => x.classList.remove('on'));
+                t.classList.add('on');
+                const m = matches[t.dataset.type];
+                const img = document.getElementById('result-img');
+                img.style.display = '';
+                img.src = m.img; img.alt = m.name;
+                document.getElementById('result-name').textContent = m.name;
+                document.getElementById('result-why').textContent = m.why;
+                document.getElementById('result-add').dataset.name = m.name;
+                result.classList.remove('show'); void result.offsetWidth; result.classList.add('show');
+            });
+        });
+        document.getElementById('result-add').addEventListener('click', (e) => addToBag(e.target.dataset.name));
+
+        // Newsletter
+        document.getElementById('news-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('news-msg').style.display = 'block';
+            e.target.reset();
+        });
+
+        // Fade in on scroll
+        const items = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+            }, { threshold: 0.1 });
+            items.forEach((el) => io.observe(el));
+        } else { items.forEach((el) => el.classList.add('visible')); }
+    </script>
+</body>
+
+</html>

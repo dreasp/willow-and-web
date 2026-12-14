@@ -1,0 +1,1787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kairo Motors | Electric &amp; Performance Cars, Los Angeles</title>
+    <meta name="description"
+        content="Kairo Motors is a Los Angeles dealership for certified electric and performance cars. Browse inventory, estimate payments and book a test drive.">
+    <!-- Concept site: kept out of search results so no one mistakes it for a real dealership -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:title" content="Kairo Motors">
+    <meta property="og:description" content="Electric and performance cars, engineered to be driven.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --void: #07090C;
+            --panel: #0E1217;
+            --panel-2: #131922;
+            --edge: #1F2833;
+            --text: #E6EDF3;
+            --dim: #8593A3;
+            --cyan: #22D3EE;
+            --lime: #B6FF3B;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+            background: var(--void);
+            color: var(--text);
+            font-size: 16px;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        .disp {
+            font-family: "Chakra Petch", "Segoe UI", sans-serif;
+            font-weight: 600;
+            line-height: 1;
+            letter-spacing: -0.01em;
+            text-transform: uppercase;
+        }
+
+        .mono {
+            font-family: "JetBrains Mono", Consolas, monospace;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .wrap {
+            width: min(1320px, 92%);
+            margin: 0 auto;
+        }
+
+        .tag {
+            font-family: "JetBrains Mono", Consolas, monospace;
+            font-size: 12px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
+        }
+
+        .tag::before {
+            content: "// ";
+            color: var(--dim);
+        }
+
+        .ph {
+            background: radial-gradient(ellipse at 50% 70%, #1b2531, #0b0f14 70%);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Grid background */
+        .grid-bg {
+            background-image: linear-gradient(rgba(34, 211, 238, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(34, 211, 238, 0.06) 1px, transparent 1px);
+            background-size: 56px 56px;
+        }
+
+        .concept-bar {
+            background: var(--lime);
+            color: var(--void);
+            text-align: center;
+            font-size: 13px;
+            padding: 8px 12px;
+            font-weight: 500;
+        }
+
+        .concept-bar a {
+            text-decoration: underline;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(7, 9, 12, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--edge);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: "Chakra Petch", sans-serif;
+            font-weight: 700;
+            font-size: 24px;
+            letter-spacing: 0.12em;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            width: 28px;
+            height: 28px;
+            border: 2px solid var(--cyan);
+            transform: rotate(45deg);
+            display: inline-block;
+            position: relative;
+        }
+
+        .logo i::after {
+            content: "";
+            position: absolute;
+            inset: 5px;
+            background: var(--lime);
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .nav ul a {
+            color: var(--dim);
+            transition: color 0.2s;
+        }
+
+        .nav ul a:hover {
+            color: var(--cyan);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: "Chakra Petch", sans-serif;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-size: 14px;
+            padding: 14px 26px;
+            background: var(--lime);
+            color: var(--void);
+            border: 1px solid var(--lime);
+            cursor: pointer;
+            clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+            transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: var(--cyan);
+            border-color: var(--cyan);
+            box-shadow: 0 0 30px rgba(34, 211, 238, 0.5);
+        }
+
+        .btn.ghost {
+            background: transparent;
+            color: var(--cyan);
+            border-color: var(--cyan);
+        }
+
+        .btn.ghost:hover {
+            background: rgba(34, 211, 238, 0.12);
+        }
+
+        /* Hero */
+        .hero {
+            position: relative;
+            padding: 70px 0 0;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 70% 40%, rgba(34, 211, 238, 0.12), transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-top {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: end;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: clamp(54px, 8.5vw, 132px);
+            margin-top: 18px;
+        }
+
+        .hero h1 span {
+            color: transparent;
+            -webkit-text-stroke: 1.5px var(--cyan);
+        }
+
+        .hero-top p {
+            color: var(--dim);
+            font-size: 18px;
+            margin-bottom: 26px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .stage {
+            position: relative;
+            height: 560px;
+            margin-top: 50px;
+            border: 1px solid var(--edge);
+        }
+
+        .stage .ph {
+            position: absolute;
+            inset: 0;
+        }
+
+        .stage .ph img {
+            opacity: 0.9;
+        }
+
+        .stage::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 50%, rgba(7, 9, 12, 0.9));
+            z-index: 1;
+        }
+
+        .corner {
+            position: absolute;
+            width: 28px;
+            height: 28px;
+            border-color: var(--cyan);
+            border-style: solid;
+            z-index: 3;
+        }
+
+        .corner.tl {
+            top: -1px;
+            left: -1px;
+            border-width: 2px 0 0 2px;
+        }
+
+        .corner.tr {
+            top: -1px;
+            right: -1px;
+            border-width: 2px 2px 0 0;
+        }
+
+        .corner.bl {
+            bottom: -1px;
+            left: -1px;
+            border-width: 0 0 2px 2px;
+        }
+
+        .corner.br {
+            bottom: -1px;
+            right: -1px;
+            border-width: 0 2px 2px 0;
+        }
+
+        .scan {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+            box-shadow: 0 0 18px var(--cyan);
+            z-index: 2;
+            animation: scan 5s ease-in-out infinite;
+            opacity: 0.7;
+        }
+
+        @keyframes scan {
+
+            0%,
+            100% {
+                top: 8%;
+            }
+
+            50% {
+                top: 88%;
+            }
+        }
+
+        .hud {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 3;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid var(--edge);
+            background: rgba(7, 9, 12, 0.65);
+            backdrop-filter: blur(8px);
+        }
+
+        .hud div {
+            padding: 22px 26px;
+            border-right: 1px solid var(--edge);
+        }
+
+        .hud div:last-child {
+            border-right: none;
+        }
+
+        .hud strong {
+            display: block;
+            font-family: "Chakra Petch", sans-serif;
+            font-size: 40px;
+            font-weight: 600;
+            color: var(--text);
+            line-height: 1;
+        }
+
+        .hud strong small {
+            font-size: 16px;
+            color: var(--cyan);
+            margin-left: 4px;
+        }
+
+        .hud div>span {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .live {
+            position: absolute;
+            top: 22px;
+            left: 24px;
+            z-index: 3;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(7, 9, 12, 0.7);
+            padding: 7px 12px;
+            border: 1px solid var(--edge);
+        }
+
+        .live::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--lime);
+            box-shadow: 0 0 10px var(--lime);
+            animation: blink 1.6s infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0.25;
+            }
+        }
+
+        .model-id {
+            position: absolute;
+            top: 22px;
+            right: 24px;
+            z-index: 3;
+            text-align: right;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+        }
+
+        .model-id b {
+            display: block;
+            font-family: "Chakra Petch", sans-serif;
+            font-size: 22px;
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        /* Brand ticker */
+        .ticker {
+            border-bottom: 1px solid var(--edge);
+            overflow: hidden;
+        }
+
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tick 32s linear infinite;
+        }
+
+        .ticker span {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--dim);
+            padding: 18px 34px;
+            white-space: nowrap;
+        }
+
+        .ticker span b {
+            color: var(--lime);
+            font-weight: 500;
+        }
+
+        @keyframes tick {
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        section {
+            padding: 120px 0;
+        }
+
+        .sec-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 44px;
+        }
+
+        .sec-head h2 {
+            font-size: clamp(40px, 5.5vw, 80px);
+            margin-top: 14px;
+        }
+
+        .sec-head p {
+            color: var(--dim);
+            max-width: 400px;
+        }
+
+        /* Inventory */
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 28px;
+            padding: 18px 20px;
+            background: var(--panel);
+            border: 1px solid var(--edge);
+        }
+
+        .seg {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .seg button {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 10px 16px;
+            background: transparent;
+            color: var(--dim);
+            border: 1px solid var(--edge);
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .seg button.on {
+            color: var(--void);
+            background: var(--cyan);
+            border-color: var(--cyan);
+        }
+
+        .seg button:hover:not(.on) {
+            color: var(--text);
+            border-color: var(--dim);
+        }
+
+        .price-filter {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+            text-transform: uppercase;
+        }
+
+        .price-filter output {
+            color: var(--lime);
+            min-width: 72px;
+        }
+
+        input[type=range] {
+            accent-color: var(--cyan);
+            width: 180px;
+        }
+
+        .count {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+            margin-bottom: 18px;
+        }
+
+        .count b {
+            color: var(--lime);
+            font-weight: 500;
+        }
+
+        .cars {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .car {
+            background: var(--panel);
+            border: 1px solid var(--edge);
+            position: relative;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .car:hover {
+            border-color: var(--cyan);
+            transform: translateY(-6px);
+        }
+
+        .car.hide {
+            display: none;
+        }
+
+        .car .ph {
+            aspect-ratio: 16 / 10;
+        }
+
+        .car .ph img {
+            transition: transform 0.6s ease;
+        }
+
+        .car:hover .ph img {
+            transform: scale(1.05);
+        }
+
+        .car .badge {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            z-index: 2;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            padding: 5px 10px;
+            background: var(--lime);
+            color: var(--void);
+        }
+
+        .car .badge.c {
+            background: var(--cyan);
+        }
+
+        .car-body {
+            padding: 22px;
+        }
+
+        .car-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 10px;
+        }
+
+        .car h3 {
+            font-size: 26px;
+        }
+
+        .car .yr {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+        }
+
+        .specs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            margin: 18px 0;
+            border-top: 1px solid var(--edge);
+            border-bottom: 1px solid var(--edge);
+        }
+
+        .specs div {
+            padding: 12px 0;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 11px;
+            color: var(--dim);
+            text-transform: uppercase;
+        }
+
+        .specs div+div {
+            padding-left: 12px;
+            border-left: 1px solid var(--edge);
+        }
+
+        .specs b {
+            display: block;
+            font-size: 15px;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .car-foot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-family: "Chakra Petch", sans-serif;
+            font-size: 28px;
+            font-weight: 600;
+        }
+
+        .price small {
+            display: block;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 11px;
+            color: var(--dim);
+            font-weight: 400;
+        }
+
+        .car .go {
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--edge);
+            display: grid;
+            place-items: center;
+            color: var(--cyan);
+            transition: background 0.2s, color 0.2s;
+            cursor: pointer;
+            background: none;
+            font-size: 18px;
+        }
+
+        .car .go:hover {
+            background: var(--cyan);
+            color: var(--void);
+        }
+
+        .empty {
+            display: none;
+            padding: 40px;
+            text-align: center;
+            border: 1px dashed var(--edge);
+            color: var(--dim);
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+        }
+
+        /* Why us */
+        .why {
+            background: var(--panel);
+            border-top: 1px solid var(--edge);
+            border-bottom: 1px solid var(--edge);
+        }
+
+        .feat {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border: 1px solid var(--edge);
+        }
+
+        .feat div {
+            padding: 34px 28px;
+            border-right: 1px solid var(--edge);
+            position: relative;
+        }
+
+        .feat div:last-child {
+            border-right: none;
+        }
+
+        .feat .n {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--cyan);
+        }
+
+        .feat h3 {
+            font-size: 24px;
+            margin: 26px 0 12px;
+        }
+
+        .feat p {
+            color: var(--dim);
+            font-size: 15px;
+        }
+
+        .feat svg {
+            width: 34px;
+            height: 34px;
+            color: var(--lime);
+            margin-top: 18px;
+        }
+
+        /* Finance calculator */
+        .calc {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            border: 1px solid var(--edge);
+        }
+
+        .calc-in {
+            padding: 40px;
+            background: var(--panel);
+        }
+
+        .row {
+            margin-bottom: 30px;
+        }
+
+        .row-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 12px;
+        }
+
+        .row-top label {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--dim);
+        }
+
+        .row-top output {
+            font-family: "Chakra Petch", sans-serif;
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .row input[type=range] {
+            width: 100%;
+        }
+
+        .terms {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 6px;
+        }
+
+        .terms button {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+            padding: 12px 0;
+            background: transparent;
+            border: 1px solid var(--edge);
+            color: var(--dim);
+            cursor: pointer;
+        }
+
+        .terms button.on {
+            border-color: var(--lime);
+            color: var(--lime);
+            background: rgba(182, 255, 59, 0.08);
+        }
+
+        .calc-out {
+            padding: 40px;
+            background: linear-gradient(160deg, #0c1a20, var(--void));
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .calc-out .big {
+            font-family: "Chakra Petch", sans-serif;
+            font-size: clamp(64px, 7vw, 104px);
+            font-weight: 600;
+            line-height: 1;
+            color: var(--cyan);
+            text-shadow: 0 0 40px rgba(34, 211, 238, 0.35);
+            margin: 14px 0 6px;
+        }
+
+        .calc-out .big small {
+            font-size: 0.3em;
+            color: var(--dim);
+        }
+
+        .break {
+            margin: 26px 0 30px;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+        }
+
+        .break div {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dashed var(--edge);
+            color: var(--dim);
+        }
+
+        .break b {
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        .fine {
+            font-size: 12px;
+            color: var(--dim);
+            margin-top: 16px;
+        }
+
+        /* Test drive */
+        .drive {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .drive .ph {
+            height: 520px;
+            border: 1px solid var(--edge);
+        }
+
+        .drive h2 {
+            font-size: clamp(40px, 5vw, 72px);
+            margin: 14px 0 18px;
+        }
+
+        .drive>div>p {
+            color: var(--dim);
+            margin-bottom: 26px;
+        }
+
+        .days {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 6px;
+            margin-bottom: 14px;
+        }
+
+        .day {
+            font-family: "JetBrains Mono", monospace;
+            background: var(--panel);
+            border: 1px solid var(--edge);
+            color: var(--text);
+            padding: 12px 0;
+            cursor: pointer;
+            text-align: center;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        .day b {
+            display: block;
+            font-family: "Chakra Petch", sans-serif;
+            font-size: 22px;
+        }
+
+        .day.on {
+            border-color: var(--cyan);
+            background: rgba(34, 211, 238, 0.1);
+            color: var(--cyan);
+        }
+
+        .slots {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 22px;
+        }
+
+        .slot {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+            background: transparent;
+            border: 1px solid var(--edge);
+            color: var(--dim);
+            padding: 10px 14px;
+            cursor: pointer;
+        }
+
+        .slot.on {
+            border-color: var(--lime);
+            color: var(--lime);
+        }
+
+        .slot:disabled {
+            opacity: 0.3;
+            text-decoration: line-through;
+            cursor: not-allowed;
+        }
+
+        select {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+            width: 100%;
+            padding: 14px;
+            background: var(--panel);
+            color: var(--text);
+            border: 1px solid var(--edge);
+            margin-bottom: 22px;
+        }
+
+        .confirm {
+            display: none;
+            margin-top: 20px;
+            padding: 18px 20px;
+            border: 1px solid var(--lime);
+            background: rgba(182, 255, 59, 0.06);
+            font-family: "JetBrains Mono", monospace;
+            font-size: 13px;
+        }
+
+        .confirm.show {
+            display: block;
+        }
+
+        .confirm b {
+            color: var(--lime);
+            font-weight: 500;
+        }
+
+        /* Reviews */
+        .revs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .rev {
+            background: var(--panel);
+            border: 1px solid var(--edge);
+            padding: 30px;
+        }
+
+        .rev .stars {
+            color: var(--lime);
+            letter-spacing: 3px;
+        }
+
+        .rev p {
+            margin: 16px 0 20px;
+            font-size: 17px;
+        }
+
+        .rev cite {
+            font-style: normal;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+            text-transform: uppercase;
+        }
+
+        footer {
+            border-top: 1px solid var(--edge);
+            padding: 70px 0 34px;
+        }
+
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 50px;
+            font-size: 14px;
+        }
+
+        .foot-grid h4 {
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--cyan);
+            font-weight: 500;
+            margin-bottom: 14px;
+        }
+
+        .foot-grid li {
+            list-style: none;
+            margin-bottom: 8px;
+            color: var(--dim);
+        }
+
+        .foot-grid a:hover {
+            color: var(--lime);
+        }
+
+        .foot-grid p {
+            color: var(--dim);
+            margin: 14px 0 20px;
+            max-width: 300px;
+        }
+
+        .socials {
+            display: flex;
+            gap: 8px;
+        }
+
+        .socials a {
+            width: 42px;
+            height: 42px;
+            border: 1px solid var(--edge);
+            display: grid;
+            place-items: center;
+            color: var(--dim);
+            transition: all 0.2s;
+        }
+
+        .socials a:hover {
+            color: var(--void);
+            background: var(--cyan);
+            border-color: var(--cyan);
+        }
+
+        .socials svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .foot-bottom {
+            border-top: 1px solid var(--edge);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            font-family: "JetBrains Mono", monospace;
+            font-size: 12px;
+            color: var(--dim);
+        }
+
+        .foot-bottom a {
+            color: var(--cyan);
+            text-decoration: underline;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+
+            .scan {
+                display: none;
+            }
+        }
+
+        @media (max-width: 1000px) {
+            .nav ul {
+                display: none;
+            }
+
+            .hero-top,
+            .calc,
+            .drive {
+                grid-template-columns: 1fr;
+            }
+
+            .stage {
+                height: 460px;
+            }
+
+            .hud {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hud div:nth-child(2) {
+                border-right: none;
+            }
+
+            .hud div:nth-child(-n+2) {
+                border-bottom: 1px solid var(--edge);
+            }
+
+            .cars,
+            .revs {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .feat {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .feat div:nth-child(2) {
+                border-right: none;
+            }
+
+            .feat div:nth-child(-n+2) {
+                border-bottom: 1px solid var(--edge);
+            }
+
+            .drive .ph {
+                height: 340px;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 84px 0;
+            }
+
+            .nav .btn {
+                padding: 11px 16px;
+                font-size: 12px;
+            }
+
+            .logo {
+                font-size: 20px;
+            }
+
+            .stage {
+                height: 420px;
+            }
+
+            .hud div {
+                padding: 14px 16px;
+            }
+
+            .hud strong {
+                font-size: 28px;
+            }
+
+            .model-id {
+                display: none;
+            }
+
+            .cars,
+            .revs,
+            .feat {
+                grid-template-columns: 1fr;
+            }
+
+            .feat div {
+                border-right: none;
+                border-bottom: 1px solid var(--edge);
+            }
+
+            .controls {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .price-filter input[type=range] {
+                flex: 1;
+                width: auto;
+            }
+
+            .calc-in,
+            .calc-out {
+                padding: 28px 22px;
+            }
+
+            .days {
+                grid-template-columns: repeat(5, 1fr);
+            }
+
+            .day b {
+                font-size: 18px;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="concept-bar">Concept website designed by <a href="/">Willow &amp; Web Studio</a>. Kairo Motors is a
+        fictional dealership.</div>
+
+    <header>
+        <nav class="wrap nav" aria-label="Main">
+            <a href="#top" class="logo"><i></i>KAIRO</a>
+            <ul>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#finance">Finance</a></li>
+                <li><a href="#why">Why Kairo</a></li>
+                <li><a href="#drive">Test drive</a></li>
+            </ul>
+            <a href="#drive" class="btn">Book a drive</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero grid-bg">
+            <div class="wrap">
+                <div class="hero-top">
+                    <div>
+                        <span class="tag reveal">Electric &amp; performance &middot; Los Angeles</span>
+                        <h1 class="reveal">Engineered <span>to be</span> driven.</h1>
+                    </div>
+                    <div class="reveal">
+                        <p>Certified electric and performance cars, inspected across 180 points and delivered with a
+                            2-year warranty. No pressure, no hidden fees.</p>
+                        <div class="hero-actions">
+                            <a href="#inventory" class="btn">View inventory &rarr;</a>
+                            <a href="#finance" class="btn ghost">Estimate payments</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="stage reveal">
+                    <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span
+                        class="corner br"></span>
+                    <div class="ph"><img
+                            src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=2000&q=80"
+                            alt="Dark electric sports car in a studio" onerror="this.style.display='none'"></div>
+                    <div class="scan" aria-hidden="true"></div>
+                    <span class="live">In stock &middot; Ready today</span>
+                    <div class="model-id">Featured<b>ARC GT // 2025</b>VIN ending 4K21</div>
+                    <div class="hud">
+                        <div><strong><span data-count="2.9">0</span><small>s</small></strong><span>0 to 60 mph</span>
+                        </div>
+                        <div><strong><span data-count="412">0</span><small>mi</small></strong><span>EPA range</span>
+                        </div>
+                        <div><strong><span data-count="760">0</span><small>hp</small></strong><span>Peak power</span>
+                        </div>
+                        <div><strong><span data-count="18">0</span><small>min</small></strong><span>10 to 80%
+                                charge</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="ticker" aria-hidden="true">
+            <div class="ticker-track">
+                <span><b>&#9670;</b> 180-point inspection</span><span><b>&#9670;</b> 2-year
+                    warranty</span><span><b>&#9670;</b> Home delivery in LA</span><span><b>&#9670;</b> 7-day
+                    return</span><span><b>&#9670;</b> Trade-ins welcome</span><span><b>&#9670;</b> Free home charger
+                    install</span>
+                <span><b>&#9670;</b> 180-point inspection</span><span><b>&#9670;</b> 2-year
+                    warranty</span><span><b>&#9670;</b> Home delivery in LA</span><span><b>&#9670;</b> 7-day
+                    return</span><span><b>&#9670;</b> Trade-ins welcome</span><span><b>&#9670;</b> Free home charger
+                    install</span>
+            </div>
+        </div>
+
+        <!-- Inventory -->
+        <section id="inventory">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="tag">Inventory</span>
+                        <h2>In stock now</h2>
+                    </div>
+                    <p>Every car is certified, photographed in our studio and ready for a test drive this week.</p>
+                </div>
+                <div class="controls reveal">
+                    <div class="seg" role="group" aria-label="Filter by type">
+                        <button class="on" data-type="all">All</button>
+                        <button data-type="ev">Electric</button>
+                        <button data-type="hybrid">Hybrid</button>
+                        <button data-type="perf">Performance</button>
+                    </div>
+                    <div class="price-filter">
+                        <label for="max-price">Max price</label>
+                        <input type="range" id="max-price" min="40" max="160" step="5" value="160">
+                        <output id="max-out">$160k</output>
+                    </div>
+                </div>
+                <p class="count" id="count"><b>6</b> vehicles match</p>
+                <div class="cars" id="cars">
+                    <article class="car reveal" data-type="ev" data-price="98">
+                        <span class="badge">New arrival</span>
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=900&q=80"
+                                alt="Dark electric coupe" onerror="this.style.display='none'"></div>
+                        <div class="car-body">
+                            <div class="car-top">
+                                <h3>Arc GT</h3><span class="yr">2025 &middot; 2,100 mi</span>
+                            </div>
+                            <div class="specs">
+                                <div><b>2.9s</b>0-60</div>
+                                <div><b>412mi</b>Range</div>
+                                <div><b>AWD</b>Drive</div>
+                            </div>
+                            <div class="car-foot">
+                                <div class="price">$98,400<small>or $1,412/mo</small></div><button class="go"
+                                    aria-label="View Arc GT">&rarr;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car reveal" data-type="perf" data-price="134">
+                        <span class="badge c">Certified</span>
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80"
+                                alt="Silver sports car on a mountain road" onerror="this.style.display='none'"></div>
+                        <div class="car-body">
+                            <div class="car-top">
+                                <h3>Strada RS</h3><span class="yr">2023 &middot; 8,900 mi</span>
+                            </div>
+                            <div class="specs">
+                                <div><b>3.2s</b>0-60</div>
+                                <div><b>518hp</b>Power</div>
+                                <div><b>RWD</b>Drive</div>
+                            </div>
+                            <div class="car-foot">
+                                <div class="price">$134,900<small>or $1,936/mo</small></div><button class="go"
+                                    aria-label="View Strada RS">&rarr;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car reveal" data-type="ev" data-price="52">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=900&q=80"
+                                alt="White electric sedan" onerror="this.style.display='none'"></div>
+                        <div class="car-body">
+                            <div class="car-top">
+                                <h3>Volt Line S</h3><span class="yr">2024 &middot; 11,300 mi</span>
+                            </div>
+                            <div class="specs">
+                                <div><b>4.1s</b>0-60</div>
+                                <div><b>341mi</b>Range</div>
+                                <div><b>AWD</b>Drive</div>
+                            </div>
+                            <div class="car-foot">
+                                <div class="price">$51,800<small>or $743/mo</small></div><button class="go"
+                                    aria-label="View Volt Line S">&rarr;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car reveal" data-type="hybrid" data-price="68">
+                        <span class="badge">Low miles</span>
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80"
+                                alt="Blue performance sedan" onerror="this.style.display='none'"></div>
+                        <div class="car-body">
+                            <div class="car-top">
+                                <h3>Meridian e</h3><span class="yr">2024 &middot; 3,400 mi</span>
+                            </div>
+                            <div class="specs">
+                                <div><b>4.6s</b>0-60</div>
+                                <div><b>48mpg</b>Combined</div>
+                                <div><b>AWD</b>Drive</div>
+                            </div>
+                            <div class="car-foot">
+                                <div class="price">$67,500<small>or $969/mo</small></div><button class="go"
+                                    aria-label="View Meridian e">&rarr;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car reveal" data-type="perf" data-price="149">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&w=900&q=80"
+                                alt="Black sports car at night" onerror="this.style.display='none'"></div>
+                        <div class="car-body">
+                            <div class="car-top">
+                                <h3>Nocturne 9</h3><span class="yr">2022 &middot; 6,200 mi</span>
+                            </div>
+                            <div class="specs">
+                                <div><b>2.7s</b>0-60</div>
+                                <div><b>640hp</b>Power</div>
+                                <div><b>AWD</b>Drive</div>
+                            </div>
+                            <div class="car-foot">
+                                <div class="price">$148,000<small>or $2,124/mo</small></div><button class="go"
+                                    aria-label="View Nocturne 9">&rarr;</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="car reveal" data-type="hybrid" data-price="44">
+                        <span class="badge c">Great value</span>
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=80"
+                                alt="Compact car in a city" onerror="this.style.display='none'"></div>
+                        <div class="car-body">
+                            <div class="car-top">
+                                <h3>Pulse Hybrid</h3><span class="yr">2023 &middot; 19,800 mi</span>
+                            </div>
+                            <div class="specs">
+                                <div><b>6.8s</b>0-60</div>
+                                <div><b>54mpg</b>Combined</div>
+                                <div><b>FWD</b>Drive</div>
+                            </div>
+                            <div class="car-foot">
+                                <div class="price">$43,900<small>or $630/mo</small></div><button class="go"
+                                    aria-label="View Pulse Hybrid">&rarr;</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+                <p class="empty" id="empty">No vehicles match. Try raising the max price.</p>
+            </div>
+        </section>
+
+        <!-- Why us -->
+        <section class="why grid-bg" id="why">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="tag">Why Kairo</span>
+                        <h2>Built different</h2>
+                    </div>
+                    <p>Buying a car should feel like the drive itself: fast, smooth and fully in your control.</p>
+                </div>
+                <div class="feat reveal">
+                    <div><span class="n">01</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.6">
+                            <path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z" />
+                            <path d="M8.5 12l2.5 2.5 4.5-5" />
+                        </svg>
+                        <h3>180-point check</h3>
+                        <p>Battery health, brakes, software and every panel, documented in a report you can read.</p>
+                    </div>
+                    <div><span class="n">02</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.6">
+                            <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+                        </svg>
+                        <h3>Charger included</h3>
+                        <p>Buy an EV and we install a home charger free, anywhere in Los Angeles County.</p>
+                    </div>
+                    <div><span class="n">03</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.6">
+                            <circle cx="12" cy="12" r="9" />
+                            <path d="M12 7v5l3 2" />
+                        </svg>
+                        <h3>7-day return</h3>
+                        <p>Live with it for a week. If it's not right, bring it back for a full refund.</p>
+                    </div>
+                    <div><span class="n">04</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.6">
+                            <rect x="3" y="6" width="18" height="12" rx="2" />
+                            <path d="M3 10h18M7 15h3" />
+                        </svg>
+                        <h3>Clear pricing</h3>
+                        <p>The price you see is the price you pay. No dealer add-ons, no surprise fees.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Finance -->
+        <section id="finance">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="tag">Finance</span>
+                        <h2>Payment calculator</h2>
+                    </div>
+                    <p>Move the sliders to estimate your monthly payment. Real offers depend on approval.</p>
+                </div>
+                <div class="calc reveal">
+                    <div class="calc-in">
+                        <div class="row">
+                            <div class="row-top"><label for="f-price">Vehicle price</label><output
+                                    id="o-price">$98,400</output></div>
+                            <input type="range" id="f-price" min="20000" max="160000" step="500" value="98400">
+                        </div>
+                        <div class="row">
+                            <div class="row-top"><label for="f-down">Down payment</label><output
+                                    id="o-down">$15,000</output></div>
+                            <input type="range" id="f-down" min="0" max="60000" step="500" value="15000">
+                        </div>
+                        <div class="row">
+                            <div class="row-top"><label for="f-apr">APR</label><output id="o-apr">5.9%</output></div>
+                            <input type="range" id="f-apr" min="0" max="12" step="0.1" value="5.9">
+                        </div>
+                        <div class="row" style="margin-bottom:0;">
+                            <div class="row-top"><label>Term</label><output id="o-term">60 mo</output></div>
+                            <div class="terms" role="group" aria-label="Loan term">
+                                <button data-term="36">36</button><button data-term="48">48</button><button
+                                    data-term="60" class="on">60</button><button data-term="72">72</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="calc-out">
+                        <span class="tag">Estimated monthly</span>
+                        <div class="big" aria-live="polite"><span id="o-monthly">$1,612</span><small>/mo</small></div>
+                        <div class="break">
+                            <div><span>Amount financed</span><b id="o-financed">$83,400</b></div>
+                            <div><span>Total interest</span><b id="o-interest">$13,331</b></div>
+                            <div><span>Total cost</span><b id="o-total">$111,731</b></div>
+                        </div>
+                        <a href="#drive" class="btn" style="align-self:flex-start;">Get pre-approved &rarr;</a>
+                        <p class="fine">Estimate only, before taxes and fees. Concept site, no credit check.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Test drive -->
+        <section id="drive" style="padding-top: 0;">
+            <div class="wrap drive">
+                <div class="ph reveal"><img
+                        src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80"
+                        alt="Performance car parked in a modern garage" onerror="this.style.display='none'"></div>
+                <div class="reveal">
+                    <span class="tag">Test drive</span>
+                    <h2>Feel it for yourself</h2>
+                    <p>Pick a car, a day and a time. Drives last about 45 minutes, and we can bring the car to you.</p>
+                    <select id="d-car" aria-label="Choose a car">
+                        <option>Arc GT &middot; 2025</option>
+                        <option>Strada RS &middot; 2023</option>
+                        <option>Volt Line S &middot; 2024</option>
+                        <option>Meridian e &middot; 2024</option>
+                        <option>Nocturne 9 &middot; 2022</option>
+                        <option>Pulse Hybrid &middot; 2023</option>
+                    </select>
+                    <div class="days" id="days"></div>
+                    <div class="slots" id="slots">
+                        <button class="slot">10:00</button><button class="slot" disabled>11:30</button><button
+                            class="slot">13:00</button><button class="slot">14:30</button><button class="slot"
+                            disabled>16:00</button><button class="slot">17:30</button>
+                    </div>
+                    <button class="btn" id="d-book">Confirm test drive &rarr;</button>
+                    <div class="confirm" id="d-confirm" role="status"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section style="padding-top: 0;">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="tag">Sample reviews</span>
+                        <h2>Driver feedback</h2>
+                    </div>
+                    <p>Reviews written for this concept site.</p>
+                </div>
+                <div class="revs">
+                    <div class="rev reveal"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <p>"Booked online, drove it the next morning, signed the same day. Easiest car purchase I've
+                            ever made."</p><cite>Sample review &middot; Arc GT owner</cite>
+                    </div>
+                    <div class="rev reveal"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <p>"The inspection report was more detailed than anything I've seen. Zero pressure from the
+                            team."</p><cite>Sample review &middot; Volt Line S owner</cite>
+                    </div>
+                    <div class="rev reveal"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                        <p>"They installed my home charger before the car even arrived. Small touch, huge difference."
+                        </p><cite>Sample review &middot; Meridian e owner</cite>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="#top" class="logo"><i></i>KAIRO</a>
+                    <p>Certified electric and performance cars in Los Angeles.</p>
+                    <div class="socials" aria-label="Kairo Motors on social media">
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linejoin="round">
+                                <rect x="2.5" y="5.5" width="19" height="13" rx="3.5" />
+                                <path d="M10 9.5v5l4.5-2.5z" fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />
+                                <path d="M14 3c0 2.5 2 4.5 5 4.5" />
+                            </svg></a>
+                        <a href="#" aria-label="Reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linejoin="round">
+                                <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Showroom</h4>
+                    <ul>
+                        <li>800 Example Blvd</li>
+                        <li>Los Angeles, CA</li>
+                        <li>(555) 018-4400</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Hours</h4>
+                    <ul>
+                        <li>Mon to Fri 9:00 to 19:00</li>
+                        <li>Sat 10:00 to 18:00</li>
+                        <li>Sun by appointment</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#inventory">Inventory</a></li>
+                        <li><a href="#finance">Finance</a></li>
+                        <li><a href="#drive">Test drive</a></li>
+                        <li><a href="#">sales@example.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Kairo Motors (fictional dealership). Vehicles, specs and prices are illustrative.
+                    Photos from Unsplash.</span>
+                <span>Concept website by <a href="/">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const fmt = (n) => '$' + Math.round(n).toLocaleString('en-US');
+
+        // HUD counters
+        const counters = document.querySelectorAll('[data-count]');
+        const runCounters = () => {
+            counters.forEach((el) => {
+                const target = parseFloat(el.dataset.count);
+                const dec = target % 1 ? 1 : 0;
+                const start = performance.now();
+                const step = (t) => {
+                    const p = Math.min((t - start) / 1400, 1);
+                    el.textContent = (target * (1 - Math.pow(1 - p, 3))).toFixed(dec);
+                    if (p < 1) requestAnimationFrame(step);
+                };
+                requestAnimationFrame(step);
+            });
+        };
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) counters.forEach((el) => (el.textContent = el.dataset.count));
+        else runCounters();
+
+        // Inventory filters
+        let type = 'all';
+        const maxPrice = document.getElementById('max-price');
+        const maxOut = document.getElementById('max-out');
+        function filterCars() {
+            const max = +maxPrice.value;
+            maxOut.textContent = '$' + max + 'k';
+            let shown = 0;
+            document.querySelectorAll('.car').forEach((c) => {
+                const ok = (type === 'all' || c.dataset.type === type) && +c.dataset.price <= max;
+                c.classList.toggle('hide', !ok);
+                if (ok) shown++;
+            });
+            document.getElementById('count').innerHTML = '<b>' + shown + '</b> vehicle' + (shown === 1 ? '' : 's') + ' match';
+            document.getElementById('empty').style.display = shown ? 'none' : 'block';
+        }
+        document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
+            document.querySelectorAll('.seg button').forEach((x) => x.classList.remove('on'));
+            b.classList.add('on'); type = b.dataset.type; filterCars();
+        }));
+        maxPrice.addEventListener('input', filterCars);
+
+        // Finance calculator
+        const fPrice = document.getElementById('f-price'), fDown = document.getElementById('f-down'), fApr = document.getElementById('f-apr');
+        let term = 60;
+        function calc() {
+            const price = +fPrice.value, down = Math.min(+fDown.value, price), apr = +fApr.value;
+            const P = price - down, r = apr / 100 / 12;
+            const m = r ? P * r / (1 - Math.pow(1 + r, -term)) : P / term;
+            document.getElementById('o-price').textContent = fmt(price);
+            document.getElementById('o-down').textContent = fmt(down);
+            document.getElementById('o-apr').textContent = apr.toFixed(1) + '%';
+            document.getElementById('o-term').textContent = term + ' mo';
+            document.getElementById('o-monthly').textContent = fmt(m);
+            document.getElementById('o-financed').textContent = fmt(P);
+            document.getElementById('o-interest').textContent = fmt(m * term - P);
+            document.getElementById('o-total').textContent = fmt(m * term + down);
+        }
+        [fPrice, fDown, fApr].forEach((i) => i.addEventListener('input', calc));
+        document.querySelectorAll('.terms button').forEach((b) => b.addEventListener('click', () => {
+            document.querySelectorAll('.terms button').forEach((x) => x.classList.remove('on'));
+            b.classList.add('on'); term = +b.dataset.term; calc();
+        }));
+        calc();
+
+        // Test drive: next 5 days
+        const daysEl = document.getElementById('days');
+        const names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+        const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+        let chosenDay = null, chosenSlot = null;
+        for (let i = 1; i <= 5; i++) {
+            const d = new Date(); d.setDate(d.getDate() + i);
+            const b = document.createElement('button');
+            b.className = 'day'; b.innerHTML = names[d.getDay()] + '<b>' + d.getDate() + '</b>';
+            b.dataset.label = names[d.getDay()] + ', ' + months[d.getMonth()] + ' ' + d.getDate();
+            b.addEventListener('click', () => { daysEl.querySelectorAll('.day').forEach((x) => x.classList.remove('on')); b.classList.add('on'); chosenDay = b.dataset.label; });
+            daysEl.appendChild(b);
+        }
+        document.querySelectorAll('.slot').forEach((s) => s.addEventListener('click', () => {
+            document.querySelectorAll('.slot').forEach((x) => x.classList.remove('on')); s.classList.add('on'); chosenSlot = s.textContent;
+        }));
+        document.getElementById('d-book').addEventListener('click', () => {
+            const box = document.getElementById('d-confirm');
+            box.classList.add('show');
+            if (!chosenDay || !chosenSlot) { box.innerHTML = 'Pick a day and a time first.'; return; }
+            box.innerHTML = '<b>Confirmed.</b> ' + document.getElementById('d-car').value + ' on ' + chosenDay + ' at ' + chosenSlot + '. (Concept site, so nothing was booked.)';
+        });
+
+        // Fade in on scroll
+        const items = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+            }, { threshold: 0.08 });
+            items.forEach((el) => io.observe(el));
+        } else { items.forEach((el) => el.classList.add('visible')); }
+    </script>
+</body>
+
+</html>

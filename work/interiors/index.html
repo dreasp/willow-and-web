@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marlowe Interiors | Interior Design Studio, New York</title>
+    <meta name="description"
+        content="Marlowe Interiors designs calm, lived-in homes. Full-service interior design, styling and renovations in New York.">
+    <!-- Concept site: kept out of search results so no one mistakes it for a real studio -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:title" content="Marlowe Interiors">
+    <meta property="og:description" content="Calm, lived-in homes, designed slowly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --stone: #F2F1EA;
+            --linen: #E6E5D8;
+            --char: #262A1F;
+            --ink: #2C3025;
+            --accent: #C8552B;
+            --glow: #F08A5D;
+            --muted: #6F7264;
+            --line: #D2D0C1;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-weight: 400;
+            background: var(--stone);
+            color: var(--ink);
+            font-size: 16px;
+            line-height: 1.65;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        .serif {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-weight: 400;
+            line-height: 0.98;
+            letter-spacing: -0.015em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .wrap {
+            width: min(1320px, 92%);
+            margin: 0 auto;
+        }
+
+        .label {
+            font-size: 12px;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            font-weight: 500;
+            color: var(--muted);
+        }
+
+        .label b {
+            color: var(--accent);
+            font-weight: 500;
+            margin-right: 10px;
+        }
+
+        .ph {
+            background: linear-gradient(160deg, #d8d7c6, #bdbca6);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .concept-bar {
+            background: var(--char);
+            color: var(--stone);
+            text-align: center;
+            font-size: 13px;
+            padding: 8px 12px;
+        }
+
+        .concept-bar a {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(242, 241, 234, 0.92);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 28px;
+            line-height: 1;
+        }
+
+        .logo span {
+            font-family: "Inter Tight", sans-serif;
+            font-size: 11px;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            display: block;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 36px;
+            list-style: none;
+            font-size: 14px;
+        }
+
+        .nav ul a {
+            position: relative;
+        }
+
+        .nav ul a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            height: 1px;
+            width: 0;
+            background: var(--accent);
+            transition: width 0.3s;
+        }
+
+        .nav ul a:hover::after {
+            width: 100%;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: var(--char);
+            color: var(--stone);
+            padding: 15px 28px;
+            font-size: 14px;
+            letter-spacing: 0.04em;
+            border: 1px solid var(--char);
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.25s, color 0.25s;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--char);
+        }
+
+        .btn .arr {
+            transition: transform 0.25s;
+        }
+
+        .btn:hover .arr {
+            transform: translateX(4px);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 70px 0 0;
+        }
+
+        .hero h1 {
+            font-size: clamp(60px, 10.5vw, 168px);
+        }
+
+        .hero h1 .chip {
+            display: inline-block;
+            width: 0.95em;
+            height: 0.62em;
+            border-radius: 999px;
+            vertical-align: 0.04em;
+            margin: 0 0.08em;
+        }
+
+        .hero h1 em {
+            color: var(--accent);
+        }
+
+        .hero-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: end;
+            margin-top: 40px;
+        }
+
+        .hero-row p {
+            font-size: 19px;
+            max-width: 470px;
+            color: var(--muted);
+        }
+
+        .hero-row .right {
+            display: flex;
+            justify-content: flex-end;
+            gap: 40px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .hero-row .right strong {
+            display: block;
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 46px;
+            font-weight: 400;
+            color: var(--ink);
+            line-height: 1;
+        }
+
+        .hero-img {
+            height: 78vh;
+            min-height: 480px;
+            margin-top: 60px;
+        }
+
+        .hero-img .cap {
+            position: absolute;
+            right: 24px;
+            bottom: 24px;
+            background: var(--stone);
+            padding: 12px 18px;
+            font-size: 13px;
+        }
+
+        section {
+            padding: 130px 0;
+        }
+
+        .sec-head {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 70px;
+            align-items: end;
+        }
+
+        .sec-head h2 {
+            font-size: clamp(46px, 6vw, 92px);
+            margin-top: 18px;
+        }
+
+        .sec-head p {
+            color: var(--muted);
+            max-width: 440px;
+            justify-self: end;
+        }
+
+        /* Intro statement */
+        .intro {
+            border-bottom: 1px solid var(--line);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 0.4fr 1fr;
+            gap: 60px;
+        }
+
+        .intro p.big {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: clamp(30px, 3.4vw, 50px);
+            line-height: 1.18;
+        }
+
+        .intro p.big em {
+            color: var(--accent);
+        }
+
+        /* Project index with hover preview */
+        .index {
+            list-style: none;
+            border-top: 1px solid var(--ink);
+        }
+
+        .index li {
+            border-bottom: 1px solid var(--line);
+        }
+
+        .index a {
+            display: grid;
+            grid-template-columns: 70px 1.4fr 1fr 1fr 40px;
+            align-items: center;
+            padding: 30px 0;
+            gap: 20px;
+            transition: padding 0.35s, color 0.25s;
+        }
+
+        .index a:hover {
+            padding-left: 16px;
+            color: var(--accent);
+        }
+
+        .index .n {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .index h3 {
+            font-size: clamp(32px, 3.6vw, 54px);
+        }
+
+        .index .meta {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .index .go {
+            font-size: 22px;
+            justify-self: end;
+        }
+
+        .index .thumb {
+            display: none;
+        }
+
+        .preview {
+            position: fixed;
+            width: 320px;
+            height: 220px;
+            pointer-events: none;
+            z-index: 30;
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.85);
+            transition: opacity 0.25s, transform 0.25s;
+        }
+
+        .preview.on {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        /* Before / after */
+        .ba-sec {
+            background: var(--char);
+            color: var(--stone);
+        }
+
+        .ba-sec .label {
+            color: #AEB09F;
+        }
+
+        .ba-sec .label b,
+        .enq-form .label b {
+            color: var(--glow);
+        }
+
+        .ba-sec .sec-head p {
+            color: #AEB09F;
+        }
+
+        .ba {
+            position: relative;
+            height: 640px;
+            overflow: hidden;
+            user-select: none;
+            cursor: ew-resize;
+            touch-action: pan-y;
+        }
+
+        .ba .layer {
+            position: absolute;
+            inset: 0;
+        }
+
+        .ba .before {
+            clip-path: inset(0 50% 0 0);
+        }
+
+        .ba .before img {
+            filter: grayscale(1) brightness(0.72) contrast(0.85);
+        }
+
+        .ba .handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 2px;
+            background: var(--stone);
+            transform: translateX(-1px);
+        }
+
+        .ba .knob {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background: var(--stone);
+            color: var(--char);
+            display: grid;
+            place-items: center;
+            transform: translate(-50%, -50%);
+            font-size: 18px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .ba .tag {
+            position: absolute;
+            top: 22px;
+            padding: 8px 14px;
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            background: rgba(38, 42, 31, 0.75);
+            color: var(--stone);
+        }
+
+        .ba .tag.l {
+            left: 22px;
+        }
+
+        .ba .tag.r {
+            right: 22px;
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .ba-range {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: ew-resize;
+        }
+
+        .ba-note {
+            margin-top: 18px;
+            font-size: 13px;
+            color: #AEB09F;
+        }
+
+        /* Services accordion */
+        .acc {
+            border-top: 1px solid var(--ink);
+        }
+
+        .acc-item {
+            border-bottom: 1px solid var(--line);
+        }
+
+        .acc-btn {
+            width: 100%;
+            display: grid;
+            grid-template-columns: 70px 1fr auto;
+            align-items: center;
+            gap: 20px;
+            background: none;
+            border: none;
+            padding: 30px 0;
+            cursor: pointer;
+            text-align: left;
+            color: inherit;
+            font: inherit;
+        }
+
+        .acc-btn .n {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .acc-btn h3 {
+            font-size: clamp(30px, 3.2vw, 46px);
+        }
+
+        .acc-btn .pm {
+            width: 44px;
+            height: 44px;
+            border: 1px solid var(--ink);
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            font-size: 20px;
+            transition: transform 0.3s, background 0.3s, color 0.3s;
+        }
+
+        .acc-item.open .pm {
+            transform: rotate(45deg);
+            background: var(--char);
+            color: var(--stone);
+        }
+
+        .acc-body {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.45s ease;
+        }
+
+        .acc-item.open .acc-body {
+            grid-template-rows: 1fr;
+        }
+
+        .acc-inner {
+            overflow: hidden;
+        }
+
+        .acc-content {
+            display: grid;
+            grid-template-columns: 70px 1fr 1fr 220px;
+            gap: 20px;
+            padding-bottom: 36px;
+        }
+
+        .acc-content p {
+            color: var(--muted);
+            grid-column: 2;
+        }
+
+        .acc-content ul {
+            list-style: none;
+            font-size: 14px;
+        }
+
+        .acc-content li {
+            padding: 6px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .acc-content .price {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 30px;
+            text-align: right;
+        }
+
+        .acc-content .price span {
+            display: block;
+            font-family: "Inter Tight", sans-serif;
+            font-size: 12px;
+            color: var(--muted);
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Material palette */
+        .palette {
+            background: var(--linen);
+        }
+
+        .swatches {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0;
+        }
+
+        .sw {
+            aspect-ratio: 3 / 4;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            transition: flex 0.3s, transform 0.4s;
+            cursor: default;
+        }
+
+        .sw:hover {
+            transform: translateY(-14px);
+        }
+
+        .sw strong {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 26px;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        .sw span {
+            font-size: 12px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            opacity: 0.75;
+        }
+
+        /* Process */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid var(--ink);
+        }
+
+        .step {
+            padding: 34px 28px 0 0;
+            border-right: 1px solid var(--line);
+            margin-right: 28px;
+        }
+
+        .step:last-child {
+            border-right: none;
+        }
+
+        .step .n {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 64px;
+            color: var(--accent);
+            line-height: 1;
+        }
+
+        .step h3 {
+            font-size: 30px;
+            margin: 18px 0 10px;
+        }
+
+        .step p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .step .wk {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 12px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            border: 1px solid var(--line);
+            padding: 5px 10px;
+        }
+
+        /* Quote */
+        .quote {
+            text-align: center;
+        }
+
+        .quote blockquote {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: clamp(34px, 4.4vw, 64px);
+            line-height: 1.12;
+            max-width: 1050px;
+            margin: 26px auto 30px;
+        }
+
+        .quote blockquote em {
+            color: var(--accent);
+        }
+
+        .quote cite {
+            font-style: normal;
+            font-size: 13px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        /* Enquiry */
+        .enquire {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 0;
+            background: var(--char);
+            color: var(--stone);
+        }
+
+        .enquire .ph {
+            min-height: 640px;
+        }
+
+        .enq-form {
+            padding: 70px 64px;
+        }
+
+        .enq-form h2 {
+            font-size: clamp(44px, 5vw, 76px);
+            margin: 16px 0 34px;
+        }
+
+        .enq-form .label {
+            color: #AEB09F;
+        }
+
+        .q {
+            margin-bottom: 30px;
+        }
+
+        .q>span {
+            display: block;
+            font-size: 13px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #AEB09F;
+            margin-bottom: 12px;
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .chip-btn {
+            font: inherit;
+            font-size: 14px;
+            padding: 10px 18px;
+            background: transparent;
+            color: var(--stone);
+            border: 1px solid #454A3B;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .chip-btn.on {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #fff;
+        }
+
+        .budget-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .budget-val {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 36px;
+            color: var(--glow);
+        }
+
+        input[type=range] {
+            width: 100%;
+            accent-color: var(--accent);
+        }
+
+        .fields {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 26px;
+        }
+
+        .fields input {
+            font: inherit;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #454A3B;
+            color: var(--stone);
+            padding: 12px 0;
+        }
+
+        .fields input:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .enq-form .btn {
+            background: var(--stone);
+            color: var(--char);
+            border-color: var(--stone);
+        }
+
+        .enq-form .btn:hover {
+            background: transparent;
+            color: var(--stone);
+        }
+
+        .enq-done {
+            display: none;
+            padding: 26px;
+            border: 1px solid var(--glow);
+            margin-top: 20px;
+        }
+
+        .enq-done.show {
+            display: block;
+        }
+
+        .enq-done strong {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: 30px;
+            font-weight: 400;
+            display: block;
+            color: var(--glow);
+        }
+
+        footer {
+            padding: 90px 0 36px;
+        }
+
+        .foot-big {
+            font-family: "Instrument Serif", Georgia, serif;
+            font-size: clamp(64px, 13vw, 210px);
+            line-height: 0.9;
+            border-bottom: 1px solid var(--line);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .foot-big em {
+            color: var(--accent);
+        }
+
+        .foot-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            font-size: 14px;
+            margin-bottom: 50px;
+        }
+
+        .foot-grid h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--muted);
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .foot-grid li {
+            list-style: none;
+            margin-bottom: 6px;
+        }
+
+        .foot-grid a:hover {
+            color: var(--accent);
+        }
+
+        .socials {
+            display: flex;
+            gap: 10px;
+        }
+
+        .socials a {
+            width: 42px;
+            height: 42px;
+            border: 1px solid var(--line);
+            display: grid;
+            place-items: center;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .socials a:hover {
+            background: var(--char);
+            color: var(--stone);
+        }
+
+        .socials svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .foot-bottom {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .foot-bottom a {
+            text-decoration: underline;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 1000px) {
+            .nav ul {
+                display: none;
+            }
+
+            .hero-row,
+            .sec-head,
+            .intro-grid,
+            .enquire {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .hero-row .right {
+                justify-content: flex-start;
+            }
+
+            .sec-head p {
+                justify-self: start;
+            }
+
+            .index a {
+                grid-template-columns: 50px 1fr 40px;
+            }
+
+            .index .meta {
+                display: none;
+            }
+
+            .acc-content {
+                grid-template-columns: 1fr;
+                padding-left: 0;
+            }
+
+            .acc-content p {
+                grid-column: auto;
+            }
+
+            .acc-content .price {
+                text-align: left;
+            }
+
+            .swatches {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .steps {
+                grid-template-columns: 1fr 1fr;
+                row-gap: 40px;
+            }
+
+            .step:nth-child(2) {
+                border-right: none;
+            }
+
+            .enquire .ph {
+                min-height: 300px;
+            }
+
+            .enq-form {
+                padding: 50px 30px;
+            }
+
+            .ba {
+                height: 440px;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .preview {
+                display: none;
+            }
+        }
+
+        @media (max-width: 560px) {
+            section {
+                padding: 90px 0;
+            }
+
+            .nav .btn {
+                padding: 12px 18px;
+                font-size: 13px;
+            }
+
+            .hero-img {
+                height: 56vh;
+                min-height: 340px;
+            }
+
+            .hero-row .right {
+                gap: 24px;
+            }
+
+            .acc-btn {
+                grid-template-columns: 36px 1fr auto;
+            }
+
+            .swatches {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .steps {
+                grid-template-columns: 1fr;
+            }
+
+            .step {
+                border-right: none;
+                margin-right: 0;
+                padding-right: 0;
+                border-bottom: 1px solid var(--line);
+                padding-bottom: 28px;
+            }
+
+            .fields {
+                grid-template-columns: 1fr;
+            }
+
+            .ba {
+                height: 340px;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="concept-bar">Concept website designed by <a href="/">Willow &amp; Web Studio</a>. Marlowe Interiors is a
+        fictional studio.</div>
+
+    <header>
+        <nav class="wrap nav" aria-label="Main">
+            <a href="#top" class="logo">Marlowe<span>Interiors</span></a>
+            <ul>
+                <li><a href="#work">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Process</a></li>
+                <li><a href="#studio">Studio</a></li>
+            </ul>
+            <a href="#enquire" class="btn">Start a project <span class="arr">&rarr;</span></a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="wrap">
+                <span class="label reveal"><b>01</b>Interior design studio, New York</span>
+                <h1 class="reveal">Homes that feel <span class="chip ph"><img
+                            src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=400&q=80"
+                            alt="" onerror="this.style.display='none'"></span> lived&#8209;in, <em>not staged.</em></h1>
+                <div class="hero-row reveal">
+                    <p>We design calm, layered interiors around how you actually live. Full-service design, renovations
+                        and styling for apartments and brownstones.</p>
+                    <div class="right">
+                        <div><strong>140+</strong>homes completed</div>
+                        <div><strong>12</strong>years in practice</div>
+                    </div>
+                </div>
+            </div>
+            <div class="wrap">
+                <div class="hero-img ph reveal">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80"
+                        alt="Calm living room with neutral sofa and natural light" onerror="this.style.display='none'">
+                    <span class="cap">Project 014 &middot; West Village loft</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intro -->
+        <section class="intro" id="studio">
+            <div class="wrap intro-grid">
+                <span class="label reveal"><b>02</b>The studio</span>
+                <p class="big reveal">We believe a home should be <em>edited, not decorated.</em> Fewer, better pieces.
+                    Materials that age well. Rooms that hold your books, your mess and your Sunday mornings, and still
+                    feel quiet.</p>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="work">
+            <div class="wrap">
+                <div class="sec-head">
+                    <div class="reveal"><span class="label"><b>03</b>Selected projects</span>
+                        <h2>Recent work</h2>
+                    </div>
+                    <p class="reveal">Hover a project to preview it. Each one started with a conversation about how the
+                        clients wanted to feel at home.</p>
+                </div>
+                <ul class="index">
+                    <li class="reveal"><a href="#"
+                            data-img="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=700&q=80"><span
+                                class="n">014</span>
+                            <h3>West Village Loft</h3><span class="meta">Full renovation</span><span
+                                class="meta">2026</span><span class="go">&rarr;</span>
+                        </a></li>
+                    <li class="reveal"><a href="#"
+                            data-img="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=80"><span
+                                class="n">013</span>
+                            <h3>Park Slope Brownstone</h3><span class="meta">Design + furnishing</span><span
+                                class="meta">2025</span><span class="go">&rarr;</span>
+                        </a></li>
+                    <li class="reveal"><a href="#"
+                            data-img="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=700&q=80"><span
+                                class="n">012</span>
+                            <h3>Tribeca Kitchen</h3><span class="meta">Kitchen remodel</span><span
+                                class="meta">2025</span><span class="go">&rarr;</span>
+                        </a></li>
+                    <li class="reveal"><a href="#"
+                            data-img="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=700&q=80"><span
+                                class="n">011</span>
+                            <h3>Hudson Valley House</h3><span class="meta">New build interiors</span><span
+                                class="meta">2024</span><span class="go">&rarr;</span>
+                        </a></li>
+                    <li class="reveal"><a href="#"
+                            data-img="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=700&q=80"><span
+                                class="n">010</span>
+                            <h3>Chelsea Pied-&agrave;-terre</h3><span class="meta">Styling refresh</span><span
+                                class="meta">2024</span><span class="go">&rarr;</span>
+                        </a></li>
+                </ul>
+            </div>
+        </section>
+        <div class="preview ph" id="preview" aria-hidden="true"><img id="preview-img" src="" alt=""></div>
+
+        <!-- Before / after -->
+        <section class="ba-sec">
+            <div class="wrap">
+                <div class="sec-head">
+                    <div class="reveal"><span class="label"><b>04</b>Transformation</span>
+                        <h2>Drag to see the difference</h2>
+                    </div>
+                    <p class="reveal">A dark, dated living room turned into the calmest room in the house. Same walls,
+                        same windows, new everything else.</p>
+                </div>
+                <div class="ba reveal" id="ba">
+                    <div class="layer after ph"><img
+                            src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1800&q=80"
+                            alt="Living room after the redesign" onerror="this.style.display='none'"></div>
+                    <div class="layer before ph" id="ba-before"><img
+                            src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1800&q=80"
+                            alt="Living room before the redesign" onerror="this.style.display='none'"></div>
+                    <span class="tag l">Before</span><span class="tag r">After</span>
+                    <div class="handle" id="ba-handle">
+                        <div class="knob">&#8596;</div>
+                    </div>
+                    <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50"
+                        aria-label="Before and after comparison">
+                </div>
+                <p class="ba-note">Concept illustration: the "before" view is a toned-down version of the same photo.
+                </p>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services">
+            <div class="wrap">
+                <div class="sec-head">
+                    <div class="reveal"><span class="label"><b>05</b>Services</span>
+                        <h2>Ways to work together</h2>
+                    </div>
+                    <p class="reveal">From a single room to a whole-house renovation. Every project includes a dedicated
+                        designer and a fixed design fee.</p>
+                </div>
+                <div class="acc">
+                    <div class="acc-item open reveal">
+                        <button class="acc-btn" aria-expanded="true"><span class="n">A</span>
+                            <h3>Full-service design</h3><span class="pm">+</span>
+                        </button>
+                        <div class="acc-body">
+                            <div class="acc-inner">
+                                <div class="acc-content">
+                                    <span></span>
+                                    <p>We handle everything: layout, materials, furniture, contractors, ordering and
+                                        installation day. You move in when it's finished.</p>
+                                    <ul>
+                                        <li>Concept &amp; space planning</li>
+                                        <li>Contractor management</li>
+                                        <li>Procurement &amp; install</li>
+                                    </ul>
+                                    <div class="price">from $18k<span>design fee</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="acc-item reveal">
+                        <button class="acc-btn" aria-expanded="false"><span class="n">B</span>
+                            <h3>Room refresh</h3><span class="pm">+</span>
+                        </button>
+                        <div class="acc-body">
+                            <div class="acc-inner">
+                                <div class="acc-content">
+                                    <span></span>
+                                    <p>One room, done properly. Ideal for a living room, bedroom or home office that
+                                        never quite came together.</p>
+                                    <ul>
+                                        <li>Design concept</li>
+                                        <li>Shopping list with links</li>
+                                        <li>Styling day</li>
+                                    </ul>
+                                    <div class="price">from $4.5k<span>per room</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="acc-item reveal">
+                        <button class="acc-btn" aria-expanded="false"><span class="n">C</span>
+                            <h3>Virtual consultation</h3><span class="pm">+</span>
+                        </button>
+                        <div class="acc-body">
+                            <div class="acc-inner">
+                                <div class="acc-content">
+                                    <span></span>
+                                    <p>Ninety minutes on video with a senior designer. Bring photos and questions, leave
+                                        with a clear plan.</p>
+                                    <ul>
+                                        <li>90-minute call</li>
+                                        <li>Written summary</li>
+                                        <li>Paint &amp; material picks</li>
+                                    </ul>
+                                    <div class="price">$350<span>flat fee</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Material palette -->
+        <section class="palette">
+            <div class="wrap">
+                <div class="sec-head">
+                    <div class="reveal"><span class="label"><b>06</b>Material library</span>
+                        <h2>Our current palette</h2>
+                    </div>
+                    <p class="reveal">The colors and finishes we keep coming back to this season.</p>
+                </div>
+                <div class="swatches reveal">
+                    <div class="sw" style="background:#F8F7F1;"><strong>Chalk plaster</strong><span>Walls</span></div>
+                    <div class="sw" style="background:#C9CBB5;"><strong>Sage linen</strong><span>Upholstery</span></div>
+                    <div class="sw" style="background:#C8552B; color:#fff;"><strong>Burnt clay</strong><span>Statement
+                            pieces</span></div>
+                    <div class="sw" style="background:#6B6F55; color:#F2F1EA;"><strong>Olive wool</strong><span>Rugs
+                            &amp; throws</span></div>
+                    <div class="sw" style="background:#262A1F; color:#F2F1EA;"><strong>Nero
+                            marble</strong><span>Kitchens &amp; baths</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section id="process">
+            <div class="wrap">
+                <div class="sec-head">
+                    <div class="reveal"><span class="label"><b>07</b>Process</span>
+                        <h2>How a project unfolds</h2>
+                    </div>
+                    <p class="reveal">Clear stages, honest timelines and one point of contact from start to finish.</p>
+                </div>
+                <div class="steps">
+                    <div class="step reveal"><span class="n">i.</span>
+                        <h3>Discover</h3>
+                        <p>A home visit to understand your space, routines and the feeling you're after.</p><span
+                            class="wk">Week 1</span>
+                    </div>
+                    <div class="step reveal"><span class="n">ii.</span>
+                        <h3>Design</h3>
+                        <p>Floor plans, mood boards and material samples you can touch, then refine.</p><span
+                            class="wk">Weeks 2 to 6</span>
+                    </div>
+                    <div class="step reveal"><span class="n">iii.</span>
+                        <h3>Build</h3>
+                        <p>We manage contractors, orders and deliveries so you don't have to chase anyone.</p><span
+                            class="wk">Weeks 7 to 16</span>
+                    </div>
+                    <div class="step reveal"><span class="n">iv.</span>
+                        <h3>Reveal</h3>
+                        <p>Install day. We style every shelf, then hand you the keys to your new rooms.</p><span
+                            class="wk">Final week</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quote -->
+        <section class="quote" style="padding-top: 20px;">
+            <div class="wrap reveal">
+                <span class="label">Sample review</span>
+                <blockquote>"They made our apartment feel <em>twice the size</em> and somehow more like us than it ever
+                    did before."</blockquote>
+                <cite>Sample review &middot; Park Slope Brownstone</cite>
+            </div>
+        </section>
+
+        <!-- Enquiry -->
+        <section style="padding-top: 0;" id="enquire">
+            <div class="wrap">
+                <div class="enquire reveal">
+                    <div class="ph"><img
+                            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=80"
+                            alt="Styled interior corner with chair and plants" onerror="this.style.display='none'">
+                    </div>
+                    <form class="enq-form" id="enq-form">
+                        <span class="label"><b>08</b>Start a project</span>
+                        <h2>Tell us about your home</h2>
+                        <div class="q">
+                            <span>Which rooms?</span>
+                            <div class="chips" id="rooms">
+                                <button type="button" class="chip-btn">Living room</button>
+                                <button type="button" class="chip-btn">Kitchen</button>
+                                <button type="button" class="chip-btn">Bedroom</button>
+                                <button type="button" class="chip-btn">Bathroom</button>
+                                <button type="button" class="chip-btn">Whole home</button>
+                            </div>
+                        </div>
+                        <div class="q">
+                            <div class="budget-row"><span
+                                    style="font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#AEB09F;">Approximate
+                                    budget</span><span class="budget-val" id="budget-val">$40k</span></div>
+                            <input type="range" id="budget" min="5" max="250" step="5" value="40"
+                                aria-label="Approximate budget in thousands of dollars">
+                        </div>
+                        <div class="fields">
+                            <input type="text" placeholder="Your name" aria-label="Your name" required>
+                            <input type="email" placeholder="Email" aria-label="Email" required>
+                        </div>
+                        <button class="btn" type="submit">Send enquiry <span class="arr">&rarr;</span></button>
+                        <div class="enq-done" id="enq-done" role="status"><strong>Thank you.</strong>We'd normally reply
+                            within two working days. (Concept site, so nothing was sent.)</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot-big">Let's make it <em>yours.</em></div>
+            <div class="foot-grid">
+                <div>
+                    <h4>Studio</h4>
+                    <ul>
+                        <li>214 Example Street</li>
+                        <li>New York, NY</li>
+                        <li>(555) 014-2290</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Enquiries</h4>
+                    <ul>
+                        <li><a href="#">hello@example.com</a></li>
+                        <li><a href="#enquire">Start a project</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#work">Projects</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#process">Process</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Follow</h4>
+                    <div class="socials" aria-label="Marlowe Interiors on social media">
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M11 8.5c3-1 5.5.8 4.8 3.6-.5 2-2.6 2.8-4 1.8M11.5 10l-2 9" />
+                            </svg></a>
+                        <a href="#" aria-label="Houzz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linejoin="round">
+                                <path d="M4 21V3h5v5l11 4v9h-6v-5h-4v5z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Marlowe Interiors (fictional studio). Photos from Unsplash.</span>
+                <span>Concept website by <a href="/">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Project hover preview (follows the cursor on desktop)
+        const preview = document.getElementById('preview');
+        const previewImg = document.getElementById('preview-img');
+        previewImg.onerror = () => { previewImg.style.visibility = 'hidden'; };
+        document.querySelectorAll('.index a').forEach((a) => {
+            a.addEventListener('click', (e) => e.preventDefault());
+            a.addEventListener('mouseenter', () => { previewImg.style.visibility = ''; previewImg.src = a.dataset.img; preview.classList.add('on'); });
+            a.addEventListener('mouseleave', () => preview.classList.remove('on'));
+            a.addEventListener('mousemove', (e) => { preview.style.left = e.clientX + 'px'; preview.style.top = e.clientY + 'px'; });
+        });
+
+        // Before / after slider
+        const range = document.getElementById('ba-range');
+        const before = document.getElementById('ba-before');
+        const handle = document.getElementById('ba-handle');
+        function setBA(v) { before.style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)'; handle.style.left = v + '%'; }
+        range.addEventListener('input', () => setBA(range.value));
+        setBA(50);
+
+        // Services accordion
+        document.querySelectorAll('.acc-btn').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const item = btn.parentElement;
+                const isOpen = item.classList.contains('open');
+                document.querySelectorAll('.acc-item').forEach((i) => { i.classList.remove('open'); i.querySelector('.acc-btn').setAttribute('aria-expanded', 'false'); });
+                if (!isOpen) { item.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+            });
+        });
+
+        // Enquiry form
+        document.querySelectorAll('#rooms .chip-btn').forEach((c) => c.addEventListener('click', () => c.classList.toggle('on')));
+        const budget = document.getElementById('budget');
+        const budgetVal = document.getElementById('budget-val');
+        budget.addEventListener('input', () => { budgetVal.textContent = budget.value >= 250 ? '$250k+' : '$' + budget.value + 'k'; });
+        document.getElementById('enq-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('enq-done').classList.add('show');
+            e.target.querySelectorAll('.fields input').forEach((i) => (i.value = ''));
+        });
+
+        // Fade in on scroll
+        const items = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+            }, { threshold: 0.08 });
+            items.forEach((el) => io.observe(el));
+        } else { items.forEach((el) => el.classList.add('visible')); }
+    </script>
+</body>
+
+</html>

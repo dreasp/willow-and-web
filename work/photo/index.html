@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noa Lind Photography | Portrait, Wedding &amp; Editorial, Chicago</title>
+    <meta name="description"
+        content="Noa Lind is a Chicago photographer for portraits, weddings and editorial work. Honest, cinematic images with a quiet, documentary eye.">
+    <!-- Concept site: kept out of search results so no one mistakes it for a real photographer -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:title" content="Noa Lind Photography">
+    <meta property="og:description" content="Portrait, wedding and editorial photography in Chicago.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Work+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --white: #FFFFFF;
+            --off: #F4F4F4;
+            --black: #0A0A0A;
+            --grey: #6B6B6B;
+            --line: #E2E2E2;
+            --red: #FF3B1F;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-weight: 400;
+            background: var(--white);
+            color: var(--black);
+            font-size: 16px;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        .disp {
+            font-family: "Syne", "Arial Black", sans-serif;
+            font-weight: 800;
+            line-height: 0.92;
+            letter-spacing: -0.03em;
+            text-transform: uppercase;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .wrap {
+            width: min(1400px, 94%);
+            margin: 0 auto;
+        }
+
+        .kicker {
+            font-size: 12px;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .kicker::before {
+            content: "";
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--red);
+        }
+
+        .ph {
+            background: linear-gradient(135deg, #dcdcdc, #b9b9b9);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .bw img {
+            filter: grayscale(1) contrast(1.05);
+            transition: filter 0.6s ease, transform 0.8s ease;
+        }
+
+        .concept-bar {
+            background: var(--black);
+            color: var(--white);
+            text-align: center;
+            font-size: 13px;
+            padding: 8px 12px;
+        }
+
+        .concept-bar a {
+            color: var(--red);
+            text-decoration: underline;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 30;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+        }
+
+        .logo {
+            font-family: "Syne", sans-serif;
+            font-weight: 800;
+            font-size: 22px;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: var(--red);
+        }
+
+        .nav ul {
+            display: flex;
+            gap: 34px;
+            list-style: none;
+            font-size: 14px;
+        }
+
+        .nav ul a {
+            position: relative;
+        }
+
+        .nav ul a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -3px;
+            height: 2px;
+            background: var(--red);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.3s;
+        }
+
+        .nav ul a:hover::after {
+            transform: scaleX(1);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--black);
+            color: var(--white);
+            padding: 14px 26px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 500;
+            border: 1px solid var(--black);
+            cursor: pointer;
+            font-family: inherit;
+            transition: background 0.25s, border-color 0.25s;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: var(--red);
+            border-color: var(--red);
+        }
+
+        .btn.line {
+            background: transparent;
+            color: var(--black);
+        }
+
+        .btn.line:hover {
+            background: var(--black);
+            color: var(--white);
+            border-color: var(--black);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 50px 0 0;
+        }
+
+        .hero-name {
+            font-size: clamp(40px, 11.4vw, 170px);
+            line-height: 0.82;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .hero-name .dot {
+            color: var(--red);
+        }
+
+        .hero-meta {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px;
+            margin: 34px 0 40px;
+            padding-top: 22px;
+            border-top: 2px solid var(--black);
+            align-items: start;
+        }
+
+        .hero-meta p {
+            font-size: 18px;
+            max-width: 380px;
+        }
+
+        .hero-meta .small {
+            font-size: 14px;
+            color: var(--grey);
+        }
+
+        .hero-meta .act {
+            justify-self: end;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        /* Film strip */
+        .strip {
+            overflow: hidden;
+            padding-bottom: 10px;
+        }
+
+        .strip-track {
+            display: flex;
+            gap: 14px;
+            width: max-content;
+            animation: roll 50s linear infinite;
+        }
+
+        .strip:hover .strip-track {
+            animation-play-state: paused;
+        }
+
+        .strip .ph {
+            width: 300px;
+            height: 400px;
+            flex-shrink: 0;
+        }
+
+        .strip .ph:nth-child(even) {
+            height: 340px;
+            margin-top: 60px;
+        }
+
+        .strip .ph:hover img {
+            filter: grayscale(0);
+        }
+
+        @keyframes roll {
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        section {
+            padding: 130px 0;
+        }
+
+        .sec-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 46px;
+        }
+
+        .sec-head h2 {
+            font-size: clamp(48px, 7vw, 112px);
+            margin-top: 16px;
+        }
+
+        .sec-head p {
+            max-width: 380px;
+            color: var(--grey);
+        }
+
+        /* Gallery */
+        .filters {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .filters button {
+            font: inherit;
+            font-size: 14px;
+            padding: 10px 20px;
+            border-radius: 999px;
+            border: 1px solid var(--line);
+            background: transparent;
+            cursor: pointer;
+            color: var(--black);
+            transition: all 0.2s;
+        }
+
+        .filters button sup {
+            font-size: 10px;
+            color: var(--grey);
+            margin-left: 3px;
+        }
+
+        .filters button.on {
+            background: var(--black);
+            color: var(--white);
+            border-color: var(--black);
+        }
+
+        .filters button.on sup {
+            color: var(--red);
+        }
+
+        .gallery {
+            columns: 3;
+            column-gap: 14px;
+        }
+
+        .shot {
+            break-inside: avoid;
+            margin-bottom: 14px;
+            cursor: zoom-in;
+            position: relative;
+            display: block;
+            width: 100%;
+            border: none;
+            padding: 0;
+            background: none;
+            text-align: left;
+        }
+
+        .shot.hide {
+            display: none;
+        }
+
+        .shot .ph {
+            width: 100%;
+        }
+
+        .shot.t .ph {
+            aspect-ratio: 3 / 4;
+        }
+
+        .shot.w .ph {
+            aspect-ratio: 4 / 3;
+        }
+
+        .shot.s .ph {
+            aspect-ratio: 1;
+        }
+
+        .shot.x .ph {
+            aspect-ratio: 2 / 3;
+        }
+
+        .shot:hover img,
+        .shot:focus-visible img {
+            filter: grayscale(0);
+            transform: scale(1.03);
+        }
+
+        .shot .cap {
+            position: absolute;
+            left: 14px;
+            bottom: 14px;
+            right: 14px;
+            display: flex;
+            justify-content: space-between;
+            color: var(--white);
+            font-size: 13px;
+            opacity: 0;
+            transform: translateY(8px);
+            transition: all 0.35s;
+            z-index: 2;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .shot:hover .cap,
+        .shot:focus-visible .cap {
+            opacity: 1;
+            transform: none;
+        }
+
+        .shot .cap b {
+            font-weight: 500;
+        }
+
+        /* Custom cursor label (desktop) */
+        .cursor {
+            position: fixed;
+            width: 86px;
+            height: 86px;
+            border-radius: 50%;
+            background: var(--red);
+            color: var(--white);
+            display: grid;
+            place-items: center;
+            font-size: 12px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            font-weight: 500;
+            pointer-events: none;
+            z-index: 40;
+            transform: translate(-50%, -50%) scale(0);
+            transition: transform 0.25s ease;
+        }
+
+        .cursor.on {
+            transform: translate(-50%, -50%) scale(1);
+        }
+
+        /* Lightbox */
+        .lb {
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 10, 10, 0.96);
+            z-index: 60;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 70px 90px;
+        }
+
+        .lb.open {
+            display: flex;
+        }
+
+        .lb figure {
+            max-width: 100%;
+            max-height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lb .frame {
+            background: #1a1a1a;
+            max-height: calc(100vh - 180px);
+        }
+
+        .lb img {
+            max-height: calc(100vh - 180px);
+            width: auto;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        .lb figcaption {
+            color: #bdbdbd;
+            font-size: 14px;
+            margin-top: 16px;
+            display: flex;
+            gap: 18px;
+        }
+
+        .lb figcaption b {
+            color: var(--white);
+            font-weight: 500;
+        }
+
+        .lb figcaption span {
+            color: var(--red);
+        }
+
+        .lb-btn {
+            position: absolute;
+            background: none;
+            border: 1px solid #333;
+            color: var(--white);
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .lb-btn:hover {
+            background: var(--red);
+            border-color: var(--red);
+        }
+
+        .lb-prev {
+            left: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .lb-next {
+            right: 24px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .lb-close {
+            top: 20px;
+            right: 24px;
+        }
+
+        .lb-count {
+            position: absolute;
+            top: 34px;
+            left: 30px;
+            color: #8a8a8a;
+            font-size: 13px;
+            letter-spacing: 0.14em;
+        }
+
+        /* Series */
+        .series {
+            background: var(--black);
+            color: var(--white);
+        }
+
+        .series .sec-head p {
+            color: #9a9a9a;
+        }
+
+        .series-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr;
+            gap: 14px;
+        }
+
+        .series-grid .big {
+            height: 720px;
+        }
+
+        .series-grid .col {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .series-grid .ph {
+            background: linear-gradient(135deg, #2a2a2a, #161616);
+        }
+
+        .series-grid .ph:hover img {
+            filter: grayscale(0);
+        }
+
+        .series-note {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+            padding-top: 26px;
+            border-top: 1px solid #2a2a2a;
+            font-size: 14px;
+            color: #9a9a9a;
+        }
+
+        .series-note b {
+            display: block;
+            color: var(--white);
+            font-family: "Syne", sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        /* Packages */
+        .packs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+
+        .pack {
+            border: 1px solid var(--line);
+            padding: 36px 32px;
+            display: flex;
+            flex-direction: column;
+            transition: border-color 0.3s, transform 0.3s;
+        }
+
+        .pack:hover {
+            border-color: var(--black);
+            transform: translateY(-6px);
+        }
+
+        .pack.feat {
+            background: var(--black);
+            color: var(--white);
+            border-color: var(--black);
+        }
+
+        .pack .pill {
+            align-self: flex-start;
+            font-size: 11px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            background: var(--red);
+            color: var(--white);
+            padding: 5px 11px;
+            border-radius: 999px;
+            margin-bottom: 18px;
+        }
+
+        .pack h3 {
+            font-size: 34px;
+        }
+
+        .pack .price {
+            font-family: "Syne", sans-serif;
+            font-weight: 700;
+            font-size: 54px;
+            letter-spacing: -0.03em;
+            margin: 22px 0 4px;
+        }
+
+        .pack .unit {
+            font-size: 13px;
+            color: var(--grey);
+            margin-bottom: 24px;
+        }
+
+        .pack.feat .unit {
+            color: #9a9a9a;
+        }
+
+        .pack ul {
+            list-style: none;
+            margin-bottom: 30px;
+            flex: 1;
+        }
+
+        .pack li {
+            padding: 11px 0;
+            border-bottom: 1px solid var(--line);
+            font-size: 15px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .pack.feat li {
+            border-color: #262626;
+        }
+
+        .pack li::before {
+            content: "+";
+            color: var(--red);
+            font-weight: 500;
+        }
+
+        .pack .btn {
+            justify-content: center;
+        }
+
+        .pack.feat .btn {
+            background: var(--white);
+            color: var(--black);
+            border-color: var(--white);
+        }
+
+        .pack.feat .btn:hover {
+            background: var(--red);
+            border-color: var(--red);
+            color: var(--white);
+        }
+
+        /* About */
+        .about {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about .ph {
+            aspect-ratio: 4 / 5;
+        }
+
+        .about h2 {
+            font-size: clamp(42px, 5vw, 80px);
+            margin: 16px 0 26px;
+        }
+
+        .about p {
+            font-size: 18px;
+            margin-bottom: 18px;
+            max-width: 600px;
+        }
+
+        .about .quiet {
+            color: var(--grey);
+            font-size: 16px;
+        }
+
+        .press {
+            display: flex;
+            gap: 34px;
+            flex-wrap: wrap;
+            margin-top: 34px;
+            padding-top: 22px;
+            border-top: 1px solid var(--line);
+            font-family: "Syne", sans-serif;
+            font-weight: 700;
+            font-size: 18px;
+            color: #a8a8a8;
+            text-transform: uppercase;
+        }
+
+        /* Booking */
+        .book {
+            background: var(--off);
+        }
+
+        .book-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+        }
+
+        .book h2 {
+            font-size: clamp(48px, 6.5vw, 104px);
+            margin-top: 16px;
+        }
+
+        .book h2 em {
+            font-style: normal;
+            color: var(--red);
+        }
+
+        .book-left p {
+            color: var(--grey);
+            margin-top: 24px;
+            max-width: 420px;
+        }
+
+        .avail {
+            margin-top: 34px;
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 6px;
+            max-width: 460px;
+        }
+
+        .avail div {
+            background: var(--white);
+            padding: 12px 6px;
+            text-align: center;
+            font-size: 12px;
+            border: 1px solid var(--line);
+        }
+
+        .avail b {
+            display: block;
+            font-family: "Syne", sans-serif;
+            font-size: 15px;
+        }
+
+        .avail .full {
+            color: #b0b0b0;
+            text-decoration: line-through;
+        }
+
+        .avail .few b {
+            color: var(--red);
+        }
+
+        .legend {
+            font-size: 12px;
+            color: var(--grey);
+            margin-top: 10px;
+        }
+
+        .legend span {
+            color: var(--red);
+        }
+
+        form.bk {
+            display: grid;
+            gap: 22px;
+        }
+
+        .types {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .types button {
+            font: inherit;
+            padding: 16px 10px;
+            border: 1px solid var(--line);
+            background: var(--white);
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--black);
+            transition: all 0.2s;
+        }
+
+        .types button.on {
+            background: var(--black);
+            color: var(--white);
+            border-color: var(--black);
+        }
+
+        .fld label {
+            display: block;
+            font-size: 12px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .fld input,
+        .fld textarea {
+            width: 100%;
+            font: inherit;
+            padding: 14px 0;
+            border: none;
+            border-bottom: 2px solid var(--black);
+            background: transparent;
+            color: var(--black);
+        }
+
+        .fld textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .fld input:focus,
+        .fld textarea:focus {
+            outline: none;
+            border-color: var(--red);
+        }
+
+        .two {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .bk-done {
+            display: none;
+            padding: 22px;
+            background: var(--black);
+            color: var(--white);
+        }
+
+        .bk-done.show {
+            display: block;
+        }
+
+        .bk-done b {
+            color: var(--red);
+            font-weight: 500;
+        }
+
+        footer {
+            background: var(--black);
+            color: #bdbdbd;
+            padding: 80px 0 34px;
+        }
+
+        .foot-big {
+            font-family: "Syne", sans-serif;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--white);
+            font-size: clamp(44px, 9vw, 150px);
+            line-height: 0.9;
+            letter-spacing: -0.03em;
+            margin-bottom: 50px;
+        }
+
+        .foot-big a {
+            color: var(--red);
+            font-size: 0.5em;
+            overflow-wrap: anywhere;
+        }
+
+        .foot-big a:hover {
+            text-decoration: underline;
+        }
+
+        .foot-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            font-size: 14px;
+            margin-bottom: 50px;
+        }
+
+        .foot-grid h4 {
+            font-size: 12px;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--white);
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .foot-grid li {
+            list-style: none;
+            margin-bottom: 6px;
+        }
+
+        .foot-grid a:hover {
+            color: var(--red);
+        }
+
+        .socials {
+            display: flex;
+            gap: 8px;
+        }
+
+        .socials a {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1px solid #333;
+            display: grid;
+            place-items: center;
+            color: var(--white);
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .socials a:hover {
+            background: var(--red);
+            border-color: var(--red);
+        }
+
+        .socials svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .foot-bottom {
+            border-top: 1px solid #262626;
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            font-size: 13px;
+        }
+
+        .foot-bottom a {
+            color: var(--white);
+            text-decoration: underline;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation: none !important;
+                transition: none !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        @media (max-width: 1000px) {
+            .nav ul {
+                display: none;
+            }
+
+            .hero-meta {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .hero-meta .act {
+                justify-self: start;
+                justify-content: flex-start;
+            }
+
+            .gallery {
+                columns: 2;
+            }
+
+            .series-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .series-grid .big {
+                height: 460px;
+            }
+
+            .series-grid .col {
+                grid-template-rows: none;
+                grid-template-columns: 1fr 1fr;
+                height: 280px;
+            }
+
+            .packs,
+            .about,
+            .book-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about {
+                gap: 40px;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cursor {
+                display: none;
+            }
+
+            .lb {
+                padding: 70px 14px;
+            }
+
+            .lb-prev,
+            .lb-next {
+                top: auto;
+                bottom: 20px;
+                transform: none;
+            }
+
+            .lb-prev {
+                left: calc(50% - 64px);
+            }
+
+            .lb-next {
+                right: calc(50% - 64px);
+            }
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 90px 0;
+            }
+
+            .nav .btn {
+                padding: 11px 18px;
+                font-size: 13px;
+            }
+
+            .strip .ph {
+                width: 210px;
+                height: 280px;
+            }
+
+            .strip .ph:nth-child(even) {
+                height: 240px;
+                margin-top: 40px;
+            }
+
+            .gallery {
+                column-gap: 8px;
+            }
+
+            .shot {
+                margin-bottom: 8px;
+            }
+
+            .series-note {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .types {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+
+            .two {
+                grid-template-columns: 1fr;
+            }
+
+            .avail {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="concept-bar">Concept website designed by <a href="/">Willow &amp; Web Studio</a>. Noa Lind is a
+        fictional photographer.</div>
+
+    <header>
+        <nav class="wrap nav" aria-label="Main">
+            <a href="#top" class="logo">Noa Lind<span>.</span></a>
+            <ul>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#series">Series</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <a href="#book" class="btn">Book a shoot</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero" style="padding-bottom: 0;">
+            <div class="wrap">
+                <h1 class="hero-name reveal"><span>Noa</span><span>Lind<span class="dot">.</span></span></h1>
+                <div class="hero-meta reveal">
+                    <p>Portrait, wedding and editorial photographer, finding the quiet moments in between.</p>
+                    <p class="small">Based in Chicago.<br>Available worldwide.<br>Booking 2027 now.</p>
+                    <div class="act"><a href="#work" class="btn line">See the work</a><a href="#book" class="btn">Check
+                            dates</a></div>
+                </div>
+            </div>
+            <div class="strip" aria-hidden="true">
+                <div class="strip-track">
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                    <div class="ph bw"><img
+                            src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80"
+                            alt="" onerror="this.style.display='none'"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="work">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="kicker">Selected work</span>
+                        <h2>The archive</h2>
+                    </div>
+                    <p>Shot in black and white, delivered in both. Hover to see the color, click to view full size.</p>
+                </div>
+                <div class="filters reveal" role="group" aria-label="Filter photos">
+                    <button class="on" data-cat="all">All<sup>9</sup></button>
+                    <button data-cat="portrait">Portrait<sup>4</sup></button>
+                    <button data-cat="wedding">Wedding<sup>3</sup></button>
+                    <button data-cat="editorial">Editorial<sup>2</sup></button>
+                </div>
+                <div class="gallery" id="gallery">
+                    <button class="shot t bw reveal" data-cat="portrait" data-title="Mara, studio light"
+                        data-src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=800&q=80"
+                                alt="Studio portrait of a woman" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>Mara, studio light</b><span>Portrait</span></span>
+                    </button>
+                    <button class="shot w bw reveal" data-cat="wedding" data-title="First look, Lake Geneva"
+                        data-src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+                                alt="Wedding couple holding hands" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>First look, Lake Geneva</b><span>Wedding</span></span>
+                    </button>
+                    <button class="shot x bw reveal" data-cat="editorial" data-title="Spring issue, cover story"
+                        data-src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80"
+                                alt="Fashion model in a long coat" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>Spring issue, cover story</b><span>Editorial</span></span>
+                    </button>
+                    <button class="shot s bw reveal" data-cat="portrait" data-title="Theo, window light"
+                        data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
+                                alt="Portrait of a smiling man" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>Theo, window light</b><span>Portrait</span></span>
+                    </button>
+                    <button class="shot t bw reveal" data-cat="wedding" data-title="The vows, Logan Square"
+                        data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
+                                alt="Couple at their wedding ceremony" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>The vows, Logan Square</b><span>Wedding</span></span>
+                    </button>
+                    <button class="shot t bw reveal" data-cat="portrait" data-title="June, outdoors"
+                        data-src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80"
+                                alt="Outdoor portrait of a woman" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>June, outdoors</b><span>Portrait</span></span>
+                    </button>
+                    <button class="shot w bw reveal" data-cat="editorial" data-title="Atelier, behind the scenes"
+                        data-src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=800&q=80"
+                                alt="Model posing outdoors" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>Atelier, behind the scenes</b><span>Editorial</span></span>
+                    </button>
+                    <button class="shot s bw reveal" data-cat="wedding" data-title="Details, the bouquet"
+                        data-src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=800&q=80"
+                                alt="Wedding bouquet detail" onerror="this.style.display='none'"></div><span
+                            class="cap"><b>Details, the bouquet</b><span>Wedding</span></span>
+                    </button>
+                    <button class="shot x bw reveal" data-cat="portrait" data-title="Iris, natural light"
+                        data-src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1600&q=85">
+                        <div class="ph"><img
+                                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80"
+                                alt="Natural light portrait of a smiling woman" onerror="this.style.display='none'">
+                        </div><span class="cap"><b>Iris, natural light</b><span>Portrait</span></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Series -->
+        <section class="series" id="series">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="kicker">Personal series</span>
+                        <h2>Quiet hours</h2>
+                    </div>
+                    <p>A two-year project photographing strangers at dawn, before the city wakes up. Exhibited in
+                        Chicago, 2025.</p>
+                </div>
+                <div class="series-grid reveal">
+                    <div class="ph bw big"><img
+                            src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1400&q=80"
+                            alt="Portrait of a woman in soft morning light" onerror="this.style.display='none'"></div>
+                    <div class="col">
+                        <div class="ph bw"><img
+                                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=900&q=80"
+                                alt="Close portrait of a woman" onerror="this.style.display='none'"></div>
+                        <div class="ph bw"><img
+                                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=80"
+                                alt="Misty mountain landscape at dawn" onerror="this.style.display='none'"></div>
+                    </div>
+                </div>
+                <div class="series-note reveal">
+                    <div><b>48</b>Portraits in the series</div>
+                    <div><b>05:40</b>Average first frame</div>
+                    <div><b>35mm</b>One lens, every image</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages -->
+        <section id="packages">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div><span class="kicker">Packages</span>
+                        <h2>Ways to book</h2>
+                    </div>
+                    <p>Every package includes a planning call, a private online gallery and full print rights.</p>
+                </div>
+                <div class="packs">
+                    <div class="pack reveal">
+                        <h3>Portrait</h3>
+                        <div class="price">$650</div>
+                        <p class="unit">90-minute session</p>
+                        <ul>
+                            <li>One location</li>
+                            <li>40+ edited images</li>
+                            <li>Black &amp; white and color</li>
+                            <li>Gallery in 10 days</li>
+                        </ul>
+                        <a href="#book" class="btn line">Book portrait</a>
+                    </div>
+                    <div class="pack feat reveal">
+                        <span class="pill">Most booked</span>
+                        <h3>Wedding</h3>
+                        <div class="price">$4,800</div>
+                        <p class="unit">Full day, up to 10 hours</p>
+                        <ul>
+                            <li>Second photographer</li>
+                            <li>600+ edited images</li>
+                            <li>Engagement session</li>
+                            <li>Fine art album</li>
+                            <li>Sneak peek in 48 hours</li>
+                        </ul>
+                        <a href="#book" class="btn">Check my date</a>
+                    </div>
+                    <div class="pack reveal">
+                        <h3>Editorial</h3>
+                        <div class="price">$1,900</div>
+                        <p class="unit">Half day, brands &amp; press</p>
+                        <ul>
+                            <li>Creative direction</li>
+                            <li>Shot list planning</li>
+                            <li>Commercial license</li>
+                            <li>Retouched selects</li>
+                        </ul>
+                        <a href="#book" class="btn line">Start a brief</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" style="padding-top: 0;">
+            <div class="wrap about">
+                <div class="ph bw reveal"><img
+                        src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?auto=format&fit=crop&w=1000&q=80"
+                        alt="Photographer holding a camera" onerror="this.style.display='none'"></div>
+                <div class="reveal">
+                    <span class="kicker">About</span>
+                    <h2>I photograph the in-between.</h2>
+                    <p>The breath before the vows. The laugh you didn't plan. I'm Noa, and for ten years I've been
+                        chasing the moments people forget they're having.</p>
+                    <p class="quiet">I shoot mostly on a single 35mm lens, direct gently and edit for skin that looks
+                        like skin. Most clients tell me they forgot I was there. That's the goal.</p>
+                    <div class="press" aria-label="Featured in (fictional publications)"><span>Lumen
+                            Mag</span><span>North &amp; Co</span><span>The Frame</span><span>Atelier Weekly</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking -->
+        <section class="book" id="book">
+            <div class="wrap book-grid">
+                <div class="book-left reveal">
+                    <span class="kicker">Book a shoot</span>
+                    <h2>Let's make <em>something</em> honest.</h2>
+                    <p>Tell me a little about what you have in mind. I reply to every enquiry within two days.</p>
+                    <div class="avail" aria-label="2027 availability">
+                        <div class="full">Jan<b>0</b></div>
+                        <div class="few">Feb<b>2</b></div>
+                        <div>Mar<b>6</b></div>
+                        <div class="few">Apr<b>1</b></div>
+                        <div class="full">May<b>0</b></div>
+                        <div class="few">Jun<b>3</b></div>
+                    </div>
+                    <p class="legend">Open wedding dates in 2027. <span>Red</span> means almost full.</p>
+                </div>
+                <form class="bk reveal" id="bk-form">
+                    <div class="fld"><label>Session type</label>
+                        <div class="types" role="group" aria-label="Session type">
+                            <button type="button" class="on">Portrait</button><button
+                                type="button">Wedding</button><button type="button">Editorial</button>
+                        </div>
+                    </div>
+                    <div class="two">
+                        <div class="fld"><label for="bk-name">Name</label><input id="bk-name" type="text" required>
+                        </div>
+                        <div class="fld"><label for="bk-email">Email</label><input id="bk-email" type="email" required>
+                        </div>
+                    </div>
+                    <div class="fld"><label for="bk-date">Preferred date</label><input id="bk-date" type="date"></div>
+                    <div class="fld"><label for="bk-msg">Tell me more</label><textarea id="bk-msg"
+                            placeholder="Location, vibe, anything you love"></textarea></div>
+                    <button class="btn" type="submit" style="justify-self:start;">Send enquiry &rarr;</button>
+                    <div class="bk-done" id="bk-done" role="status"><b>Thank you.</b> I'll be in touch within two days.
+                        (Concept site, so nothing was sent.)</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="foot-big">Say hello<br><a href="#book">hello@example.com</a></div>
+            <div class="foot-grid">
+                <div>
+                    <h4>Studio</h4>
+                    <ul>
+                        <li>1200 Example Ave</li>
+                        <li>Chicago, IL</li>
+                        <li>(555) 016-7733</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Work</h4>
+                    <ul>
+                        <li><a href="#work">Archive</a></li>
+                        <li><a href="#series">Quiet hours</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Info</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#book">Availability</a></li>
+                        <li><a href="#">Client galleries</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Follow</h4>
+                    <div class="socials" aria-label="Noa Lind on social media">
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                            </svg></a>
+                        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M11 8.5c3-1 5.5.8 4.8 3.6-.5 2-2.6 2.8-4 1.8M11.5 10l-2 9" />
+                            </svg></a>
+                        <a href="#" aria-label="Reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linejoin="round">
+                                <path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Noa Lind (fictional photographer). Images from Unsplash, used as placeholders.</span>
+                <span>Concept website by <a href="/">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <span class="lb-count" id="lb-count"></span>
+        <button class="lb-btn lb-close" id="lb-close" aria-label="Close">&times;</button>
+        <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">&larr;</button>
+        <figure>
+            <div class="frame"><img id="lb-img" src="" alt=""></div>
+            <figcaption><b id="lb-title"></b><span id="lb-cat"></span></figcaption>
+        </figure>
+        <button class="lb-btn lb-next" id="lb-next" aria-label="Next photo">&rarr;</button>
+    </div>
+
+    <div class="cursor" id="cursor" aria-hidden="true">View</div>
+
+    <script>
+        // Gallery filters
+        document.querySelectorAll('.filters button').forEach((b) => b.addEventListener('click', () => {
+            document.querySelectorAll('.filters button').forEach((x) => x.classList.remove('on'));
+            b.classList.add('on');
+            document.querySelectorAll('.shot').forEach((s) => s.classList.toggle('hide', b.dataset.cat !== 'all' && s.dataset.cat !== b.dataset.cat));
+        }));
+
+        // Lightbox
+        const lb = document.getElementById('lb');
+        const lbImg = document.getElementById('lb-img');
+        let list = [], idx = 0, lastFocus = null;
+        function show(i) {
+            idx = (i + list.length) % list.length;
+            const s = list[idx];
+            lbImg.src = s.dataset.src;
+            lbImg.alt = s.querySelector('img').alt;
+            document.getElementById('lb-title').textContent = s.dataset.title;
+            document.getElementById('lb-cat').textContent = s.dataset.cat.charAt(0).toUpperCase() + s.dataset.cat.slice(1);
+            document.getElementById('lb-count').textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(list.length).padStart(2, '0');
+        }
+        function openLb(shot) {
+            list = [...document.querySelectorAll('.shot:not(.hide)')];
+            lastFocus = shot;
+            show(list.indexOf(shot));
+            lb.classList.add('open');
+            document.body.style.overflow = 'hidden';
+            document.getElementById('lb-close').focus();
+        }
+        function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
+        document.querySelectorAll('.shot').forEach((s) => s.addEventListener('click', () => openLb(s)));
+        document.getElementById('lb-close').addEventListener('click', closeLb);
+        document.getElementById('lb-prev').addEventListener('click', () => show(idx - 1));
+        document.getElementById('lb-next').addEventListener('click', () => show(idx + 1));
+        lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+        document.addEventListener('keydown', (e) => {
+            if (!lb.classList.contains('open')) return;
+            if (e.key === 'Escape') closeLb();
+            if (e.key === 'ArrowLeft') show(idx - 1);
+            if (e.key === 'ArrowRight') show(idx + 1);
+        });
+
+        // "View" cursor over the gallery (mouse only)
+        const cursor = document.getElementById('cursor');
+        if (window.matchMedia('(pointer: fine)').matches) {
+            document.addEventListener('mousemove', (e) => { cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px'; });
+            document.querySelectorAll('.shot').forEach((s) => {
+                s.addEventListener('mouseenter', () => cursor.classList.add('on'));
+                s.addEventListener('mouseleave', () => cursor.classList.remove('on'));
+            });
+        }
+
+        // Booking form
+        document.querySelectorAll('.types button').forEach((b) => b.addEventListener('click', () => {
+            document.querySelectorAll('.types button').forEach((x) => x.classList.remove('on')); b.classList.add('on');
+        }));
+        document.getElementById('bk-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('bk-done').classList.add('show');
+            e.target.querySelectorAll('input, textarea').forEach((i) => (i.value = ''));
+        });
+
+        // Fade in on scroll
+        const items = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+                entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } });
+            }, { threshold: 0.06 });
+            items.forEach((el) => io.observe(el));
+        } else { items.forEach((el) => el.classList.add('visible')); }
+    </script>
+</body>
+
+</html>
