@@ -575,6 +575,228 @@
             font-weight: 600;
         }
 
+        /* Pricing */
+        .pricing {
+            background: #fff;
+        }
+
+        .founding {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            background: var(--mist);
+            border-radius: var(--radius);
+            padding: 20px 28px;
+            margin-bottom: 34px;
+        }
+
+        .founding strong {
+            color: var(--deep);
+        }
+
+        .founding .pill {
+            background: var(--clay);
+            color: #fff;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 5px 12px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .plans {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            align-items: stretch;
+        }
+
+        .plan {
+            border: 1px solid rgba(31, 51, 38, 0.12);
+            border-radius: var(--radius);
+            padding: 36px 30px 30px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            background: var(--paper);
+        }
+
+        .plan.featured {
+            background: var(--deep);
+            border-color: var(--deep);
+            color: #DCE4DA;
+        }
+
+        .plan .tag {
+            position: absolute;
+            top: -13px;
+            left: 28px;
+            background: var(--blush);
+            color: var(--deep);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 999px;
+        }
+
+        .plan h3 {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        .plan.featured h3,
+        .plan.featured .price {
+            color: #fff;
+        }
+
+        .plan .for {
+            font-size: 15px;
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .plan.featured .for,
+        .plan.featured .founder {
+            color: #B9C6B7;
+        }
+
+        .plan .price {
+            font-family: "DM Serif Display", Georgia, serif;
+            font-size: 48px;
+            line-height: 1;
+            color: var(--deep);
+        }
+
+        .plan .price small {
+            font-family: "Inter", sans-serif;
+            font-size: 15px;
+            color: var(--muted);
+            margin-left: 4px;
+        }
+
+        .plan.featured .price small {
+            color: #B9C6B7;
+        }
+
+        .plan .founder {
+            font-size: 14px;
+            color: var(--clay);
+            font-weight: 500;
+            margin: 8px 0 22px;
+        }
+
+        .plan ul {
+            list-style: none;
+            display: grid;
+            gap: 8px;
+            font-size: 15px;
+            margin-bottom: 28px;
+        }
+
+        .plan li {
+            padding-left: 26px;
+            position: relative;
+        }
+
+        .plan li::before {
+            content: "\2713";
+            position: absolute;
+            left: 0;
+            color: var(--willow);
+            font-weight: 700;
+        }
+
+        .plan.featured li::before {
+            color: var(--blush);
+        }
+
+        .plan .btn {
+            margin-top: auto;
+            text-align: center;
+        }
+
+        .plan.featured .btn {
+            background: var(--blush);
+            border-color: var(--blush);
+            color: var(--deep) !important;
+        }
+
+        .care-head {
+            margin: 70px 0 26px;
+        }
+
+        .care-head h3 {
+            font-size: clamp(28px, 3vw, 36px);
+            margin-bottom: 8px;
+        }
+
+        .care-head p {
+            color: var(--muted);
+        }
+
+        .care-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .care {
+            border: 1px solid rgba(31, 51, 38, 0.12);
+            border-radius: var(--radius);
+            padding: 26px 26px 24px;
+        }
+
+        .care h4 {
+            font-family: "DM Serif Display", Georgia, serif;
+            font-weight: 400;
+            font-size: 24px;
+            color: var(--deep);
+        }
+
+        .care .price {
+            font-family: "DM Serif Display", Georgia, serif;
+            font-size: 32px;
+            color: var(--willow);
+            margin: 4px 0 10px;
+        }
+
+        .care .price small {
+            font-family: "Inter", sans-serif;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .care p {
+            font-size: 15px;
+            color: var(--muted);
+        }
+
+        .price-note {
+            margin-top: 36px;
+            font-size: 15px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        @media (max-width: 960px) {
+
+            .plans,
+            .care-grid {
+                grid-template-columns: 1fr;
+                max-width: 520px;
+            }
+
+            .plans {
+                gap: 34px;
+            }
+        }
+
         /* Process */
         .steps {
             display: grid;
@@ -969,6 +1191,7 @@
             <ul>
                 <li><a href="#work">Work</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li><a href="https://tally.so/r/OQAzK7" class="btn">Start a project</a></li>
@@ -1275,6 +1498,94 @@
                         style="background: var(--blush); color: var(--deep) !important; border-color: var(--blush);">Let's
                         talk</a>
                 </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section class="pricing" id="pricing">
+            <div class="wrap">
+                <div class="head reveal">
+                    <span class="label">Pricing</span>
+                    <h2>Clear prices, <em>no surprises.</em></h2>
+                    <p>Fixed prices agreed before any work starts. 50% to begin, 50% before launch.</p>
+                </div>
+                <div class="founding reveal">
+                    <span><strong>Founding client offer:</strong> my first 3 clients save about 30% in exchange for a
+                        short testimonial.</span>
+                    <span class="pill">3 spots available</span>
+                </div>
+                <div class="plans">
+                    <div class="plan reveal">
+                        <h3>Starter</h3>
+                        <p class="for">A polished one-page site to get you online fast.</p>
+                        <div class="price">$900</div>
+                        <p class="founder">Founding price: $650</p>
+                        <ul>
+                            <li>One scrolling page with all the essentials</li>
+                            <li>Custom design, fast on every phone</li>
+                            <li>Contact or booking form</li>
+                            <li>Basic SEO and Google Search Console</li>
+                            <li>1 round of revisions</li>
+                            <li>Live in about 2 weeks</li>
+                        </ul>
+                        <a href="https://tally.so/r/OQAzK7" class="btn light">Start with Starter</a>
+                    </div>
+                    <div class="plan featured reveal">
+                        <span class="tag">Most popular</span>
+                        <h3>Business</h3>
+                        <p class="for">A full website that brings in clients and bookings.</p>
+                        <div class="price">$1,900</div>
+                        <p class="founder">Founding price: $1,400</p>
+                        <ul>
+                            <li>Up to 6 pages</li>
+                            <li>Booking, menu, gallery or pricing sections</li>
+                            <li>Local keyword research</li>
+                            <li>Google Business Profile setup</li>
+                            <li>2 rounds of revisions</li>
+                            <li>30 days of free fixes after launch</li>
+                        </ul>
+                        <a href="https://tally.so/r/OQAzK7" class="btn">Start your project</a>
+                    </div>
+                    <div class="plan reveal">
+                        <h3>Custom</h3>
+                        <p class="for">For shops, bilingual sites and anything more complex.</p>
+                        <div class="price"><small>from</small> $3,500</div>
+                        <p class="founder">Quoted after a free call</p>
+                        <ul>
+                            <li>Online shop or bookings with payments</li>
+                            <li>Bilingual or multilingual sites</li>
+                            <li>Calculators, memberships, client logins</li>
+                            <li>Custom integrations and web apps</li>
+                            <li>Full SEO setup</li>
+                            <li>Timeline agreed together</li>
+                        </ul>
+                        <a href="https://tally.so/r/OQAzK7" class="btn light">Get a quote</a>
+                    </div>
+                </div>
+
+                <div class="care-head reveal">
+                    <h3>Monthly care plans</h3>
+                    <p>Optional, for any site I build or one you already have. Cancel anytime.</p>
+                </div>
+                <div class="care-grid">
+                    <div class="care reveal">
+                        <h4>Care</h4>
+                        <div class="price">$49<small> /month</small></div>
+                        <p>Hosting management, backups, updates and uptime checks.</p>
+                    </div>
+                    <div class="care reveal">
+                        <h4>Care+</h4>
+                        <div class="price">$99<small> /month</small></div>
+                        <p>Everything in Care, plus up to 1 hour of edits and a monthly report.</p>
+                    </div>
+                    <div class="care reveal">
+                        <h4>Growth SEO</h4>
+                        <div class="price">$250<small> /month and up</small></div>
+                        <p>Blog posts, Google Business updates and a monthly ranking report.</p>
+                    </div>
+                </div>
+                <p class="price-note">Extra pages $150 &middot; Copywriting $250 &middot; Second language +30% &middot;
+                    Prices in USD</p>
             </div>
         </section>
 
