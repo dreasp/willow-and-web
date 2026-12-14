@@ -170,6 +170,43 @@
             font-size: 15px;
         }
 
+        /* Mobile menu button */
+        .menu-toggle {
+            display: none;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 1.5px solid var(--deep);
+            background: transparent;
+            cursor: pointer;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            flex-shrink: 0;
+        }
+
+        .menu-toggle span {
+            display: block;
+            width: 20px;
+            height: 2px;
+            background: var(--deep);
+            border-radius: 2px;
+            transition: transform 0.25s, opacity 0.2s;
+        }
+
+        .nav.open .menu-toggle span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        .nav.open .menu-toggle span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav.open .menu-toggle span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
+
         /* Hero */
         .hero {
             padding: 44px 0 70px;
@@ -1119,8 +1156,45 @@
                 grid-template-columns: 1fr 1fr;
             }
 
-            .nav ul li:not(:last-child) {
+            .nav {
+                position: relative;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav ul {
                 display: none;
+                position: absolute;
+                top: calc(100% + 2px);
+                left: -5%;
+                right: -5%;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                background: var(--paper);
+                border-bottom: 2px solid var(--willow);
+                padding: 8px 5% 22px;
+                box-shadow: 0 18px 30px rgba(31, 51, 38, 0.1);
+            }
+
+            .nav.open ul {
+                display: flex;
+            }
+
+            .nav ul li a {
+                display: block;
+                padding: 14px 0;
+                font-size: 18px;
+                border-bottom: 1px solid rgba(31, 51, 38, 0.1);
+            }
+
+            .nav ul li:last-child a {
+                border-bottom: none;
+                margin-top: 14px;
+                text-align: center;
+                padding: 15px 28px;
             }
 
             .willow-art {
@@ -1188,7 +1262,11 @@
                 </svg>
                 <span>Willow &amp; Web</span>
             </a>
-            <ul>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"
+                aria-controls="main-menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="main-menu">
                 <li><a href="#work">Work</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#pricing">Pricing</a></li>
@@ -1732,6 +1810,20 @@
     </footer>
 
     <script>
+
+        // Mobile menu
+        const nav = document.querySelector('.nav');
+        const menuBtn = document.getElementById('menu-toggle');
+        menuBtn.addEventListener('click', () => {
+            const open = nav.classList.toggle('open');
+            menuBtn.setAttribute('aria-expanded', open);
+            menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        });
+        document.querySelectorAll('#main-menu a').forEach((a) => a.addEventListener('click', () => {
+            nav.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.setAttribute('aria-label', 'Open menu');
+        }));
 
         // Open every link that leaves this page in a new tab
         document.querySelectorAll('a[href]').forEach((a) => {
