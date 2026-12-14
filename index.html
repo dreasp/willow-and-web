@@ -628,18 +628,18 @@
         }
 
         .about .portrait {
-            place-items: end center;
+            place-items: center;
             background: radial-gradient(ellipse 90% 70% at 50% 45%, #5C5A5E 0%, #48464A 60%, #2C2A2E 100%);
         }
 
         .portrait img {
-            width: 74%;
+            width: 90%;
             height: auto;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+            object-position: center top;
             display: block;
-            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 9%), linear-gradient(to right, transparent 0%, #000 16%, #000 84%, transparent 100%);
-            -webkit-mask-composite: source-in;
-            mask-image: linear-gradient(to bottom, transparent 0%, #000 9%), linear-gradient(to right, transparent 0%, #000 16%, #000 84%, transparent 100%);
-            mask-composite: intersect;
+            border-radius: 160px 160px 14px 14px;
         }
 
         .about h2 {
@@ -1316,14 +1316,21 @@
                 <div class="reveal">
                     <span class="label">About</span>
                     <h2>Hi, I'm Andrea.</h2>
-                    <p>I design and build websites and web apps from the first sketch to launch. My work includes a full
-                        job platform with Stripe subscriptions, user accounts and private messaging (built with React,
-                        TypeScript, Node.js and PostgreSQL), WordPress content sites, and SEO-focused blogs that bring
-                        in visitors from Google.</p>
-                    <p>I also have a background in psychology and human resources, which shapes how I design: clear
-                        structure, calm layouts and wording that helps visitors trust you and take the next step.</p>
-                    <p>Whether you need a simple site that brings in bookings or something more custom, I handle the
-                        design, the build and all the technical setup, so you don't have to.</p>
+                    <p>I'm a web developer who has studied web development and built a wide range of complex sites and
+                        apps from scratch: learning platforms, a tutoring marketplace, a full job board with
+                        subscriptions and private messaging, a multi-country directory, browser-based tools that
+                        process photos on the device, and custom tools for research, content planning and social
+                        media.</p>
+                    <p>I work across the modern web stack, including React, TypeScript and Node.js, PostgreSQL
+                        databases, Stripe payments, user accounts, APIs, hosting and deployment, and WordPress when
+                        it's the right fit. Every site I build is fast, secure and set up for Google from day one.</p>
+                    <p>My background is an unusual mix: strong technical skills plus a degree in psychology and years
+                        in human resources. The technology means your site is built properly and efficiently. The
+                        psychology means it's designed around how people actually think, with clear structure and
+                        wording that builds trust and turns visitors into clients.</p>
+                    <p>Because I've solved hard technical problems many times over, a small business website is work I
+                        can deliver quickly and well. I handle the design, the build and all the technical setup, so
+                        you can focus on your clients.</p>
                     <p class="sig">Andrea, Willow &amp; Web Studio</p>
                 </div>
             </div>
