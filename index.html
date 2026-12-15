@@ -10,6 +10,7 @@
     <meta property="og:title" content="Willow &amp; Web Studio">
     <meta property="og:description" content="Fast, search-friendly custom websites for businesses of every kind.">
     <meta property="og:type" content="website">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -114,6 +115,18 @@
             font-family: "DM Serif Display", Georgia, serif;
             font-size: 23px;
             color: var(--deep);
+            line-height: 1;
+        }
+
+        .logo small {
+            display: block;
+            font-family: "Inter", system-ui, sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.42em;
+            text-transform: uppercase;
+            color: var(--willow);
+            margin-top: 5px;
         }
 
         .nav ul {
@@ -1081,6 +1094,10 @@
             color: #fff;
         }
 
+        footer .logo small {
+            color: var(--blush);
+        }
+
         footer a {
             color: var(--blush);
         }
@@ -1254,13 +1271,21 @@
     <header>
         <nav class="wrap nav" aria-label="Main">
             <a href="#top" class="logo" aria-label="Willow and Web Studio home">
-                <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
-                    <circle cx="17" cy="17" r="17" fill="#1F3326" />
-                    <path d="M8 9 Q17 4 26 9" stroke="#E9C9B4" stroke-width="1.6" fill="none" stroke-linecap="round" />
-                    <path d="M11 8 Q10 16 12 24 M17 6 Q16 15 17 27 M23 8 Q24 16 22 24" stroke="#A9C2A2"
-                        stroke-width="1.6" fill="none" stroke-linecap="round" />
+                <svg width="40" height="40" viewBox="-62 -62 124 124" aria-hidden="true">
+                    <circle r="62" fill="#1F3326" />
+                    <path d="M0 -44 C32 -28 34 16 0 40 C-34 16 -32 -28 0 -44 Z" fill="#5E7A5A" />
+                    <line x1="0" y1="-34" x2="0" y2="33" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round" />
+                    <polyline points="0,-14 11,-14 20,-23" fill="none" stroke="#F6F3EC" stroke-width="4.5"
+                        stroke-linejoin="round" stroke-linecap="round" />
+                    <circle cx="22" cy="-25" r="5" fill="#E9C9B4" />
+                    <polyline points="0,4 -11,4 -20,-5" fill="none" stroke="#F6F3EC" stroke-width="4.5"
+                        stroke-linejoin="round" stroke-linecap="round" />
+                    <circle cx="-22" cy="-7" r="5" fill="#E9C9B4" />
+                    <polyline points="0,20 12,20 20,12" fill="none" stroke="#F6F3EC" stroke-width="4.5"
+                        stroke-linejoin="round" stroke-linecap="round" />
+                    <circle cx="22" cy="10" r="5" fill="#B5643F" />
                 </svg>
-                <span>Willow &amp; Web</span>
+                <span>Willow &amp; Web<small>Studio</small></span>
             </a>
             <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"
                 aria-controls="main-menu">
@@ -1776,13 +1801,21 @@
     <footer>
         <div class="wrap foot">
             <a href="#top" class="logo">
-                <svg width="30" height="30" viewBox="0 0 34 34" aria-hidden="true">
-                    <circle cx="17" cy="17" r="17" fill="#F6F3EC" />
-                    <path d="M8 9 Q17 4 26 9" stroke="#B5643F" stroke-width="1.6" fill="none" stroke-linecap="round" />
-                    <path d="M11 8 Q10 16 12 24 M17 6 Q16 15 17 27 M23 8 Q24 16 22 24" stroke="#5E7A5A"
-                        stroke-width="1.6" fill="none" stroke-linecap="round" />
+                <svg width="40" height="40" viewBox="-62 -62 124 124" aria-hidden="true">
+                    <circle r="62" fill="#F6F3EC" />
+                    <path d="M0 -44 C32 -28 34 16 0 40 C-34 16 -32 -28 0 -44 Z" fill="#5E7A5A" />
+                    <line x1="0" y1="-34" x2="0" y2="33" stroke="#F6F3EC" stroke-width="5" stroke-linecap="round" />
+                    <polyline points="0,-14 11,-14 20,-23" fill="none" stroke="#F6F3EC" stroke-width="4.5"
+                        stroke-linejoin="round" stroke-linecap="round" />
+                    <circle cx="22" cy="-25" r="5" fill="#B5643F" />
+                    <polyline points="0,4 -11,4 -20,-5" fill="none" stroke="#F6F3EC" stroke-width="4.5"
+                        stroke-linejoin="round" stroke-linecap="round" />
+                    <circle cx="-22" cy="-7" r="5" fill="#B5643F" />
+                    <polyline points="0,20 12,20 20,12" fill="none" stroke="#F6F3EC" stroke-width="4.5"
+                        stroke-linejoin="round" stroke-linecap="round" />
+                    <circle cx="22" cy="10" r="5" fill="#1F3326" />
                 </svg>
-                <span>Willow &amp; Web Studio</span>
+                <span>Willow &amp; Web<small>Studio</small></span>
             </a>
             <ul class="socials" aria-label="Willow and Web Studio on social media">
                 <li><a href="https://www.instagram.com/willowandwebstudio" target="_blank" rel="noopener"
