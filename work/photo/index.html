@@ -1127,6 +1127,47 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* Phone fixes: keep headings inside the screen */
+        @media (max-width: 1000px) {
+
+            .about>*,
+            .book-grid>*,
+            .packs>*,
+            .sec-head>* {
+                min-width: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .sec-head h2 {
+                font-size: 10vw;
+            }
+
+            .about h2 {
+                font-size: 7.4vw;
+            }
+
+            .book h2 {
+                font-size: 8.4vw;
+            }
+
+            .pack h3 {
+                font-size: 8vw;
+            }
+
+            .pack .price {
+                font-size: 11vw;
+            }
+
+            .foot-big {
+                font-size: 12vw;
+            }
+
+            .foot-big a {
+                font-size: 0.38em;
+            }
+        }
     </style>
 </head>
 
@@ -1568,6 +1609,7 @@
             items.forEach((el) => io.observe(el));
         } else { items.forEach((el) => el.classList.add('visible')); }
     </script>
+    <script src="../mobile-menu.js"></script>
 </body>
 
 </html>
