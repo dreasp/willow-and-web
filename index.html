@@ -1414,7 +1414,7 @@
                 <div class="work-grid">
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/photo/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/photo/index.html"
                                 title="Preview of Noa Lind Photography concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1428,7 +1428,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/bnb/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/bnb/index.html"
                                 title="Preview of Casa Balconcino concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1441,7 +1441,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/cars/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/cars/index.html"
                                 title="Preview of Kairo Motors concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1455,7 +1455,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/cafe/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/cafe/index.html"
                                 title="Preview of Bun Voyage concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1468,7 +1468,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/skincare/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/skincare/index.html"
                                 title="Preview of Oriel Skin concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1481,7 +1481,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/therapist/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/therapist/index.html"
                                 title="Preview of Fernway Counseling concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1494,7 +1494,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/interiors/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/interiors/index.html"
                                 title="Preview of Marlowe Interiors concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1508,7 +1508,7 @@
                     </article>
                     <article class="project reveal">
                         <div class="screen">
-                            <div class="bar"><i></i><i></i><i></i></div><iframe src="work/barber/index.html"
+                            <div class="bar"><i></i><i></i><i></i></div><iframe data-src="work/barber/index.html"
                                 title="Preview of Velvet Fade concept site" loading="lazy" tabindex="-1"
                                 aria-hidden="true"></iframe>
                         </div>
@@ -1895,6 +1895,18 @@
             menuBtn.setAttribute('aria-expanded', 'false');
             menuBtn.setAttribute('aria-label', 'Open menu');
         }));
+
+        // Load preview iframes only when they come near the screen
+        const frames = document.querySelectorAll('iframe[data-src]');
+        const loadFrame = (f) => { f.src = f.dataset.src; f.removeAttribute('data-src'); };
+        if ('IntersectionObserver' in window) {
+            const fio = new IntersectionObserver((entries) => {
+                entries.forEach((en) => { if (en.isIntersecting) { loadFrame(en.target); fio.unobserve(en.target); } });
+            }, { rootMargin: '300px 0px' });
+            frames.forEach((f) => fio.observe(f));
+        } else {
+            frames.forEach(loadFrame);
+        }
 
         // Open every link that leaves this page in a new tab
         document.querySelectorAll('a[href]').forEach((a) => {
