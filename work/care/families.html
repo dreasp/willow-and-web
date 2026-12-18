@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Families | Linden House, Asheville</title>
+    <meta name="description" content="A gentle checklist, family stories and answers to common questions about residential care at Linden House in Asheville, NC.">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="utility">
+        <div class="wrap">
+            <span class="hrs" id="visit-status">Visiting hours: 9 am to 8 pm daily</span>
+            <span>Call us 24/7: <a class="phone" href="tel:+18285550172">(828) 555-0172</a></span>
+            <span class="text-size" role="group" aria-label="Text size">Text size
+                <button type="button" data-size="normal" aria-pressed="true" aria-label="Normal text">A</button>
+                <button type="button" data-size="big" aria-pressed="false" aria-label="Larger text">A+</button>
+            </span>
+        </div>
+    </div>
+
+    <header class="site">
+        <nav class="wrap nav" aria-label="Main">
+            <a href="index.html" class="brand" aria-label="Linden House home">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#A8533A"/><path d="M24 9c8 4 11 12 7 20-2 4-5 6-7 7-2-1-5-3-7-7-4-8-1-16 7-20z" fill="#A9C6A2"/><path d="M24 15v24" stroke="#A8533A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 22l-5-3M24 28l5-3" stroke="#A8533A" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span><strong>Linden House</strong><small>Residential care for six</small></span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu"><span class="bars"><span></span><span></span><span></span></span><span class="lbl">Menu</span></button>
+            <ul id="main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="care.html">Care &amp; Services</a></li>
+                <li><a href="daily-life.html">Daily Life</a></li>
+                <li><a href="families.html" aria-current="page">For Families</a></li>
+                <li><a href="visit.html" class="btn">Book a visit</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-head">
+            <div class="wrap page-head-grid">
+                <div>
+                    <p class="crumbs"><a href="index.html">Home</a> &rsaquo; For Families</p>
+                    <span class="eyebrow">For families</span>
+                    <h1>You don't have to <span class="hl">decide alone</span></h1>
+                    <p>Choosing care for someone you love is one of the hardest decisions a family makes. Here is some help to think it through.</p>
+                </div>
+                <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=75')" role="img" aria-label="For Families at Linden House"></div>
+            </div>
+        </section>
+        <section>
+            <div class="wrap split" style="align-items:start">
+                <div class="reveal">
+                    <span class="eyebrow">Is it time?</span>
+                    <h2>A gentle checklist</h2>
+                    <p>Tick anything that sounds like your loved one lately. Your answers stay on this page and are never sent anywhere.</p>
+                    <ul class="check-list" id="quiz">
+                        <li><label><input type="checkbox"> They have fallen, or nearly fallen, in the last few months</label></li>
+                        <li><label><input type="checkbox"> Meals are skipped or the fridge holds old food</label></li>
+                        <li><label><input type="checkbox"> Medications are missed or taken twice</label></li>
+                        <li><label><input type="checkbox"> They seem lonely or have stopped seeing friends</label></li>
+                        <li><label><input type="checkbox"> Bathing, dressing or housework has become hard</label></li>
+                        <li><label><input type="checkbox"> They have become lost or confused in familiar places</label></li>
+                        <li><label><input type="checkbox"> You worry about them most nights</label></li>
+                        <li><label><input type="checkbox"> Caring for them is affecting your own health or work</label></li>
+                    </ul>
+                </div>
+                <div class="reveal" style="position:sticky;top:120px">
+                    <div class="result" id="quiz-result" aria-live="polite"></div>
+                    <div class="panel" style="margin-top:20px">
+                        <h2 style="font-size:1.6rem">Talk to Rosa</h2>
+                        <p style="margin-bottom:16px">Rosa Bennett founded Linden House in 2012 after caring for her own father. She is happy to talk, with no pressure at all.</p>
+                        <a href="tel:+18285550172" class="btn">Call (828) 555-0172</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background:var(--mint-soft)">
+            <div class="wrap">
+                <div class="head center reveal">
+                    <span class="eyebrow">From families</span>
+                    <h2>What families tell us</h2>
+                </div>
+                <div class="quotes">
+                    <blockquote class="quote reveal"><p>Mom had been lonely for years. Within a month at Linden House she was laughing at the dinner table again.</p><footer><span class="av">S</span><div><strong>Sarah T.</strong><span>Daughter of a resident</span></div></footer></blockquote>
+                    <blockquote class="quote reveal"><p>They call me when anything changes, even small things. I finally sleep through the night knowing Dad is safe.</p><footer><span class="av">M</span><div><strong>Michael R.</strong><span>Son of a resident</span></div></footer></blockquote>
+                    <blockquote class="quote reveal"><p>Rosa sat with us for two hours on our first visit and never once rushed us. That told us everything.</p><footer><span class="av">J</span><div><strong>James and Ellen W.</strong><span>Son and daughter-in-law</span></div></footer></blockquote>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="head center reveal">
+                    <span class="eyebrow">Questions</span>
+                    <h2>Frequently asked questions</h2>
+                </div>
+                <div class="faq">
+                <details class="reveal"><summary>How is Linden House different from a large care facility?</summary><p>We care for six residents in a real family home, never more. Our caregivers look after the same people every day, so they notice small changes quickly and residents feel truly known.</p></details>
+                <details class="reveal"><summary>Can my mother bring her own furniture?</summary><p>Yes, please do. Favorite chairs, quilts, photos and keepsakes help a new room feel like home from the first night. We provide a bed and dresser if needed.</p></details>
+                <details class="reveal"><summary>What happens if her needs change?</summary><p>We review every care plan every three months, or sooner if anything changes. Many residents stay with us for the rest of their lives, with hospice teams joining us when the time comes.</p></details>
+                <details class="reveal"><summary>Can we visit at any time?</summary><p>Families are welcome every day from 9 am to 8 pm, and at any hour in special circumstances. You are always welcome to join us for a meal.</p></details>
+                <details class="reveal"><summary>How do people pay for care?</summary><p>Families pay privately, through long-term care insurance or with veterans' benefits. We help with the paperwork and can explain the options at your visit.</p></details>
+                <details class="reveal"><summary>What is a respite stay?</summary><p>A short stay of 3 nights to 6 weeks, so family caregivers can rest, travel or recover from illness. It is also a gentle way to try Linden House.</p></details>
+                </div>
+                <p style="text-align:center;margin-top:34px"><a href="#" class="btn ghost" data-toast="This is a concept site, so the brochure download is only a demo.">Download our brochure (PDF)</a></p>
+            </div>
+        </section>
+
+        <section class="band">
+            <div class="wrap band-inner reveal">
+                <div>
+                    <h2>Come for a cup of tea and a look around</h2>
+                    <p>Visits take about 45 minutes. Meet the residents and caregivers, see the rooms and ask anything you like.</p>
+                </div>
+                <a href="visit.html" class="btn">Book a visit</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="index.html" class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#A8533A"/><path d="M24 9c8 4 11 12 7 20-2 4-5 6-7 7-2-1-5-3-7-7-4-8-1-16 7-20z" fill="#A9C6A2"/><path d="M24 15v24" stroke="#A8533A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 22l-5-3M24 28l5-3" stroke="#A8533A" stroke-width="2.2" stroke-linecap="round"/></svg><span><strong>Linden House</strong><small>Residential care for six</small></span></a>
+                    <p style="margin-top:16px">A real home with private rooms, home-cooked meals and caregivers awake around the clock.</p>
+                </div>
+                <div>
+                    <h4>Visit us</h4>
+                    <p>27 Orchard Hill Road<br>Asheville, NC 28804</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+18285550172">(828) 555-0172</a></li>
+                        <li><a href="mailto:hello@lindenhousecare.com">hello@lindenhousecare.com</a></li>
+                        <li><a href="visit.html">Book a visit</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="care.html">Care &amp; Services</a></li>
+                        <li><a href="daily-life.html">Daily Life</a></li>
+                        <li><a href="families.html">For Families</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Linden House &middot; Licensed adult care home (sample license no. 00-0000)</span>
+                <span>Concept site designed and built by <a href="https://willowandwebstudio.com" style="color:#fff">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

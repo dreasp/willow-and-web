@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Visit | Linden House, Asheville</title>
+    <meta name="description" content="Book an in-person tour or video call at Linden House, a residential care home for six in Asheville, NC. Respite stays available.">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="utility">
+        <div class="wrap">
+            <span class="hrs" id="visit-status">Visiting hours: 9 am to 8 pm daily</span>
+            <span>Call us 24/7: <a class="phone" href="tel:+18285550172">(828) 555-0172</a></span>
+            <span class="text-size" role="group" aria-label="Text size">Text size
+                <button type="button" data-size="normal" aria-pressed="true" aria-label="Normal text">A</button>
+                <button type="button" data-size="big" aria-pressed="false" aria-label="Larger text">A+</button>
+            </span>
+        </div>
+    </div>
+
+    <header class="site">
+        <nav class="wrap nav" aria-label="Main">
+            <a href="index.html" class="brand" aria-label="Linden House home">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#A8533A"/><path d="M24 9c8 4 11 12 7 20-2 4-5 6-7 7-2-1-5-3-7-7-4-8-1-16 7-20z" fill="#A9C6A2"/><path d="M24 15v24" stroke="#A8533A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 22l-5-3M24 28l5-3" stroke="#A8533A" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span><strong>Linden House</strong><small>Residential care for six</small></span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu"><span class="bars"><span></span><span></span><span></span></span><span class="lbl">Menu</span></button>
+            <ul id="main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="care.html">Care &amp; Services</a></li>
+                <li><a href="daily-life.html">Daily Life</a></li>
+                <li><a href="families.html">For Families</a></li>
+                <li><a href="visit.html" class="btn" aria-current="page">Book a visit</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-head">
+            <div class="wrap page-head-grid">
+                <div>
+                    <p class="crumbs"><a href="index.html">Home</a> &rsaquo; Book a Visit</p>
+                    <span class="eyebrow">Visit us</span>
+                    <h1>Come and <span class="hl">see for yourself</span></h1>
+                    <p>Book an in-person tour or a video call. You will meet Rosa, the caregivers and, if they like, a few of our residents.</p>
+                </div>
+                <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=75')" role="img" aria-label="Book a Visit at Linden House"></div>
+            </div>
+        </section>
+        <section>
+            <div class="wrap visit-grid">
+                <div class="panel reveal" id="tour-box">
+                    <h2>Book a visit</h2>
+                    <p>Pick a day and time. Tours take about 45 minutes.</p>
+                    <form id="tour-form">
+                        <span style="display:block;font-weight:800;color:var(--forest-deep);margin-bottom:10px">How would you like to visit?</span>
+                        <div class="seg">
+                            <label><input type="radio" name="t-type" value="in-person tour" checked> In-person tour</label>
+                            <label><input type="radio" name="t-type" value="video call"> Video call</label>
+                        </div>
+                        <label for="t-date">Day</label>
+                        <input type="date" id="t-date" required>
+                        <span style="display:block;font-weight:800;color:var(--forest-deep);margin-bottom:10px">Time</span>
+                        <div class="slots" id="t-slots"></div>
+                        <div class="row2">
+                            <div><label for="t-name">Your name</label><input id="t-name" required autocomplete="name"></div>
+                            <div><label for="t-phone">Phone</label><input id="t-phone" type="tel" required autocomplete="tel"></div>
+                        </div>
+                        <label for="t-who">Who are you looking for care for?</label>
+                        <select id="t-who"><option>My mother</option><option>My father</option><option>My spouse or partner</option><option>Myself</option><option>Someone else</option></select>
+                        <label for="t-notes">Anything we should know? (optional)</label>
+                        <textarea id="t-notes" placeholder="For example: needs help walking, has memory loss, prefers mornings..."></textarea>
+                        <button type="submit" class="btn">Confirm my visit</button>
+                    </form>
+                </div>
+                <aside class="reveal">
+                    <div class="contact-card">
+                        <h3>Get in touch</h3>
+                        <p>27 Orchard Hill Road<br>Asheville, NC 28804</p>
+                        <p>Phone, any time: <a href="tel:+18285550172">(828) 555-0172</a></p>
+                        <p>Email: <a href="mailto:hello@lindenhousecare.com">hello@lindenhousecare.com</a></p>
+                        <p>Visiting hours: 9 am to 8 pm, every day</p>
+                    </div>
+                    <div class="map-art" aria-hidden="true">
+                        <svg viewBox="0 0 400 260">
+                            <rect width="400" height="260" fill="#F6ECE7" />
+                            <path d="M0 200 C80 170 120 210 200 180 S330 120 400 140" stroke="#fff" stroke-width="16" fill="none" />
+                            <path d="M150 0 L170 260" stroke="#fff" stroke-width="12" />
+                            <path d="M0 70 L400 90" stroke="#fff" stroke-width="10" />
+                            <circle cx="300" cy="50" r="30" fill="#EEDDD5" /><circle cx="60" cy="140" r="36" fill="#EEDDD5" /><circle cx="250" cy="225" r="22" fill="#EEDDD5" />
+                            <path d="M240 98 c-14 0 -24 10 -24 23 c0 18 24 40 24 40 s24 -22 24 -40 c0 -13 -10 -23 -24 -23z" fill="#A8533A" />
+                            <circle cx="240" cy="121" r="8" fill="#A9C6A2" />
+                        </svg>
+                    </div>
+                    <div class="panel" style="margin-top:20px">
+                        <h2 style="font-size:1.5rem">Need respite care soon?</h2>
+                        <p style="margin-bottom:14px">Tell us the dates and we will reply the same day.</p>
+                        <form data-thanks="Thank you! We will call you today about respite dates. (Concept site: nothing was sent.)">
+                            <div class="row2">
+                                <div><label for="rs-from">From</label><input id="rs-from" type="date" required></div>
+                                <div><label for="rs-to">To</label><input id="rs-to" type="date" required></div>
+                            </div>
+                            <label for="rs-phone">Phone</label>
+                            <input id="rs-phone" type="tel" required autocomplete="tel">
+                            <button type="submit" class="btn peach">Ask about respite</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="index.html" class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#A8533A"/><path d="M24 9c8 4 11 12 7 20-2 4-5 6-7 7-2-1-5-3-7-7-4-8-1-16 7-20z" fill="#A9C6A2"/><path d="M24 15v24" stroke="#A8533A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 22l-5-3M24 28l5-3" stroke="#A8533A" stroke-width="2.2" stroke-linecap="round"/></svg><span><strong>Linden House</strong><small>Residential care for six</small></span></a>
+                    <p style="margin-top:16px">A real home with private rooms, home-cooked meals and caregivers awake around the clock.</p>
+                </div>
+                <div>
+                    <h4>Visit us</h4>
+                    <p>27 Orchard Hill Road<br>Asheville, NC 28804</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+18285550172">(828) 555-0172</a></li>
+                        <li><a href="mailto:hello@lindenhousecare.com">hello@lindenhousecare.com</a></li>
+                        <li><a href="visit.html">Book a visit</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="care.html">Care &amp; Services</a></li>
+                        <li><a href="daily-life.html">Daily Life</a></li>
+                        <li><a href="families.html">For Families</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Linden House &middot; Licensed adult care home (sample license no. 00-0000)</span>
+                <span>Concept site designed and built by <a href="https://willowandwebstudio.com" style="color:#fff">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

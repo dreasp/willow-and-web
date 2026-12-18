@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Life and Gallery | Linden House, Asheville</title>
+    <meta name="description" content="Activities, home-cooked meals and photos of daily life at Linden House, a six-resident care home in Asheville, NC.">
+    <meta name="robots" content="noindex">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="utility">
+        <div class="wrap">
+            <span class="hrs" id="visit-status">Visiting hours: 9 am to 8 pm daily</span>
+            <span>Call us 24/7: <a class="phone" href="tel:+18285550172">(828) 555-0172</a></span>
+            <span class="text-size" role="group" aria-label="Text size">Text size
+                <button type="button" data-size="normal" aria-pressed="true" aria-label="Normal text">A</button>
+                <button type="button" data-size="big" aria-pressed="false" aria-label="Larger text">A+</button>
+            </span>
+        </div>
+    </div>
+
+    <header class="site">
+        <nav class="wrap nav" aria-label="Main">
+            <a href="index.html" class="brand" aria-label="Linden House home">
+                <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#A8533A"/><path d="M24 9c8 4 11 12 7 20-2 4-5 6-7 7-2-1-5-3-7-7-4-8-1-16 7-20z" fill="#A9C6A2"/><path d="M24 15v24" stroke="#A8533A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 22l-5-3M24 28l5-3" stroke="#A8533A" stroke-width="2.2" stroke-linecap="round"/></svg>
+                <span><strong>Linden House</strong><small>Residential care for six</small></span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu"><span class="bars"><span></span><span></span><span></span></span><span class="lbl">Menu</span></button>
+            <ul id="main-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="care.html">Care &amp; Services</a></li>
+                <li><a href="daily-life.html" aria-current="page">Daily Life</a></li>
+                <li><a href="families.html">For Families</a></li>
+                <li><a href="visit.html" class="btn">Book a visit</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-head">
+            <div class="wrap page-head-grid">
+                <div>
+                    <p class="crumbs"><a href="index.html">Home</a> &rsaquo; Daily Life</p>
+                    <span class="eyebrow">Daily Life</span>
+                    <h1>Days filled with <span class="hl">small joys</span></h1>
+                    <p>Good food, fresh air, music and company, with plenty of quiet time too. Residents choose how they spend their day.</p>
+                </div>
+                <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1559234938-b60fff04894d?auto=format&fit=crop&w=1000&q=75')" role="img" aria-label="Daily Life at Linden House"></div>
+            </div>
+        </section>
+        <section>
+            <div class="wrap">
+                <div class="head reveal">
+                    <span class="eyebrow">This week</span>
+                    <h2>Activities calendar</h2>
+                    <p>Everything is optional. Today's activities open automatically.</p>
+                </div>
+                <div class="week-tabs" role="tablist" aria-label="Day of the week">
+                    <button role="tab" aria-selected="true" data-panel="d-mon">Mon</button>
+                    <button role="tab" aria-selected="false" data-panel="d-tue">Tue</button>
+                    <button role="tab" aria-selected="false" data-panel="d-wed">Wed</button>
+                    <button role="tab" aria-selected="false" data-panel="d-thu">Thu</button>
+                    <button role="tab" aria-selected="false" data-panel="d-fri">Fri</button>
+                    <button role="tab" aria-selected="false" data-panel="d-sat">Sat</button>
+                    <button role="tab" aria-selected="false" data-panel="d-sun">Sun</button>
+                </div>
+                <div class="week-panel" id="d-mon" role="tabpanel"><div class="act"><time>10:00 am</time><h3>Chair yoga</h3><p>Gentle stretching to music, seated or standing.</p></div><div class="act"><time>11:30 am</time><h3>Herb garden</h3><p>Watering and picking herbs for lunch.</p></div><div class="act"><time>2:30 pm</time><h3>Card games</h3><p>Rummy, Uno and plenty of friendly cheating.</p></div><div class="act"><time>7:00 pm</time><h3>Movie night</h3><p>Old favorites with popcorn.</p></div></div>
+                <div class="week-panel" id="d-tue" role="tabpanel" hidden><div class="act"><time>10:00 am</time><h3>Morning walk</h3><p>Around the garden path or down the street.</p></div><div class="act"><time>11:00 am</time><h3>Baking club</h3><p>This week: lemon bars for afternoon tea.</p></div><div class="act"><time>2:30 pm</time><h3>Music hour</h3><p>Sing-along with our visiting pianist.</p></div><div class="act"><time>6:30 pm</time><h3>Phone calls home</h3><p>Help setting up video calls with family.</p></div></div>
+                <div class="week-panel" id="d-wed" role="tabpanel" hidden><div class="act"><time>10:00 am</time><h3>Memory games</h3><p>Puzzles, word games and reminiscing.</p></div><div class="act"><time>11:30 am</time><h3>Garden time</h3><p>Planting, weeding or just enjoying the sun.</p></div><div class="act"><time>2:00 pm</time><h3>Outing</h3><p>A drive to the Blue Ridge Parkway or the library.</p></div><div class="act"><time>7:00 pm</time><h3>Reading circle</h3><p>A chapter read aloud by the fire.</p></div></div>
+                <div class="week-panel" id="d-thu" role="tabpanel" hidden><div class="act"><time>10:00 am</time><h3>Chair exercise</h3><p>Light weights and balance work.</p></div><div class="act"><time>11:00 am</time><h3>Hair salon</h3><p>Every other week, with our visiting hairdresser.</p></div><div class="act"><time>2:30 pm</time><h3>Arts and crafts</h3><p>Painting, knitting and seasonal decorations.</p></div><div class="act"><time>7:00 pm</time><h3>Game show night</h3><p>Wheel of Fortune and Jeopardy together.</p></div></div>
+                <div class="week-panel" id="d-fri" role="tabpanel" hidden><div class="act"><time>10:00 am</time><h3>Morning stretch</h3><p>Easy movement to start the day.</p></div><div class="act"><time>11:30 am</time><h3>Pet visit</h3><p>Biscuit the therapy dog comes to say hello.</p></div><div class="act"><time>2:30 pm</time><h3>Happy hour</h3><p>Mocktails, snacks and live music on the porch.</p></div><div class="act"><time>6:00 pm</time><h3>Pizza supper</h3><p>Homemade pizza, everyone's favorite.</p></div></div>
+                <div class="week-panel" id="d-sat" role="tabpanel" hidden><div class="act"><time>10:30 am</time><h3>Family brunch</h3><p>Families are welcome to join us at the table.</p></div><div class="act"><time>1:00 pm</time><h3>Garden party</h3><p>Weather permitting, lemonade on the lawn.</p></div><div class="act"><time>3:00 pm</time><h3>Puzzle afternoon</h3><p>The big 1,000-piece puzzle continues.</p></div><div class="act"><time>7:00 pm</time><h3>Music request night</h3><p>Records from the 1950s and 60s.</p></div></div>
+                <div class="week-panel" id="d-sun" role="tabpanel" hidden><div class="act"><time>10:00 am</time><h3>Church service</h3><p>Transport to local churches, or worship on TV.</p></div><div class="act"><time>12:30 pm</time><h3>Sunday roast</h3><p>The week's biggest meal, with dessert.</p></div><div class="act"><time>2:30 pm</time><h3>Family visits</h3><p>Quiet time for visitors in the living room.</p></div><div class="act"><time>7:00 pm</time><h3>Hymn sing</h3><p>Old hymns around the piano.</p></div></div>
+            </div>
+        </section>
+
+        <section style="background:var(--mint-soft)">
+            <div class="wrap split">
+                <div class="reveal">
+                    <span class="eyebrow">Meals</span>
+                    <h2>Home cooking, three times a day</h2>
+                    <p>Our cook, Denise, makes every meal from scratch using local produce, and the menu is planned with residents every Sunday.</p>
+                    <ul class="ticks">
+                        <li>Soft, pureed and diabetic diets prepared with care</li>
+                        <li>Snacks and drinks available any time, day or night</li>
+                        <li>Family recipes cooked on birthdays</li>
+                    </ul>
+                </div>
+                <div class="ph reveal" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=75')" role="img" aria-label="A bowl of homemade soup"></div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="head center reveal">
+                    <span class="eyebrow">Gallery</span>
+                    <h2>Take a look around</h2>
+                    <p>Tap any photo to see it larger.</p>
+                </div>
+                <div class="filters" aria-label="Filter photos">
+                    <button type="button" data-f="all" class="on">All photos</button>
+                    <button type="button" data-f="rooms">Rooms</button>
+                    <button type="button" data-f="garden">Garden</button>
+                    <button type="button" data-f="life">Everyday life</button>
+                    <button type="button" data-f="meals">Meals</button>
+                </div>
+                <div class="gallery">
+                    <button type="button" data-cat="rooms" data-full="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=75" data-caption="A private bedroom with garden light" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: A private bedroom with garden light"><span>Rooms</span></button>
+                    <button type="button" data-cat="garden" data-full="https://images.unsplash.com/photo-1559234938-b60fff04894d?auto=format&fit=crop&w=1400&q=75" data-caption="Afternoon walk along the garden path" style="background-image:url('https://images.unsplash.com/photo-1559234938-b60fff04894d?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: Afternoon walk along the garden path"><span>Garden</span></button>
+                    <button type="button" data-cat="life" data-full="https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=1400&q=75" data-caption="Helping out in the kitchen" style="background-image:url('https://images.unsplash.com/photo-1581579438747-1dc8d17bbce4?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: Helping out in the kitchen"><span>Everyday life</span></button>
+                    <button type="button" data-cat="rooms" data-full="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1400&q=75" data-caption="The bright living room" style="background-image:url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: The bright living room"><span>Rooms</span></button>
+                    <button type="button" data-cat="garden" data-full="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=1400&q=75" data-caption="Our flower garden in spring" style="background-image:url('https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: Our flower garden in spring"><span>Garden</span></button>
+                    <button type="button" data-cat="life" data-full="https://images.unsplash.com/photo-1566616213894-2d4e1baee5d8?auto=format&fit=crop&w=1400&q=75" data-caption="Always a reason to smile" style="background-image:url('https://images.unsplash.com/photo-1566616213894-2d4e1baee5d8?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: Always a reason to smile"><span>Everyday life</span></button>
+                    <button type="button" data-cat="meals" data-full="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=75" data-caption="Fresh soup made in our kitchen" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: Fresh soup made in our kitchen"><span>Meals</span></button>
+                    <button type="button" data-cat="rooms" data-full="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=1400&q=75" data-caption="A larger room with a private bath" style="background-image:url('https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: A larger room with a private bath"><span>Rooms</span></button>
+                    <button type="button" data-cat="life" data-full="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1400&q=75" data-caption="One of our caregivers" style="background-image:url('https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: One of our caregivers"><span>Everyday life</span></button>
+                    <button type="button" data-cat="rooms" data-full="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=75" data-caption="A cozy reading corner" style="background-image:url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: A cozy reading corner"><span>Rooms</span></button>
+                    <button type="button" data-cat="garden" data-full="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1400&q=75" data-caption="The front porch and lawn" style="background-image:url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: The front porch and lawn"><span>Garden</span></button>
+                    <button type="button" data-cat="life" data-full="https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=1400&q=75" data-caption="Monthly visits from our doctor" style="background-image:url('https://images.unsplash.com/photo-1581056771107-24ca5f033842?auto=format&fit=crop&w=500&q=75')" aria-label="Open photo: Monthly visits from our doctor"><span>Everyday life</span></button>
+                </div>
+            </div>
+        </section>
+
+        <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+            <button class="close" type="button" aria-label="Close">&times;</button>
+            <button class="prev" type="button" aria-label="Previous photo">&lsaquo;</button>
+            <figure><img src="" alt=""><figcaption></figcaption></figure>
+            <button class="next" type="button" aria-label="Next photo">&rsaquo;</button>
+        </div>
+
+        <section class="band">
+            <div class="wrap band-inner reveal">
+                <div>
+                    <h2>Come for a cup of tea and a look around</h2>
+                    <p>Visits take about 45 minutes. Meet the residents and caregivers, see the rooms and ask anything you like.</p>
+                </div>
+                <a href="visit.html" class="btn">Book a visit</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <a href="index.html" class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#A8533A"/><path d="M24 9c8 4 11 12 7 20-2 4-5 6-7 7-2-1-5-3-7-7-4-8-1-16 7-20z" fill="#A9C6A2"/><path d="M24 15v24" stroke="#A8533A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 22l-5-3M24 28l5-3" stroke="#A8533A" stroke-width="2.2" stroke-linecap="round"/></svg><span><strong>Linden House</strong><small>Residential care for six</small></span></a>
+                    <p style="margin-top:16px">A real home with private rooms, home-cooked meals and caregivers awake around the clock.</p>
+                </div>
+                <div>
+                    <h4>Visit us</h4>
+                    <p>27 Orchard Hill Road<br>Asheville, NC 28804</p>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+18285550172">(828) 555-0172</a></li>
+                        <li><a href="mailto:hello@lindenhousecare.com">hello@lindenhousecare.com</a></li>
+                        <li><a href="visit.html">Book a visit</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="care.html">Care &amp; Services</a></li>
+                        <li><a href="daily-life.html">Daily Life</a></li>
+                        <li><a href="families.html">For Families</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>&copy; 2026 Linden House &middot; Licensed adult care home (sample license no. 00-0000)</span>
+                <span>Concept site designed and built by <a href="https://willowandwebstudio.com" style="color:#fff">Willow &amp; Web Studio</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
