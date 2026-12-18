@@ -806,6 +806,61 @@
                 bottom: 190px;
             }
         }
+
+        /* Real photos */
+        *, *::before, *::after { font-variant-numeric: lining-nums !important; }
+        .hero { background: #3A1A1E; }
+        .hero-slides { position: absolute; inset: 0; overflow: hidden; }
+        .hero-slide {
+            position: absolute; inset: 0; background: #3A1A1E center/cover no-repeat;
+            opacity: 0; transform: scale(1.06); transition: opacity 1.4s ease, transform 7s ease-out;
+        }
+        .hero-slide.on { opacity: 1; transform: scale(1); }
+        .hero-slides::after {
+            content: ""; position: absolute; inset: 0;
+            background: linear-gradient(90deg, rgba(43, 18, 22, 0.78) 0%, rgba(43, 18, 22, 0.45) 55%, rgba(43, 18, 22, 0.15) 100%),
+                linear-gradient(180deg, rgba(43, 18, 22, 0.55) 0%, transparent 30%);
+        }
+        .hero-content { padding: 170px 0 150px; }
+        .hero-dots { position: absolute; right: 5%; bottom: 40px; z-index: 3; display: flex; gap: 10px; }
+        .hero-dots button {
+            width: 12px; height: 12px; border-radius: 50%; padding: 0; cursor: pointer;
+            border: 1.5px solid #fff; background: transparent; transition: background 0.3s, transform 0.3s;
+        }
+        .hero-dots button.on { background: #fff; transform: scale(1.15); }
+        .hero-caption {
+            position: absolute; left: 5%; bottom: 36px; z-index: 3; color: #FCE3CC; font-size: 13px;
+            letter-spacing: 0.24em; text-transform: uppercase;
+        }
+        .intro-photos { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 18px; margin-top: 60px; align-items: end; }
+        .intro-photos figure { position: relative; overflow: hidden; }
+        .intro-photos .ph { background: var(--linen) center/cover no-repeat; transition: transform 0.8s ease; }
+        .intro-photos figure:hover .ph { transform: scale(1.04); }
+        .intro-photos figure:nth-child(1) .ph, .intro-photos figure:nth-child(3) .ph { aspect-ratio: 3 / 4; }
+        .intro-photos figure:nth-child(2) .ph { aspect-ratio: 4 / 4.6; }
+        .intro-photos figcaption { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 19px; color: var(--muted); margin-top: 10px; text-align: center; }
+        .room-art .ph { width: 100%; height: 100%; background: var(--linen) center/cover no-repeat; transition: transform 0.8s ease; }
+        .room:hover .room-art .ph { transform: scale(1.05); }
+        .breakfast-art { padding: 0; background: none; position: relative; }
+        .breakfast-art .ph { aspect-ratio: 4 / 4.4; background: var(--linen) center/cover no-repeat; }
+        .breakfast-art::after {
+            content: ""; position: absolute; inset: 22px -22px -22px 22px; border: 1px solid var(--gold); z-index: -1;
+        }
+        .spot { position: relative; min-height: 300px; display: flex; flex-direction: column; justify-content: flex-end; background: var(--wine) center/cover no-repeat; overflow: hidden; }
+        .spot::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(60, 16, 26, 0.25), rgba(60, 16, 26, 0.88)); transition: background 0.4s; }
+        .spot:hover::before { background: linear-gradient(180deg, rgba(60, 16, 26, 0.1), rgba(60, 16, 26, 0.8)); }
+        .spot > * { position: relative; }
+        @media (max-width: 960px) {
+            .intro-photos { grid-template-columns: 1fr 1fr; }
+            .intro-photos figure:nth-child(3) { display: none; }
+            .breakfast-art::after { display: none; }
+        }
+        @media (max-width: 620px) {
+            .hero-content { padding: 140px 0 120px; }
+            .hero-caption { display: none; }
+            .hero-slides::after { background: linear-gradient(180deg, rgba(43, 18, 22, 0.6), rgba(43, 18, 22, 0.75)); }
+            .spot { min-height: 220px; }
+        }
     </style>
 </head>
 
@@ -838,45 +893,19 @@
                     </ul>
                 </nav>
             </header>
-            <div class="sun" aria-hidden="true"></div>
-            <svg class="hero-skyline" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-                <!-- distant hills -->
-                <path d="M0 210 Q240 150 480 190 T960 170 T1440 190 V360 H0Z" fill="#B45A4A" opacity="0.55" />
-                <!-- bell tower -->
-                <rect x="1010" y="70" width="46" height="200" fill="#7D2E34" />
-                <path d="M1004 70 L1033 20 L1062 70Z" fill="#7D2E34" />
-                <rect x="1022" y="96" width="10" height="22" fill="#E8B98F" opacity="0.7" />
-                <rect x="1036" y="96" width="10" height="22" fill="#E8B98F" opacity="0.7" />
-                <!-- arena arches -->
-                <path d="M120 330 V230 Q120 200 380 196 Q640 200 640 230 V330Z" fill="#8A3637" />
-                <g fill="#D98E63" opacity="0.75">
-                    <path d="M150 300 v-40 a14 14 0 0 1 28 0 v40z" />
-                    <path d="M200 300 v-42 a14 14 0 0 1 28 0 v42z" />
-                    <path d="M250 300 v-44 a14 14 0 0 1 28 0 v44z" />
-                    <path d="M300 300 v-45 a14 14 0 0 1 28 0 v45z" />
-                    <path d="M350 300 v-45 a14 14 0 0 1 28 0 v45z" />
-                    <path d="M400 300 v-45 a14 14 0 0 1 28 0 v45z" />
-                    <path d="M450 300 v-44 a14 14 0 0 1 28 0 v44z" />
-                    <path d="M500 300 v-42 a14 14 0 0 1 28 0 v42z" />
-                    <path d="M550 300 v-40 a14 14 0 0 1 28 0 v40z" />
-                </g>
-                <!-- rooftops -->
-                <path
-                    d="M640 330 V250 L700 220 L760 250 V230 L820 205 L880 230 V245 L940 225 L1000 248 V270 L1060 270 L1060 240 L1120 215 L1180 240 V255 L1250 228 L1320 255 V235 L1380 215 L1440 238 V360 H640Z"
-                    fill="#6E1F2E" />
-                <g fill="#F3C9A8" opacity="0.8">
-                    <rect x="690" y="262" width="12" height="16" />
-                    <rect x="830" y="240" width="12" height="16" />
-                    <rect x="852" y="240" width="12" height="16" />
-                    <rect x="1130" y="248" width="12" height="16" />
-                    <rect x="1270" y="262" width="12" height="16" />
-                    <rect x="1390" y="250" width="12" height="16" />
-                </g>
-                <!-- river -->
-                <path d="M0 320 Q360 300 720 318 T1440 312 V360 H0Z" fill="#4A1620" />
-                <path d="M80 338 h120 M400 334 h90 M900 340 h140 M1200 336 h100" stroke="#C4683F" stroke-width="2"
-                    opacity="0.6" />
-            </svg>
+            <div class="hero-slides" aria-hidden="true">
+                <div class="hero-slide on" data-cap="The Adige at sunset" style="background-image:url('https://images.unsplash.com/photo-1770731427407-7f06d85d3ba0?auto=format&fit=crop&w=1900&q=75')"></div>
+                <div class="hero-slide" data-cap="Verona from Castel San Pietro" style="background-image:url('https://images.unsplash.com/photo-1683063181973-449b860c70aa?auto=format&fit=crop&w=1900&q=75')"></div>
+                <div class="hero-slide" data-cap="Torre dei Lamberti" style="background-image:url('https://images.unsplash.com/photo-1699649340765-9dde262a88a1?auto=format&fit=crop&w=1900&q=75')"></div>
+                <div class="hero-slide" data-cap="Verona by night" style="background-image:url('https://images.unsplash.com/photo-1551806580-e668327b0611?auto=format&fit=crop&w=1900&q=75')"></div>
+            </div>
+            <div class="hero-dots" aria-label="Choose a photo">
+                <button type="button" class="on" aria-label="Photo 1"></button>
+                <button type="button" aria-label="Photo 2"></button>
+                <button type="button" aria-label="Photo 3"></button>
+                <button type="button" aria-label="Photo 4"></button>
+            </div>
+            <span class="hero-caption" id="hero-cap">The Adige at sunset</span>
             <div class="wrap">
                 <div class="hero-content">
                     <span class="eyebrow" data-en="Boutique B&amp;B · Historic center"
@@ -910,6 +939,11 @@
                     balcony over the courtyard where the swallows nest every spring.</p>
                 <div class="flourish"></div>
             </div>
+            <div class="wrap intro-photos">
+                <figure class="reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1628438797842-4719a962196c?auto=format&fit=crop&w=800&q=75')" role="img" aria-label="A balcony a few doors down"></div><figcaption data-en="A balcony a few doors down" data-it="Un balcone a due passi">A balcony a few doors down</figcaption></figure>
+                <figure class="reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1737125174563-c921fe98f99f?auto=format&fit=crop&w=800&q=75')" role="img" aria-label="A quiet lane leading to a church"></div><figcaption data-en="The quiet lanes around the corner" data-it="I vicoli tranquilli dietro l'angolo">The quiet lanes around the corner</figcaption></figure>
+                <figure class="reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1598868759776-113397b9d19b?auto=format&fit=crop&w=800&q=75')" role="img" aria-label="The Arena, four minutes away"></div><figcaption data-en="The Arena, four minutes away" data-it="L'Arena, a quattro minuti">The Arena, four minutes away</figcaption></figure>
+            </div>
         </section>
 
         <!-- Rooms -->
@@ -922,28 +956,7 @@
                 </div>
                 <div class="room-grid">
                     <article class="room reveal">
-                        <div class="room-art">
-                            <svg viewBox="0 0 400 300" aria-hidden="true">
-                                <rect width="400" height="300" fill="#E9D7C2" />
-                                <rect x="150" y="40" width="100" height="130" fill="#BFD3D6" />
-                                <path d="M150 40 h100 v20 h-100z" fill="#C4683F" />
-                                <line x1="200" y1="60" x2="200" y2="170" stroke="#FAF6EF" stroke-width="4" />
-                                <path d="M120 170 h160 v10 h-160z" fill="#6E1F2E" />
-                                <g stroke="#6E1F2E" stroke-width="3">
-                                    <line x1="130" y1="180" x2="130" y2="205" />
-                                    <line x1="160" y1="180" x2="160" y2="205" />
-                                    <line x1="190" y1="180" x2="190" y2="205" />
-                                    <line x1="220" y1="180" x2="220" y2="205" />
-                                    <line x1="250" y1="180" x2="250" y2="205" />
-                                    <line x1="270" y1="180" x2="270" y2="205" />
-                                </g>
-                                <rect x="40" y="205" width="320" height="95" fill="#D7C3AA" />
-                                <rect x="70" y="215" width="200" height="60" rx="6" fill="#FAF6EF" />
-                                <rect x="70" y="205" width="200" height="16" rx="6" fill="#6F7350" />
-                                <circle cx="320" cy="200" r="18" fill="#6F7350" />
-                                <rect x="312" y="215" width="16" height="30" fill="#C4683F" />
-                            </svg>
-                        </div>
+                        <div class="room-art"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=75')" role="img" aria-label="Il Balconcino room"></div></div>
                         <div class="room-body">
                             <span class="meta" data-en="Double · Balcony" data-it="Matrimoniale · Balcone">Double ·
                                 Balcony</span>
@@ -957,27 +970,7 @@
                         </div>
                     </article>
                     <article class="room reveal">
-                        <div class="room-art">
-                            <svg viewBox="0 0 400 300" aria-hidden="true">
-                                <rect width="400" height="300" fill="#EADFD0" />
-                                <path d="M0 0 L60 0 L60 300 L0 300Z" fill="#DCCBB6" />
-                                <g stroke="#B8935A" stroke-width="5">
-                                    <line x1="0" y1="40" x2="400" y2="40" />
-                                </g>
-                                <g fill="#8A5A3C">
-                                    <rect x="80" y="40" width="14" height="10" />
-                                    <rect x="160" y="40" width="14" height="10" />
-                                    <rect x="240" y="40" width="14" height="10" />
-                                    <rect x="320" y="40" width="14" height="10" />
-                                </g>
-                                <rect x="90" y="120" width="240" height="110" fill="#FAF6EF" />
-                                <rect x="90" y="100" width="240" height="30" fill="#C4683F" />
-                                <rect x="70" y="70" width="20" height="170" fill="#8A5A3C" />
-                                <rect x="330" y="70" width="20" height="170" fill="#8A5A3C" />
-                                <rect x="40" y="240" width="320" height="60" fill="#B98F6F" />
-                                <circle cx="210" cy="78" r="14" fill="#F7D6A8" />
-                            </svg>
-                        </div>
+                        <div class="room-art"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=75')" role="img" aria-label="La Soffitta room"></div></div>
                         <div class="room-body">
                             <span class="meta" data-en="Double · Wooden beams"
                                 data-it="Matrimoniale · Travi a vista">Double · Wooden beams</span>
@@ -991,20 +984,7 @@
                         </div>
                     </article>
                     <article class="room reveal">
-                        <div class="room-art">
-                            <svg viewBox="0 0 400 300" aria-hidden="true">
-                                <rect width="400" height="300" fill="#E3E0CF" />
-                                <path d="M0 210 Q100 180 200 205 T400 195 V300 H0Z" fill="#6F7350" opacity="0.35" />
-                                <rect x="50" y="60" width="110" height="140" rx="55" fill="#BFD3D6" />
-                                <rect x="240" y="60" width="110" height="140" rx="55" fill="#BFD3D6" />
-                                <path d="M55 150 q50 -40 100 0" fill="#6F7350" opacity="0.6" />
-                                <path d="M245 150 q50 -40 100 0" fill="#6F7350" opacity="0.6" />
-                                <rect x="100" y="200" width="200" height="70" fill="#FAF6EF" />
-                                <rect x="100" y="190" width="200" height="18" fill="#6E1F2E" />
-                                <rect x="40" y="250" width="40" height="50" fill="#C4683F" />
-                                <rect x="320" y="250" width="40" height="50" fill="#C4683F" />
-                            </svg>
-                        </div>
+                        <div class="room-art"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=900&q=75')" role="img" aria-label="La Corte suite"></div></div>
                         <div class="room-body">
                             <span class="meta" data-en="Family suite · Sleeps 4"
                                 data-it="Suite famiglia · 4 ospiti">Family suite · Sleeps 4</span>
@@ -1046,36 +1026,7 @@
                     </ul>
                 </div>
                 <div class="breakfast-art reveal">
-                    <svg viewBox="0 0 400 360" role="img"
-                        aria-label="Illustration of an Italian breakfast table with coffee, pastries and fruit">
-                        <ellipse cx="200" cy="300" rx="190" ry="40" fill="#5A1825" />
-                        <rect x="20" y="180" width="360" height="120" rx="8" fill="#FAF6EF" />
-                        <path d="M20 200 h360" stroke="#C4683F" stroke-width="4" stroke-dasharray="14 10" />
-                        <!-- moka -->
-                        <path d="M70 100 l12 -30 h36 l12 30 l-10 40 h-40z" fill="#B8935A" />
-                        <rect x="66" y="140" width="68" height="40" fill="#8F7046" />
-                        <path d="M130 110 q22 6 14 30" stroke="#8F7046" stroke-width="6" fill="none" />
-                        <!-- cups -->
-                        <path d="M165 150 h44 v18 q0 12 -12 12 h-20 q-12 0 -12 -12z" fill="#FAF6EF" stroke="#2B2221"
-                            stroke-width="2" />
-                        <ellipse cx="187" cy="150" rx="22" ry="5" fill="#6B3E26" />
-                        <!-- pastries -->
-                        <path d="M230 170 q40 -50 90 0z" fill="#E2A65E" />
-                        <path d="M245 168 q25 -30 60 0" stroke="#B9783C" stroke-width="3" fill="none" />
-                        <circle cx="340" cy="160" r="18" fill="#C4683F" />
-                        <circle cx="356" cy="168" r="14" fill="#E69A5A" />
-                        <path d="M340 142 q4 -10 12 -10" stroke="#6F7350" stroke-width="3" fill="none" />
-                        <!-- jam -->
-                        <rect x="100" y="210" width="40" height="44" rx="6" fill="#6E1F2E" />
-                        <rect x="96" y="204" width="48" height="10" rx="3" fill="#B8935A" />
-                        <!-- flowers -->
-                        <rect x="250" y="210" width="26" height="44" rx="4" fill="#BFD3D6" />
-                        <g fill="#F3C9A8">
-                            <circle cx="255" cy="198" r="9" />
-                            <circle cx="272" cy="194" r="9" />
-                            <circle cx="263" cy="182" r="9" />
-                        </g>
-                    </svg>
+                    <div class="ph" style="background-image:url('https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1000&q=75')" role="img" aria-label="An Italian breakfast table with pastries, fruit and coffee"></div>
                 </div>
             </div>
         </section>
@@ -1087,21 +1038,21 @@
                 <h2 class="section-title reveal" style="margin-bottom: 0;" data-en="Everything is a short walk away"
                     data-it="Tutto a pochi passi">Everything is a short walk away</h2>
                 <div class="walk-grid reveal">
-                    <div class="spot">
+                    <div class="spot" style="background-image:url('https://images.unsplash.com/photo-1609858170613-7ba6b01a57d8?auto=format&fit=crop&w=700&q=75')">
                         <div class="min">4</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
                         <h3>Arena di Verona</h3>
                     </div>
-                    <div class="spot">
+                    <div class="spot" style="background-image:url('https://images.unsplash.com/photo-1762033878831-93a74aaef765?auto=format&fit=crop&w=700&q=75')">
                         <div class="min">5</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
                         <h3>Piazza delle Erbe</h3>
                     </div>
-                    <div class="spot">
+                    <div class="spot" style="background-image:url('https://images.unsplash.com/photo-1620476963747-3a235f6fef0d?auto=format&fit=crop&w=700&q=75')">
                         <div class="min">6</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
                         <h3 data-en="Juliet's House" data-it="Casa di Giulietta">Juliet's House</h3>
                     </div>
-                    <div class="spot">
+                    <div class="spot" style="background-image:url('https://images.unsplash.com/photo-1724011455122-5b35a871593a?auto=format&fit=crop&w=700&q=75')">
                         <div class="min">10</div><span class="unit" data-en="minutes" data-it="minuti">minutes</span>
-                        <h3>Castelvecchio</h3>
+                        <h3>Ponte Pietra</h3>
                     </div>
                 </div>
             </div>
@@ -1310,6 +1261,24 @@
                 : '<strong>Booking confirmed!</strong><br>' + roomName + ', ' + fmt(checkin.value) + ' to ' + fmt(checkout.value) + ' (' + price + '). Your confirmation is on its way to ' + email + '.<br><em>Concept site: no real booking was made.</em>';
             msg.style.display = 'block';
         });
+
+
+        // Hero slideshow
+        const slides = document.querySelectorAll('.hero-slide');
+        const dots = document.querySelectorAll('.hero-dots button');
+        const cap = document.getElementById('hero-cap');
+        let cur = 0, timer;
+        const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const show = (n) => {
+            slides[cur].classList.remove('on'); dots[cur].classList.remove('on');
+            cur = (n + slides.length) % slides.length;
+            slides[cur].classList.add('on'); dots[cur].classList.add('on');
+            cap.textContent = slides[cur].dataset.cap;
+        };
+        const start = () => { if (!calm) { clearInterval(timer); timer = setInterval(() => show(cur + 1), 5500); } };
+        dots.forEach((d, i) => d.addEventListener('click', () => { show(i); start(); }));
+        document.addEventListener('visibilitychange', () => { if (document.hidden) clearInterval(timer); else start(); });
+        start();
 
         // Fade in on scroll
         const items = document.querySelectorAll('.reveal');
